@@ -3,11 +3,15 @@ COSCO,COSCO Shipping Lines,Songyunhe,9160700,352153000,Panama,,,1998,,,182,16737
 COSCO,COSCO Shipping Lines,Fengyunhe,9160712,357025000,Panama,,,1998,,,182,16737,24251,,https://www.wikidata.org/wiki/Q117082475
 COSCO,COSCO Shipping Lines,TAMPA I,9196840,636019355,Liberia,,,2000,,,294,74661,81563,,https://www.wikidata.org/wiki/Q83488297
 COSCO,COSCO Shipping Lines,Qing Yun He,9214513,412148000,People's Republic of China,,,2000,,,179,20624,25645,,https://www.wikidata.org/wiki/Q117022842
-COSCO,COSCO Shipping Lines,COSCO Shanghai,9221097,,United Kingdom,,,2001,,,280,65531,,,https://www.wikidata.org/wiki/Q83583085
-COSCO,COSCO Shipping Lines,Areopolis,9222467,,Liberia,,,2000,,,207.44,25630,33694,,https://www.wikidata.org/wiki/Q84265910
+COSCO,COSCO Shipping Lines,COSCO Rotterdam,9221073,235067931,United Kingdom,,,2002,,,280,65531,,,https://www.wikidata.org/wiki/Q52350355
+COSCO,COSCO Shipping Lines,COSCO Hamburg,9221085,,United Kingdom,,,2001,,,280,65531,,,https://www.wikidata.org/wiki/Q83632000
+COSCO,COSCO Shipping Lines,COSCO Shanghai,9221097,235067987,United Kingdom,,,2001,,,280,65531,69192,,https://www.wikidata.org/wiki/Q83583085
+COSCO,COSCO Shipping Lines,COSCO Singapore,9221102,,United Kingdom,,,2001,,,,65531,,,https://www.wikidata.org/wiki/Q101847654
+COSCO,COSCO Shipping Lines,Areopolis,9222467,636016483,Liberia,,,2000,,,207.44,25630,33694,,https://www.wikidata.org/wiki/Q84265910
 COSCO,COSCO Shipping Lines,Teng Yun He,9223758,412277000,People's Republic of China,,,2000,,,179,20569,25648,,https://www.wikidata.org/wiki/Q117023007
 COSCO,COSCO Shipping Lines,Fei Yun He,9223760,412276000,People's Republic of China,,,2000,,,179,20569,25648,,https://www.wikidata.org/wiki/Q117023008
 COSCO,COSCO Shipping Lines,Ling Yun He,9223772,412275000,People's Republic of China,,,2000,,,179,20569,25723,,https://www.wikidata.org/wiki/Q117023009
+COSCO,COSCO Shipping Lines,COSCO Hong Kong,9227778,,United Kingdom,,,2002,,,280,65531,,,https://www.wikidata.org/wiki/Q83632267
 COSCO,COSCO Shipping Lines,Jinyunhe,9228746,353241000,Panama,,,2000,,,182,16737,24244,,https://www.wikidata.org/wiki/Q117023106
 COSCO,COSCO Shipping Lines,Caiyunhe,9228758,355474000,Panama,,,2000,,,182,16738,24259,,https://www.wikidata.org/wiki/Q117023107
 COSCO,COSCO Shipping Lines,Qiyunhe,9228760,353066000,Panama,,,2001,,,182,16738,24261,,https://www.wikidata.org/wiki/Q117023109
@@ -16,13 +20,14 @@ COSCO,COSCO Shipping Lines,Xin Da Lian,9234331,413050000,People's Republic of Ch
 COSCO,COSCO Shipping Lines,Xin Tian Jin,9234343,413053000,People's Republic of China,,,2003,,,280,66433,69023,,https://www.wikidata.org/wiki/Q52351103
 COSCO,COSCO Shipping Lines,Xin Lian Yun Gang,9234355,413058000,People's Republic of China,,,2003,,,279.9,66433,68944,,https://www.wikidata.org/wiki/Q83626433
 COSCO,COSCO Shipping Lines,Xin Yan Tian,9234367,413064000,People's Republic of China,,,2004,,,279.9,66433,68961,,https://www.wikidata.org/wiki/Q83626430
-COSCO,COSCO Shipping Lines,Ulsan,9243306,,Liberia,,,2002,,,257.87,40108,52785,,https://www.wikidata.org/wiki/Q84260510
-COSCO,COSCO Shipping Lines,COSCO Antwerp,9246396,,United Kingdom,,,2001,,,280,65531,,,https://www.wikidata.org/wiki/Q83575554
+COSCO,COSCO Shipping Lines,Ulsan,9243306,636022118,Liberia,,,2002,,,257.87,40108,52785,,https://www.wikidata.org/wiki/Q84260510
+COSCO,COSCO Shipping Lines,COSCO Antwerp,9246396,235068025,United Kingdom,,,2001,,,280,65531,68910,,https://www.wikidata.org/wiki/Q83575554
+COSCO,COSCO Shipping Lines,COSCO Felixstowe,9246401,,United Kingdom,,,2002,,,280,65531,,,https://www.wikidata.org/wiki/Q83602247
 COSCO,COSCO Shipping Lines,COSCO Kiku,9247871,354358000,Panama,,,2002,,,138,8917,9290,,https://www.wikidata.org/wiki/Q117103303
-COSCO,COSCO Shipping Lines,Lakonia,9248679,,Liberia,,,2004,,,213,28270,35610,,https://www.wikidata.org/wiki/Q83632238
+COSCO,COSCO Shipping Lines,Lakonia,9248679,636022110,Liberia,,,2004,,,213,28270,35610,,https://www.wikidata.org/wiki/Q83632238
 COSCO,COSCO Shipping Lines,Xin Chong Qing,9262118,413055000,People's Republic of China,,,2003,,,263,41482,50188,,https://www.wikidata.org/wiki/Q117024080
 COSCO,COSCO Shipping Lines,Xin Yang Zhou,9262120,413059000,People's Republic of China,,,2004,,,263.23,41482,50137,,https://www.wikidata.org/wiki/Q83637073
-COSCO,COSCO Shipping Lines,Xin Nan Tong,9262132,,People's Republic of China,,,2003,,,263.23,41482,50151,,https://www.wikidata.org/wiki/Q83632012
+COSCO,COSCO Shipping Lines,Xin Nan Tong,9262132,413063000,People's Republic of China,,,2003,,,263.23,41482,50151,,https://www.wikidata.org/wiki/Q83632012
 COSCO,COSCO Shipping Lines,Xin Su Zhou,9262144,413068000,People's Republic of China,,,2004,,,263.23,41482,50137,,https://www.wikidata.org/wiki/Q83632216
 COSCO,COSCO Shipping Lines,Xin Pu Dong,9270440,413060000,People's Republic of China,,,2003,,,279,66433,69303,,https://www.wikidata.org/wiki/Q117024186
 COSCO,COSCO Shipping Lines,Xin Qing Dao,9270452,413054000,People's Republic of China,,,2003,,,279,66433,69423,,https://www.wikidata.org/wiki/Q52353549
@@ -30,9 +35,9 @@ COSCO,COSCO Shipping Lines,Xin Ning Bo,9270464,413057000,People's Republic of Ch
 COSCO,COSCO Shipping Lines,Xin Xia Men,9270476,413065000,People's Republic of China,,,2004,,,279,66433,69259,,https://www.wikidata.org/wiki/Q117024189
 COSCO,COSCO Shipping Lines,CSCL Asia,9285976,477360800,Hong Kong,,,2004,,,334,90645,101612,,https://www.wikidata.org/wiki/Q2027712
 COSCO,COSCO Shipping Lines,Fan Ya Tian Jin,9295359,414345000,People's Republic of China,,,2005,,,294,54605,67025,,https://www.wikidata.org/wiki/Q117024674
-COSCO,COSCO Shipping Lines,Tian Shun He,9300312,414304000,People's Republic of China,,,2005,,,278.9,66380,67209,,https://www.wikidata.org/wiki/Q105303321
-COSCO,COSCO Shipping Lines,Tian Chang He,9300324,414310000,People's Republic of China,,,2005,,,278.9,66380,67209,,https://www.wikidata.org/wiki/Q105303324
-COSCO,COSCO Shipping Lines,Fan Ya Guang Zhou,9302580,414342000,People's Republic of China,,,2006,,,294,54214,68135,,https://www.wikidata.org/wiki/Q105303472
+COSCO,COSCO Shipping Lines,Tian Shun He,9300312,414304000,People's Republic of China,,,2005,,,278.94,66380,67209,,https://www.wikidata.org/wiki/Q105303321
+COSCO,COSCO Shipping Lines,Tian Chang He,9300324,414310000,People's Republic of China,,,2005,,,278.94,66380,67209,,https://www.wikidata.org/wiki/Q105303324
+COSCO,COSCO Shipping Lines,FAN YA GUANGZHOU,9302580,414342000,People's Republic of China,,,2006,,,294,54214,68135,,https://www.wikidata.org/wiki/Q105303472
 COSCO,COSCO Shipping Lines,Xin Chi Wan,9304772,413072000,People's Republic of China,,,2004,,,279.9,66452,69271,,https://www.wikidata.org/wiki/Q105321514
 COSCO,COSCO Shipping Lines,Xin Qin Huang Dao,9304784,413073000,People's Republic of China,,,2004,,,279.9,66452,69308,,https://www.wikidata.org/wiki/Q26884315
 COSCO,COSCO Shipping Lines,Xin Fu Zhou,9304796,413076000,People's Republic of China,,,2004,,,280,66452,69235,,https://www.wikidata.org/wiki/Q52375125
@@ -40,29 +45,29 @@ COSCO,COSCO Shipping Lines,Xin Yan Tai,9304801,413125000,People's Republic of Ch
 COSCO,COSCO Shipping Lines,Xin Chang Shu,9304813,413133000,People's Republic of China,,,2005,,,279.90,69229,69229,,https://www.wikidata.org/wiki/Q83607213
 COSCO,COSCO Shipping Lines,SHANGHAI,9305570,256940000,Malta,,,2006,,,350.56,99833,113939,,https://www.wikidata.org/wiki/Q1024166
 COSCO,COSCO Shipping Lines,YANTIAN I,9305582,256938000,Malta,,,2006,,,350.56,109149,113939,,https://www.wikidata.org/wiki/Q52375137
-COSCO,COSCO Shipping Lines,Yantian,9305594,,Malta,,,2006,,,350.56,109149,113939,,https://www.wikidata.org/wiki/Q83489987
+COSCO,COSCO Shipping Lines,Yantian,9305594,256930000,Malta,,,2006,,,350.56,109149,113939,,https://www.wikidata.org/wiki/Q83489987
 COSCO,COSCO Shipping Lines,Xin Los Angeles,9307217,477158700,Hong Kong,,,2006,,,337,108069,111889.4,,https://www.wikidata.org/wiki/Q4053391
 COSCO,COSCO Shipping Lines,Xin Shanghai,9307231,477282900,Hong Kong,,,2006,,,336.70,108069,111737,,https://www.wikidata.org/wiki/Q52375174
 COSCO,COSCO Shipping Lines,Beijing,9308508,256937000,Malta,,,2006,,,350.55,109149,113939,,https://www.wikidata.org/wiki/Q5173862
 COSCO,COSCO Shipping Lines,COSCO Hellas,9308510,241459000,Malta,,,2006,,,350.55,109149,113939,,https://www.wikidata.org/wiki/Q5173864
-COSCO,COSCO Shipping Lines,Xin Fang Cheng,9309930,413138000,People's Republic of China,,,2005,,,263.2,41482,52160,,https://www.wikidata.org/wiki/Q105321698
-COSCO,COSCO Shipping Lines,Xin Shan Tou,9309942,413141000,People's Republic of China,,,2005,,,263.2,41482,52157,,https://www.wikidata.org/wiki/Q105321699
-COSCO,COSCO Shipping Lines,Xin Hai Kou,9309954,413144000,People's Republic of China,,,2005,,,263.2,41482,52212,,https://www.wikidata.org/wiki/Q105321700
+COSCO,COSCO Shipping Lines,Xin Fang Cheng,9309930,413138000,People's Republic of China,,,2005,,,263.23,41482,52160,,https://www.wikidata.org/wiki/Q105321698
+COSCO,COSCO Shipping Lines,Xin Shan Tou,9309942,413141000,People's Republic of China,,,2005,,,263.23,41482,52157,,https://www.wikidata.org/wiki/Q105321699
+COSCO,COSCO Shipping Lines,Xin Hai Kou,9309954,413144000,People's Republic of China,,,2005,,,263.23,41482,52212,,https://www.wikidata.org/wiki/Q105321700
 COSCO,COSCO Shipping Lines,Xin Bei Lun,9309966,413145000,People's Republic of China,,,2005,,,263.23,41482,52223,,https://www.wikidata.org/wiki/Q105321701
-COSCO,COSCO Shipping Lines,Xin Yang Shan,9310020,413131000,People's Republic of China,,,2005,,,263.2,41482,52242,,https://www.wikidata.org/wiki/Q105333650
-COSCO,COSCO Shipping Lines,Xin Quan Zhou,9310032,413132000,People's Republic of China,,,2005,,,263.2,41482,52216,,https://www.wikidata.org/wiki/Q105333651
+COSCO,COSCO Shipping Lines,Xin Yang Shan,9310020,413131000,People's Republic of China,,,2005,,,263.23,41482,52242,,https://www.wikidata.org/wiki/Q105333650
+COSCO,COSCO Shipping Lines,Xin Quan Zhou,9310032,413132000,People's Republic of China,,,2005,,,263.23,41482,52216,,https://www.wikidata.org/wiki/Q105333651
 COSCO,COSCO Shipping Lines,Xin Huang Pu,9310044,413142000,People's Republic of China,,,2005,,,263.23,41482,52247,,https://www.wikidata.org/wiki/Q83639931
-COSCO,COSCO Shipping Lines,Xin Nan Sha,9310056,413147000,People's Republic of China,,,2005,,,263.2,41482,52191,,https://www.wikidata.org/wiki/Q105333652
+COSCO,COSCO Shipping Lines,Xin Nan Sha,9310056,413147000,People's Republic of China,,,2005,,,263.23,41482,52191,,https://www.wikidata.org/wiki/Q105333652
 COSCO,COSCO Shipping Lines,Xin Chang Sha,9312559,413146000,People's Republic of China,,,2005,,,263.23,41482,52214,,https://www.wikidata.org/wiki/Q83489388
-COSCO,COSCO Shipping Lines,Xin Ri Zhao,9312561,413148000,People's Republic of China,,,2005,,,263.2,41482,52191,,https://www.wikidata.org/wiki/Q105333746
-COSCO,COSCO Shipping Lines,Xin Wei Hai,9312573,413149000,People's Republic of China,,,2006,,,263.2,41482,52219,,https://www.wikidata.org/wiki/Q105333749
-COSCO,COSCO Shipping Lines,Xin Ying Kou,9312585,413151000,People's Republic of China,,,2006,,,263.2,41482,52186,,https://www.wikidata.org/wiki/Q105333750
-COSCO,COSCO Shipping Lines,Xin Dan Dong,9312597,413153000,People's Republic of China,,,2006,,,263.2,41482,52210,,https://www.wikidata.org/wiki/Q105333751
+COSCO,COSCO Shipping Lines,Xin Ri Zhao,9312561,413148000,People's Republic of China,,,2005,,,263.23,41482,52191,,https://www.wikidata.org/wiki/Q105333746
+COSCO,COSCO Shipping Lines,Xin Wei Hai,9312573,413149000,People's Republic of China,,,2006,,,263.23,41482,52219,,https://www.wikidata.org/wiki/Q105333749
+COSCO,COSCO Shipping Lines,Xin Ying Kou,9312585,413151000,People's Republic of China,,,2006,,,263.23,41482,52186,,https://www.wikidata.org/wiki/Q105333750
+COSCO,COSCO Shipping Lines,Xin Dan Dong,9312597,413153000,People's Republic of China,,,2006,,,263.23,41482,52210,,https://www.wikidata.org/wiki/Q105333751
 COSCO,COSCO Shipping Lines,Xin Hong Kong,9314222,477593600,Hong Kong,,,2007,,,336.70,108069,111747,,https://www.wikidata.org/wiki/Q83575873
 COSCO,COSCO Shipping Lines,Xin Beijing,9314246,477768100,Hong Kong,,,2007,,,336,108069,111571.8,,https://www.wikidata.org/wiki/Q8044473
-COSCO,COSCO Shipping Lines,Xin Tai Cang,9320465,413166000,People's Republic of China,,,2008,,,263.2,41482,52245,,https://www.wikidata.org/wiki/Q105764415
+COSCO,COSCO Shipping Lines,Xin Tai Cang,9320465,413166000,People's Republic of China,,,2008,,,263.23,41482,52245,,https://www.wikidata.org/wiki/Q105764415
 COSCO,COSCO Shipping Lines,Xin Yang Pu,9320477,413167000,People's Republic of China,,,2008,,,263.23,41482,52200,,https://www.wikidata.org/wiki/Q11082034
-COSCO,COSCO Shipping Lines,Xin Wu Han,9328596,413169000,People's Republic of China,,,2008,,,263.2,41482,52233,,https://www.wikidata.org/wiki/Q105764682
+COSCO,COSCO Shipping Lines,Xin Wu Han,9328596,413169000,People's Republic of China,,,2008,,,263.23,41482,52233,,https://www.wikidata.org/wiki/Q105764682
 COSCO,COSCO Shipping Lines,Xin Zhang Zhou,9328601,413170000,People's Republic of China,,,2008,,,263.23,41482,52215.6,,https://www.wikidata.org/wiki/Q83490074
 COSCO,COSCO Shipping Lines,COSCO Oceania,9334923,477056400,Hong Kong,,,2008,,,348.50,115776,111385,,https://www.wikidata.org/wiki/Q83632211
 COSCO,COSCO Shipping Lines,Xin Ya Zhou,9334935,413161000,People's Republic of China,,,2007,,,335,90757,102460,,https://www.wikidata.org/wiki/Q52375909
@@ -78,7 +83,7 @@ COSCO,COSCO Shipping Lines,COSCO America,9345427,352631000,Panama,,,2008,,,349.0
 COSCO,COSCO Shipping Lines,COSCO Africa,9345439,370188000,Panama,,,2008,,,349.07,114394,109968,,https://www.wikidata.org/wiki/Q52376217
 COSCO,COSCO Shipping Lines,COSCO Pacific,9355551,477107200,Hong Kong,,,2008,,,348.5,115776,111315,,https://www.wikidata.org/wiki/Q105765722
 COSCO,COSCO Shipping Lines,Cosco Kaohsiung,9355563,477136800,Hong Kong,,,2008,,,349,115776,111414,,https://www.wikidata.org/wiki/Q52377384
-COSCO,COSCO Shipping Lines,COSCO Taicang,9355575,477189300,Hong Kong,,,2009,,,348.50,115933,,,https://www.wikidata.org/wiki/Q83638049
+COSCO,COSCO Shipping Lines,COSCO Taicang,9355575,477189300,Hong Kong,,,2009,,,348.50,115933,111499,,https://www.wikidata.org/wiki/Q83638049
 COSCO,COSCO Shipping Lines,Xin Zhan Jiang,9378814,413150000,People's Republic of China,,,2006,,,263.23,41482,52279,,https://www.wikidata.org/wiki/Q85974098
 COSCO,COSCO Shipping Lines,Tian Bao He,9390616,413760000,People's Republic of China,,,2009,,,294,54005,62997.1,,https://www.wikidata.org/wiki/Q52378104
 COSCO,COSCO Shipping Lines,Tian Yun He,9400514,413763000,People's Republic of China,,,2009,,,294,54005,63142,,https://www.wikidata.org/wiki/Q105767073
@@ -88,25 +93,25 @@ COSCO,COSCO Shipping Lines,Tian Xiu He,9400540,413966000,People's Republic of Ch
 COSCO,COSCO Shipping Lines,Tian Li He,9400552,413965000,People's Republic of China,,,2010,,,294,54005,63253,,https://www.wikidata.org/wiki/Q86059405
 COSCO,COSCO Shipping Lines,Tian An He,9400564,412714000,People's Republic of China,,,2010,,,294,54005,63165,,https://www.wikidata.org/wiki/Q85981183
 COSCO,COSCO Shipping Lines,Tian Kang He,9400576,412713000,People's Republic of China,,,2010,,,294,54005,63296,,https://www.wikidata.org/wiki/Q85981188
-COSCO,COSCO Shipping Lines,Volans,9430777,,Liberia,,,2010,,,265.07,41225,50334.41,,https://www.wikidata.org/wiki/Q84262096
+COSCO,COSCO Shipping Lines,Volans,9430777,636019717,Liberia,,,2010,,,265.07,41225,50334.41,,https://www.wikidata.org/wiki/Q84262096
 COSCO,COSCO Shipping Lines,Tian Jin He,9437531,412633000,People's Republic of China,,,2010,,,294,54005,63187,,https://www.wikidata.org/wiki/Q86061184
 COSCO,COSCO Shipping Lines,Tian Sheng He,9437543,412658000,People's Republic of China,,,2010,,,294,54005,63292,,https://www.wikidata.org/wiki/Q86061186
 COSCO,COSCO Shipping Lines,Tian Qing He,9437555,412750000,People's Republic of China,,,2010,,,294,54005,63259,,https://www.wikidata.org/wiki/Q86061189
 COSCO,COSCO Shipping Lines,Tian Fu He,9437567,412746000,People's Republic of China,,,2010,,,294,54005,63143,,https://www.wikidata.org/wiki/Q105767635
 COSCO,COSCO Shipping Lines,Cosco Japan,9448748,563277600,Singapore,,,2010,,,334.00,91051,102834,,https://www.wikidata.org/wiki/Q83631971
-COSCO,COSCO Shipping Lines,COSCO Korea,9448750,563277700,Singapore,,,2010,,,334.00,88600,,,https://www.wikidata.org/wiki/Q83639222
+COSCO,COSCO Shipping Lines,COSCO Korea,9448750,563277700,Singapore,,,2010,,,334.00,88600,119713,,https://www.wikidata.org/wiki/Q83639222
 COSCO,COSCO Shipping Lines,Cosco Philippines,9448762,563277900,Singapore,,,2010,,,334,91051,101200,,https://www.wikidata.org/wiki/Q86062329
 COSCO,COSCO Shipping Lines,Cosco Malaysia,9448774,563277800,Singapore,,,2010,,,334,91051,102834,,https://www.wikidata.org/wiki/Q86062331
-COSCO,COSCO Shipping Lines,Cosco Indonesia,9448786,563277500,Singapore,,,2010,,,334.00,91051,,,https://www.wikidata.org/wiki/Q83632160
-COSCO,COSCO Shipping Lines,COSCO Thailand,9448798,563278200,Singapore,,,2010,,,334,91051,,,https://www.wikidata.org/wiki/Q52379238
+COSCO,COSCO Shipping Lines,Cosco Indonesia,9448786,563277500,Singapore,,,2010,,,334.00,91051,119889,,https://www.wikidata.org/wiki/Q83632160
+COSCO,COSCO Shipping Lines,COSCO Thailand,9448798,563278200,Singapore,,,2010,,,334,91051,108564,,https://www.wikidata.org/wiki/Q52379238
 COSCO,COSCO Shipping Lines,Cosco Prince Rupert,9448803,563278100,Singapore,,,2011,,,325.00,91051,102741,,https://www.wikidata.org/wiki/Q83592432
 COSCO,COSCO Shipping Lines,COSCO Vietnam,9448815,563278300,Singapore,,,2011,,,334.00,88600,108691,,https://www.wikidata.org/wiki/Q83641795
-COSCO,COSCO Shipping Lines,CSCL Star,9466867,477963800,Hong Kong,,,2011,,,366,150853,155049.95,,https://www.wikidata.org/wiki/Q52379429
+COSCO,COSCO Shipping Lines,CSCL Star,9466867,477963800,Hong Kong,,,2011,,,366,151987,155049.95,,https://www.wikidata.org/wiki/Q52379429
 COSCO,COSCO Shipping Lines,CSCL Venus,9467251,477266800,Hong Kong,,,2011,,,366,150853,154477.05,,https://www.wikidata.org/wiki/Q52379437
 COSCO,COSCO Shipping Lines,CSCL Jupiter,9467263,477213400,Hong Kong,,,2011,,,365.50,158000,155480.2,,https://www.wikidata.org/wiki/Q65441135
-COSCO,COSCO Shipping Lines,CSCL Mercury,9467275,477229400,Hong Kong,,,2011,,,366,150853,155374,,https://www.wikidata.org/wiki/Q52379439
+COSCO,COSCO Shipping Lines,CSCL Mercury,9467275,477229400,Hong Kong,,,2011,,,366,151993,155374,,https://www.wikidata.org/wiki/Q52379439
 COSCO,COSCO Shipping Lines,CSCL Mars,9467287,477424600,Hong Kong,,,2011,,,366.07,150853,154638.9,,https://www.wikidata.org/wiki/Q52379445
-COSCO,COSCO Shipping Lines,CSCL Saturn,9467299,477274400,Hong Kong,,,2011,,,366,150853,155426,,https://www.wikidata.org/wiki/Q52379448
+COSCO,COSCO Shipping Lines,CSCL Saturn,9467299,477274400,Hong Kong,,,2011,,,366.07,150853,155426,,https://www.wikidata.org/wiki/Q52379448
 COSCO,COSCO Shipping Lines,CSCL Uranus,9467304,477423800,Hong Kong,,,2012,,,366,150853,155232.52,,https://www.wikidata.org/wiki/Q52379457
 COSCO,COSCO Shipping Lines,CSCL Neptune,9467316,477598400,Hong Kong,,,2012,,,366.1,150853,155263.7,,https://www.wikidata.org/wiki/Q84262450
 COSCO,COSCO Shipping Lines,Cosco Fortune,9472127,563277300,Singapore,,,2012,,,366,141823,140637,,https://www.wikidata.org/wiki/Q52379507
@@ -124,7 +129,7 @@ COSCO,COSCO Shipping Lines,COSCO Genoa,9484326,477077800,Hong Kong,,,2012,,,261.
 COSCO,COSCO Shipping Lines,COSCO Haifa,9484338,477077700,Hong Kong,,,2012,,,261.1,40465,49948.9,,https://www.wikidata.org/wiki/Q83640150
 COSCO,COSCO Shipping Lines,COSCO Istanbul,9484340,477464400,Hong Kong,,,2012,,,261.1,40465,49945,,https://www.wikidata.org/wiki/Q105769277
 COSCO,COSCO Shipping Lines,COSCO Jeddah,9484352,477464500,Hong Kong,,,2012,,,261.1,40465,49948,,https://www.wikidata.org/wiki/Q105769278
-COSCO,COSCO Shipping Lines,COSCO Piraeus,9484364,,Hong Kong,,,,,,261.1,40465,49997,,https://www.wikidata.org/wiki/Q143123665
+COSCO,COSCO Shipping Lines,COSCO Piraeus,9484364,477001700,Hong Kong,,,,,,261.1,40465,49997,,https://www.wikidata.org/wiki/Q143123665
 COSCO,COSCO Shipping Lines,COSCO Santos,9484376,477319300,Hong Kong,,,2013,,,261.1,40465,49959,,https://www.wikidata.org/wiki/Q105769279
 COSCO,COSCO Shipping Lines,COSCO Sao Paulo,9484388,477832200,Hong Kong,,,2013,,,261.1,40465,49962,,https://www.wikidata.org/wiki/Q105769280
 COSCO,COSCO Shipping Lines,COSCO Valencia,9484390,477832300,Hong Kong,,,2013,,,261.1,40465,49985,,https://www.wikidata.org/wiki/Q105769281
@@ -150,22 +155,22 @@ COSCO,COSCO Shipping Lines,Xin Wen Zhou,9523043,414736000,People's Republic of C
 COSCO,COSCO Shipping Lines,Xin Xu Zhou,9523081,414752000,People's Republic of China,,,2013,,,255,47917,66926,,https://www.wikidata.org/wiki/Q117025647
 COSCO,COSCO Shipping Lines,Xin Cang Zhou,9523093,414758000,People's Republic of China,,,2013,,,255,47917,67001,,https://www.wikidata.org/wiki/Q117025648
 COSCO,COSCO Shipping Lines,Xin Hui Zhou,9523108,414760000,People's Republic of China,,,2013,,,255,47917,66967,,https://www.wikidata.org/wiki/Q117025649
-COSCO,COSCO Shipping Lines,CSCL Spring,9645853,477257100,Hong Kong,,,2014,,,335.35,116603,121849,,https://www.wikidata.org/wiki/Q84263881
+COSCO,COSCO Shipping Lines,CSCL Spring,9645853,477257100,Hong Kong,,,2014,,,335.32,116603,121849,,https://www.wikidata.org/wiki/Q84263881
 COSCO,COSCO Shipping Lines,CSCL Summer,9645865,477293900,Hong Kong,,,2014,,,335.35,116603,121805,,https://www.wikidata.org/wiki/Q83631997
 COSCO,COSCO Shipping Lines,CSCL Winter,9645877,477117400,Hong Kong,,,2014,,,335.32,116603,121839.1,,https://www.wikidata.org/wiki/Q84263884
-COSCO,COSCO Shipping Lines,CSCL Bohai Sea,9645889,477441800,Hong Kong,,,2014,,,335.36,116603,121824,,https://www.wikidata.org/wiki/Q84263886
+COSCO,COSCO Shipping Lines,CSCL Bohai Sea,9645889,477441800,Hong Kong,,,2014,,,335.32,116603,121824,,https://www.wikidata.org/wiki/Q84263886
 COSCO,COSCO Shipping Lines,CSCL Autumn,9645891,477117900,Hong Kong,,,2014,,,334.94,116568,121269.9,,https://www.wikidata.org/wiki/Q84263862
-COSCO,COSCO Shipping Lines,CSCL Yellow Sea,9645906,477271300,Hong Kong,,,2014,,,334.96,116568,121193.6,,https://www.wikidata.org/wiki/Q84263863
+COSCO,COSCO Shipping Lines,CSCL Yellow Sea,9645906,477271300,Hong Kong,,,2014,,,335,116568,121193.6,,https://www.wikidata.org/wiki/Q84263863
 COSCO,COSCO Shipping Lines,CSCL East China Sea,9645918,477848700,Hong Kong,,,2014,,,335,116568,121185.5,,https://www.wikidata.org/wiki/Q84263865
 COSCO,COSCO Shipping Lines,CSCL South China Sea,9645920,477637600,Hong Kong,,,2014,,,335,116568,121147.1,,https://www.wikidata.org/wiki/Q84263867
-COSCO,COSCO Shipping Lines,CSCL Globe,9695121,477712400,Hong Kong,,,2014,,,399.67,187541,184320,,https://www.wikidata.org/wiki/Q18018931
+COSCO,COSCO Shipping Lines,CSCL Globe,9695121,477712400,Hong Kong,,,2014,,,399.67,188638,184320,,https://www.wikidata.org/wiki/Q18018931
 COSCO,COSCO Shipping Lines,CSCL Pacific Ocean,9695133,477712800,Hong Kong,,,2014,,,400,187541,184320,,https://www.wikidata.org/wiki/Q52380776
 COSCO,COSCO Shipping Lines,CSCL Atlantic Ocean,9695145,477967800,Hong Kong,,,2015,,,400,187541,184320,,https://www.wikidata.org/wiki/Q52380781
-COSCO,COSCO Shipping Lines,CSCL Indian Ocean,9695157,477476800,Hong Kong,,,2015,,,400,187541,184320,,https://www.wikidata.org/wiki/Q30688904
-COSCO,COSCO Shipping Lines,CSCL Arctic Ocean,9695169,477967700,Hong Kong,,,2015,,,400,187541,184320,,https://www.wikidata.org/wiki/Q30688907
-COSCO,COSCO Shipping Lines,Cosco Shipping Danube,9731913,,Hong Kong,,,2016,,,299.90,94623,111290,,https://www.wikidata.org/wiki/Q83651939
+COSCO,COSCO Shipping Lines,CSCL Indian Ocean,9695157,477476800,Hong Kong,,,2015,,,400,188638,184320,,https://www.wikidata.org/wiki/Q30688904
+COSCO,COSCO Shipping Lines,CSCL Arctic Ocean,9695169,477967700,Hong Kong,,,2015,,,399.67,187541,184320,,https://www.wikidata.org/wiki/Q30688907
+COSCO,COSCO Shipping Lines,Cosco Shipping Danube,9731913,477858800,Hong Kong,,,2016,,,299.90,94623,111290,,https://www.wikidata.org/wiki/Q83651939
 COSCO,COSCO Shipping Lines,COSCO Shipping Volga,9731925,477043200,Hong Kong,,,2017,,,299.9,94623,111244,,https://www.wikidata.org/wiki/Q104035968
-COSCO,COSCO Shipping Lines,COSCO Shipping Thames,9731937,,Hong Kong,,,,,,299.9,94623,111203,,https://www.wikidata.org/wiki/Q143123692
+COSCO,COSCO Shipping Lines,COSCO Shipping Thames,9731937,477333900,Hong Kong,,,,,,299.9,94623,111203,,https://www.wikidata.org/wiki/Q143123692
 COSCO,COSCO Shipping Lines,COSCO Shipping Seine,9731949,477057100,Hong Kong,,,2017,,,299.9,94623,111401,,https://www.wikidata.org/wiki/Q104035969
 COSCO,COSCO Shipping Lines,COSCO Shipping Rhine,9731951,477118600,Hong Kong,,,2017,,,299.9,94623,111189,,https://www.wikidata.org/wiki/Q101925008
 COSCO,COSCO Shipping Lines,COSCO Shipping Himalayas,9757840,477100300,Hong Kong,,,2017,,,366.00,154300,154520,,https://www.wikidata.org/wiki/Q83492888
@@ -181,11 +186,11 @@ COSCO,COSCO Shipping Lines,COSCO Shipping Leo,9783502,477157800,Hong Kong,,,2018
 COSCO,COSCO Shipping Lines,COSCO Shipping Capricorn,9783514,477168900,Hong Kong,,,2018,,,400.00,199000,197087,,https://www.wikidata.org/wiki/Q83493177
 COSCO,COSCO Shipping Lines,COSCO Shipping Gemini,9783526,477154700,Hong Kong,,,2018,,,399.82,194852,200224.7,,https://www.wikidata.org/wiki/Q83648424
 COSCO,COSCO Shipping Lines,COSCO Shipping Libra,9783538,477172700,Hong Kong,,,2018,,,399.72,194864,200216.9,,https://www.wikidata.org/wiki/Q83648427
-COSCO,COSCO Shipping Lines,COSCO Shipping Peony,9785744,,Hong Kong,,,,,,366,144927,145042,,https://www.wikidata.org/wiki/Q143123657
+COSCO,COSCO Shipping Lines,COSCO Shipping Peony,9785744,477168400,Hong Kong,,,,,,366,144927,145042,,https://www.wikidata.org/wiki/Q143123657
 COSCO,COSCO Shipping Lines,Cosco Shipping Azalea,9785756,477233300,Hong Kong,,,2019,,,366.60,143179,146513,,https://www.wikidata.org/wiki/Q83493608
-COSCO,COSCO Shipping Lines,COSCO Shipping Jasmine,9785768,,Hong Kong,,,,,,366,144927,145164,,https://www.wikidata.org/wiki/Q143123660
-COSCO,COSCO Shipping Lines,COSCO Shipping Orchid,9785770,,Hong Kong,,,,,,366,143179,146423.4,,https://www.wikidata.org/wiki/Q143123690
-COSCO,COSCO Shipping Lines,COSCO Shipping Camellia,9785782,,Hong Kong,,,,,,366,143179,146378,,https://www.wikidata.org/wiki/Q143123663
+COSCO,COSCO Shipping Lines,COSCO Shipping Jasmine,9785768,477183900,Hong Kong,,,,,,366,144927,145164,,https://www.wikidata.org/wiki/Q143123660
+COSCO,COSCO Shipping Lines,COSCO Shipping Orchid,9785770,477286200,Hong Kong,,,,,,366,143179,146423.4,,https://www.wikidata.org/wiki/Q143123690
+COSCO,COSCO Shipping Lines,COSCO Shipping Camellia,9785782,477286300,Hong Kong,,,,,,366,143179,146378,,https://www.wikidata.org/wiki/Q143123663
 COSCO,COSCO Shipping Lines,COSCO Shipping Sakura,9785794,477232200,Hong Kong,,,2018,,,366,143179,146507,,https://www.wikidata.org/wiki/Q143002616
 COSCO,COSCO Shipping Lines,Cosco Shipping Rose,9785809,477194800,Hong Kong,,,2018,,,366.00,148500,146713,,https://www.wikidata.org/wiki/Q83493498
 COSCO,COSCO Shipping Lines,COSCO Shipping Lotus,9785811,477269400,Hong Kong,,,,,,366,143179,146591.3,,https://www.wikidata.org/wiki/Q143002608
@@ -197,15 +202,15 @@ COSCO,COSCO Shipping Lines,Cosco Shipping Nebula,9795622,477194400,Hong Kong,,,2
 COSCO,COSCO Shipping Lines,COSCO Shipping Galaxy,9795634,477269300,Hong Kong,,,2019,,,399.9,216359,198069.5,,https://www.wikidata.org/wiki/Q136929228
 COSCO,COSCO Shipping Lines,COSCO Shipping Solar,9795646,477302900,Hong Kong,,,2019,,,399.8,216359,196000,,https://www.wikidata.org/wiki/Q104378070
 COSCO,COSCO Shipping Lines,COSCO Shipping Star,9795658,477318200,Hong Kong,,,2019,,,399.8,215553,197976,,https://www.wikidata.org/wiki/Q104378071
-COSCO,COSCO Shipping Lines,COSCO Shipping Planet,9795660,477345900,Hong Kong,,,2019,,,399.8,215553,198195,,https://www.wikidata.org/wiki/Q104378072
+COSCO,COSCO Shipping Lines,COSCO Shipping Planet,9795660,477345900,Hong Kong,,,2019,,,399.83,215553,198195,,https://www.wikidata.org/wiki/Q104378072
 COSCO,"China Ocean Shipping Co., Ltd.",Tian You,9823625,413494710,People's Republic of China,,,2018,,,189.99,26787,37077.4,,https://www.wikidata.org/wiki/Q97578340
-COSCO,COSCO Shipping Lines,COSCO Shipping Brazil,9945837,,Hong Kong,,,,,,335.9,146337,144774,,https://www.wikidata.org/wiki/Q143123686
-COSCO,COSCO Shipping Lines,COSCO Shipping Argentina,9945849,,Hong Kong,,,,,,335.9,146337,144653.3,,https://www.wikidata.org/wiki/Q143123668
-COSCO,COSCO Shipping Lines,COSCO Shipping Uruguay,9945851,,Hong Kong,,,,,,335.9,146337,144653,,https://www.wikidata.org/wiki/Q143123671
-COSCO,COSCO Shipping Lines,COSCO Shipping Mexico,9945863,,Hong Kong,,,,,,335.9,146329,144651.5,,https://www.wikidata.org/wiki/Q143123688
-COSCO,COSCO Shipping Lines,COSCO Shipping Peru,9945875,,Hong Kong,,,,,,335.9,146329,144699.6,,https://www.wikidata.org/wiki/Q143123674
-COSCO,COSCO Shipping Lines,COSCO Shipping Chile,9945887,,Hong Kong,,,,,,335.9,146329,144657,,https://www.wikidata.org/wiki/Q143123676
-COSCO,COSCO Shipping Lines,COSCO Shipping Yangpu,9945899,,Hong Kong,,,,,,366,157741,163684,,https://www.wikidata.org/wiki/Q143123679
-COSCO,COSCO Shipping Lines,COSCO Shipping Carnation,9945904,,Hong Kong,,,,,,366,157741,131016,,https://www.wikidata.org/wiki/Q143123651
-COSCO,COSCO Shipping Lines,COSCO Shipping Panama,9945916,,Hong Kong,,,,,,366,157741,163662.5,,https://www.wikidata.org/wiki/Q143123681
-COSCO,COSCO Shipping Lines,COSCO Shipping Lily,9945928,,Hong Kong,,,,,,366,157741,163737.7,,https://www.wikidata.org/wiki/Q143123653
+COSCO,COSCO Shipping Lines,COSCO Shipping Brazil,9945837,477921700,Hong Kong,,,,,,335.9,146337,144774,,https://www.wikidata.org/wiki/Q143123686
+COSCO,COSCO Shipping Lines,COSCO Shipping Argentina,9945849,477929400,Hong Kong,,,,,,335.9,146337,144653.3,,https://www.wikidata.org/wiki/Q143123668
+COSCO,COSCO Shipping Lines,COSCO Shipping Uruguay,9945851,477941600,Hong Kong,,,,,,335.9,146337,144653,,https://www.wikidata.org/wiki/Q143123671
+COSCO,COSCO Shipping Lines,COSCO Shipping Mexico,9945863,477965200,Hong Kong,,,,,,335.9,146329,144651.5,,https://www.wikidata.org/wiki/Q143123688
+COSCO,COSCO Shipping Lines,COSCO Shipping Peru,9945875,477015500,Hong Kong,,,,,,335.9,146329,144699.6,,https://www.wikidata.org/wiki/Q143123674
+COSCO,COSCO Shipping Lines,COSCO Shipping Chile,9945887,477113100,Hong Kong,,,,,,335.9,146329,144657,,https://www.wikidata.org/wiki/Q143123676
+COSCO,COSCO Shipping Lines,COSCO Shipping Yangpu,9945899,477138100,Hong Kong,,,,,,366,157741,163684,,https://www.wikidata.org/wiki/Q143123679
+COSCO,COSCO Shipping Lines,COSCO Shipping Carnation,9945904,477145900,Hong Kong,,,,,,366,157741,131016,,https://www.wikidata.org/wiki/Q143123651
+COSCO,COSCO Shipping Lines,COSCO Shipping Panama,9945916,477156900,Hong Kong,,,,,,366,157741,163662.5,,https://www.wikidata.org/wiki/Q143123681
+COSCO,COSCO Shipping Lines,COSCO Shipping Lily,9945928,477221600,Hong Kong,,,,,,366,157741,163737.7,,https://www.wikidata.org/wiki/Q143123653
