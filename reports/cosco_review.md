@@ -2,7 +2,7 @@
 
 ## 1. Current status
 - A GISIS batch (`reports/gisis_quickstatements.txt`, 9 lines) is ready, not run: it replaces four unsourced gross tonnages and adds one owner (section 2, items 5 and 6).
-- GISIS particulars are now captured for 19 ships: Full City, Maxine, and 17 more from screenshots dated 1 January 2027 (section 7.3). Section 11 lists the ships whose MMSI, flag, name, owner, call sign, gross tonnage or build date (inception) on Wikidata are missing or unsourced, with a GISIS link for each IMO. GISIS has not been checked for the other ships yet.
+- GISIS particulars are now captured for 31 ships: Full City, Maxine, and 29 more from screenshots dated 1 January 2027 (section 7.3). Section 11 lists the ships whose MMSI, flag, name, owner, call sign, gross tonnage or build date (inception) on Wikidata are missing or unsourced, with a GISIS link for each IMO. GISIS has not been checked for the other ships yet.
 - The fleet file, `data/wikidata/cosco.csv` (1 January pull from `main`), lists 210 ships. Full City (9073672) is not in it, but Wikidata still lists it under COSCO.
 - Lookups are complete for all 210 ships: IACS, CCS, DNV, Lloyd's (public results only), USCG PSIX, EU MRV, ITU MARS by IMO (128 found) and VesselFinder by IMO (210 found). ABS (19 ships) and GISIS (2 ships) were checked from screenshots you supplied. ITU name searches cover 55 of the 82 ships it did not find by IMO; ITU then refused requests (section 7.2). Equasis has no access. The data is in `reports/registers/`, described in section 7.
 - Batch 95857 removed the gross tonnage of 12 ships from Wikidata. Batch 95895 (the 12-line add-only file) restored it on 2 January, and verification passed (section 6). The 24-line file that ran as batch 95857 caused the loss. It has been replaced in the repo and must not be run again.
@@ -19,7 +19,8 @@
 5. **GISIS tonnage, 4 ships: batch ready, not run.** `reports/gisis_quickstatements.txt` (9 lines, decided 2 January). Wikidata's tonnage on CSCL Globe, CSCL Indian Ocean, CSCL Mercury and CSCL Star has no references, so those four values are removed, and the GISIS figures are added with GISIS references: 188,638, 188,638, 151,993 and 151,987. The batch also adds Fei Yun He's owner, COSCO Shipping Lines (Q2677734), from 2000.
 6. **Owner for COSCO Antwerp.** The GISIS owner is COSCO Shipholdings UK Ltd, a group company. Wikidata has no item under that name (exact label search, 2 January), and creating one is a new step. Create the item, or leave the owner missing?
 7. **Owners from the second GISIS set.** Five group owners are in `reports/gisis_owner_quickstatements.txt` (5 lines, lint 0 errors, preview 0 failing), adding COSCO Shipping Lines (Q2677734) for Ling Yun He, Qing Yun He, Teng Yun He, Tian An He and Tian Bao He, from the GISIS effective dates. Tian Fu He's owner is Shanghai Ocean Shipping Co Ltd, which has COSCO Plaza as its address, and Tian Chang He's is PanAsia Shipping Co Ltd. Are either of those COSCO group companies?
-8. **Equasis screenshots**, for the ships below, when convenient.
+8. **Owners from the third GISIS set.** Tian Yun He's owner is COSCO Shipping Lines, which is in its own one-line batch, `reports/gisis_owner_set3_quickstatements.txt` (lint 0 errors, preview 0 failing). Three other owners are not in the batch: Hainan COSCO Shipping (Tian Xing He), COSCO Shipping Development (Xin Cang Zhou), and Shanghai Xin Yuan Hai Ji (six ships: Xin Bei Lun, Xin Chi Wan, Xin Chong Qing, Xin Da Lian, Xin Dan Dong and Xin Fang Cheng). The first two have COSCO in their names. Shanghai Xin Yuan Hai Ji has no COSCO name, but its address is the COSCO Shipping Development building. Are these group companies?
+9. **Equasis screenshots**, for the ships below, when convenient.
 
 Equasis ship folder screenshots (name, flag and company history):
 
@@ -357,7 +358,7 @@ All 210 ships are in `reports/registers/`. Each file has one row per ship and, w
 | `cosco_lloyds_register.csv` | 28 | 28 | Summary only (class status, owner, build date, flag). Lloyd's does not publish more |
 | `cosco_itu_mars.csv` | 211 | 128 of 210 by IMO | ITU MARS search by IMO for all 210 ships, with the search row and every detail field for each hit. The last row is a name search for XIN China, which found nothing. Also keeps ITU's update date for each record |
 | `cosco_vesselfinder.csv` | 211 | 210 of 210 | VesselFinder details page by IMO for all 210 ships, with the AIS capture date ("Position Received") and the vessel's history. Owner and builder are hidden on the free page, so those fields are blank |
-| `cosco_gisis.csv` | 19 | 19 | IMO GISIS public ship particulars, from screenshots you supplied (Full City and Maxine, then 17 more dated 1 January 2027). Gives status, flag and owner history and the registered owner's IMO company number. Not a class register |
+| `cosco_gisis.csv` | 31 | 31 | IMO GISIS public ship particulars, from screenshots you supplied (Full City and Maxine, then 29 more dated 1 January 2027). Gives status, flag and owner history and the registered owner's IMO company number. Not a class register |
 | `cosco_abs.csv` | 19 | 19 | ABS Record requires accepting its terms of use, so it was not searched directly. Details from screenshots for all 19 ships |
 
 The register records show each register's own owner and operator fields, not a verified operator.
@@ -385,6 +386,8 @@ Ten more ships were captured from screenshots dated 1 January 2027: COSCO Antwer
 - **Flag history:** COSCO Antwerp was under Hong Kong, China until 2009-02. Lakonia is listed under Liberia from 2025-04, and under Hong Kong, China from 2015-02 until then. Wikidata's flag for Lakonia is Liberia, which matches GISIS's current flag, but the period from 2015-02 to 2025-04 is not on Wikidata.
 
 Seven more ships were captured from screenshots dated 1 January 2027: Ling Yun He, Qing Yun He, Teng Yun He, Tian An He, Tian Bao He, Tian Chang He and Tian Fu He. Compared with Wikidata on 2 January, MMSI, call sign, gross tonnage and flag agree for all seven. Build date (P571) and owner are missing on Wikidata for all seven. Five of them are owned by COSCO Shipping Lines, and the batch in section 2, item 7 adds that owner. Tian Chang He's registered owner is PanAsia Shipping Co Ltd and Tian Fu He's is Shanghai Ocean Shipping Co Ltd (section 2, item 7).
+
+Twelve more ships were captured from screenshots dated 1 January 2027: Ulsan, Volans, Tian Shun He, Tian Xing He, Tian Yun He, Xin Bei Lun, Xin Cang Zhou, Xin Chi Wan, Xin Chong Qing, Xin Da Lian, Xin Dan Dong and Xin Fang Cheng. MMSI, call sign, gross tonnage and flag agree with Wikidata for all twelve, and so does the current flag. Wikidata has no build date (P571) or owner for any of them. Tian Yun He's owner, COSCO Shipping Lines, is in the batch in section 2, item 8. The other owners are listed in section 2, item 8.
 
 ### 7.4 USCG and EU MRV
 | File | Rows | Coverage | Notes |
@@ -462,9 +465,9 @@ The renamed and reflagged Costamare ships may still carry old MMSI numbers on Wi
 
 ## 11. Ships to check in GISIS
 
-GISIS is the IMO ship-particulars database. A lookup there could supply or source seven properties: MMSI (P587), flag (P8047), official name (P1448), owner (P127), call sign (P2317), gross tonnage (P1093) and [build date](https://www.wikidata.org/wiki/Property:P571) (inception, P571). A property counts here if Wikidata has no statement for it (**missing**), or has one with no reference (**unsourced**). Ships are sorted by how many of the seven could be filled, most first. Each IMO links to its GISIS record. GISIS has been captured for 19 ships (section 7.3), and the other ships have not been queried, since GISIS needs manual access. The links below go to each ship's GISIS page for manual lookup.
+GISIS is the IMO ship-particulars database. A lookup there could supply or source seven properties: MMSI (P587), flag (P8047), official name (P1448), owner (P127), call sign (P2317), gross tonnage (P1093) and [build date](https://www.wikidata.org/wiki/Property:P571) (inception, P571). A property counts here if Wikidata has no statement for it (**missing**), or has one with no reference (**unsourced**). Ships are sorted by how many of the seven could be filled, most first. Each IMO links to its GISIS record. GISIS has been captured for 31 ships (section 7.3), and the other ships have not been queried, since GISIS needs manual access. The links below go to each ship's GISIS page for manual lookup.
 
-Owner is missing on 192 ships and build date (P571) on 189. Flag is present and referenced on every ship. 62 MMSI, name, call sign and GT values have no reference.
+Owner is missing on 180 ships and build date (P571) on 177. Flag is present and referenced on every ship. 50 MMSI, name, call sign and GT values have no reference.
 
 | Ship | GISIS lookup | Wikidata | MMSI | Flag | Name | Owner | Call sign | GT | [Build date](https://www.wikidata.org/wiki/Property:P571) | To fill |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -485,20 +488,8 @@ Owner is missing on 192 ships and build date (P571) on 189. Flag is present and 
 |  Tian Li He | [9400552](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400552) | [Q86059405](https://www.wikidata.org/wiki/Q86059405) | — | — | unsourced | missing | — | — | missing | 3 |
 |  Tian Qing He | [9437555](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9437555) | [Q86061189](https://www.wikidata.org/wiki/Q86061189) | — | — | unsourced | missing | — | — | missing | 3 |
 |  Tian Sheng He | [9437543](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9437543) | [Q86061186](https://www.wikidata.org/wiki/Q86061186) | — | — | unsourced | missing | — | — | missing | 3 |
-|  Tian Shun He | [9300312](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9300312) | [Q105303321](https://www.wikidata.org/wiki/Q105303321) | unsourced | — | — | missing | — | — | missing | 3 |
-|  Tian Xing He | [9400526](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400526) | [Q105767074](https://www.wikidata.org/wiki/Q105767074) | unsourced | — | — | missing | — | — | missing | 3 |
 |  Tian Xiu He | [9400540](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400540) | [Q86059403](https://www.wikidata.org/wiki/Q86059403) | — | — | unsourced | missing | — | — | missing | 3 |
-|  Tian Yun He | [9400514](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400514) | [Q105767073](https://www.wikidata.org/wiki/Q105767073) | unsourced | — | — | missing | — | — | missing | 3 |
-|  Ulsan | [9243306](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9243306) | [Q84260510](https://www.wikidata.org/wiki/Q84260510) | — | — | — | missing | — | unsourced | missing | 3 |
-|  Volans | [9430777](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9430777) | [Q84262096](https://www.wikidata.org/wiki/Q84262096) | — | — | — | missing | — | unsourced | missing | 3 |
-|  Xin Bei Lun | [9309966](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9309966) | [Q105321701](https://www.wikidata.org/wiki/Q105321701) | unsourced | — | — | missing | — | — | missing | 3 |
-|  Xin Cang Zhou | [9523093](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9523093) | [Q117025648](https://www.wikidata.org/wiki/Q117025648) | unsourced | — | — | missing | — | — | missing | 3 |
 |  Xin Chang Sha | [9312559](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9312559) | [Q83489388](https://www.wikidata.org/wiki/Q83489388) | — | — | unsourced | missing | — | — | missing | 3 |
-|  Xin Chi Wan | [9304772](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9304772) | [Q105321514](https://www.wikidata.org/wiki/Q105321514) | unsourced | — | — | missing | — | — | missing | 3 |
-|  Xin Chong Qing | [9262118](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9262118) | [Q117024080](https://www.wikidata.org/wiki/Q117024080) | unsourced | — | — | missing | — | — | missing | 3 |
-|  Xin Da Lian | [9234331](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9234331) | [Q117023624](https://www.wikidata.org/wiki/Q117023624) | unsourced | — | — | missing | — | — | missing | 3 |
-|  Xin Dan Dong | [9312597](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9312597) | [Q105333751](https://www.wikidata.org/wiki/Q105333751) | unsourced | — | — | missing | — | — | missing | 3 |
-|  Xin Fang Cheng | [9309930](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9309930) | [Q105321698](https://www.wikidata.org/wiki/Q105321698) | unsourced | — | — | missing | — | — | missing | 3 |
 |  Xin Fei Zhou | [9337937](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9337937) | [Q105765028](https://www.wikidata.org/wiki/Q105765028) | unsourced | — | — | missing | — | — | missing | 3 |
 |  Xin Fu Zhou | [9304796](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9304796) | [Q52375125](https://www.wikidata.org/wiki/Q52375125) | unsourced | — | — | missing | — | — | missing | 3 |
 |  Xin Hai Kou | [9309954](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9309954) | [Q105321700](https://www.wikidata.org/wiki/Q105321700) | unsourced | — | — | missing | — | — | missing | 3 |
