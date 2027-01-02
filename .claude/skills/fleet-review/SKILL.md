@@ -122,6 +122,8 @@ The preview is complete only if its last line counts the commands (`… commands
 
 There must be no errors, no failing lines and no new problems. Read every change of current flag or operator that the preview lists, and tell the user about them.
 
+A unit clash is a quantity line whose amount matches a value on Wikidata, but whose unit differs: 349 metres against a unitless 349, for example. Preview counts each one as an error, and verify prints it under the line it affects. Fix the unit in the batch, or in Wikidata if the batch is right.
+
 ## 6. Hand over, then verify
 
 Send the file with a short account of what it does. When the user has run it:
