@@ -324,7 +324,7 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 - **Svitzer Heimdal:** ABS and IACS spell it Heimdal; Q114353922 has Heimdahl.
 - **Svitzer Isabela:** the ABS flag history goes from the Commonwealth of Dominica (2022) to the Dominican Republic (2025). Confirm the first with a second source.
 - **Svitzer Denise:** ABS shows the rename from Alianca Minuano on 23 April 2019. Q83652458 still has the old name.
-- **Statia Express:** the ITU MARS record is out of date (updated 1 May 2015). It gives the Marshall Islands, call sign V7TT3 and MMSI 538003879. ABS shows the British Virgin Islands since 26 June 2018 with call sign ZJL2064, and VesselFinder gives MMSI 378113000. Do not add 538003879 as the current MMSI.
+- **Statia Express:** the ITU MARS record is out of date (updated 1 May 2015). It gives the Marshall Islands, call sign V7TT3 and MMSI 538003879. ABS shows the British Virgin Islands since 26 June 2018 with call sign ZJL2064, and VesselFinder gives MMSI 378113000. 538003879 goes on Wikidata only as a 2015 value (point in time); a newer MMSI takes precedence.
 - **Svitzer Cassino:** the ABS name history also has the spellings "Casino" and "Cassino.", which look like typing errors.
 
 ## Svitzer Echo is now OSL Stellar
