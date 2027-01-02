@@ -264,7 +264,7 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 
 ## ABS full records
 
-62 ships, from your screenshots. All fields are in `lookups/abs.csv`.
+70 ships, from your screenshots. All fields are in `lookups/abs.csv`.
 
 | Name | IMO | Flag / port | Registered owner | Built | GT | LOA (m) |
 |---|---|---|---|---|---|---|
@@ -330,6 +330,14 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 | Svitzer Sohar | 9844320 | Oman / Muscat | SVITZER SOHAR LLC | 2020-03-27, Sanmar Denizcilik Makina Ve Ticaret A.S. | 499 | 29.4 |
 | Svitzer Sonia | 9787883 | Federative Republic of Brazil / Rio de Janeiro | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2018-01-09, Inace Industria Naval Do Ceara S/A | 235 | 23.8 |
 | Svitzer Taurus | 9960409 | Netherlands / Ijmuiden | SVITZER EUROPE HOLDING BV | 2024-08-05, Sanmar Denizcilik Makina Ve Ticaret A.S. | 362 | 25.9 |
+| Svitzer Tempest | 9793076 | Netherlands / Ijmuiden | SVITZER EUROMED BV | 2016-06-16, Damen Shipbuilding & Cooperation B.V. | 293 | 28.67 |
+| Svitzer Thames | 9795804 | United Kingdom / London | SVITZER MARINE LTD. | 2021-03-22, Damen Marine Components Netherlands B.V. | 450 | 32.7 |
+| Svitzer Vale | 9831921 | Denmark / Skagen | not in screenshots | 2018-03-27, Sanmar Denizcilik Makina Ve Ticaret A.S. | 340 | 25.3 |
+| Svitzer Vestri | 9898905 | Denmark / Hirtshals | EM.Z. SVITZER A/S | 2020-11-21, Med Marine Kilavuzluk Ve Romorkor Hizmetleri Ins. San. Ve Tic. A.S. | not shown | 23 |
+| Svitzer Zoe | 9787857 | Federative Republic of Brazil / Rio de Janeiro | not in screenshots | 2017-07-14, Inace Industria Naval Do Ceara S/A | 235 | 23.8 |
+| Telstar | 9796066 | Netherlands / Ijmuiden | SVITZER NETHERLANDS B.V. | 2016-09-16, Ihc Merwede Shipyard | 303 | 25.45 |
+| Triton | 9451537 | Netherlands / Ijmuiden | SVITZER NETHERLANDS B.V. | 2008-04-11, Dearsan Gemi Insa San. A.S. | 476 | 32 |
+| Twc Artemis | 9765172 | Canada / Vancouver, BC | TIDEWATER TRANSPORTATION CANADA, INC. | 2015-09-01, Damen Shipyards Changde Co Ltd | 155 | 22.73 |
 
 - **Do not use:** Arthur, Atanásio, Cassino, Copacabana and Encantadas show a design deadweight of 1893 t against about 105–121 t assigned, Jorge D. shows 1823 t against 120 t, Karsada 480 t against 260 t, Meridian 500 t against 112 t, Monte K.T. 1893 t against 123 t, Santa Clara 480 t against 260 t, Monte Cristi shows 1 t, and Catuan I shows 1 t. Atanásio shows a design draft of 5.8 m on a 4.4 m depth.
 - **Svitzer Bolbok:** ABS and VesselFinder give the flag as Philippines, but ABS still shows the call sign J8B6391, a Saint Vincent one. Check the call sign before using it. Svitzer Karsada is the same: flag Philippines since 30 December 2023, call sign J8B6392. So is Svitzer Santa Clara: Philippines since the same date, call sign J8B6377. Svitzer Rivas shows J8B6331 under the Dominican Republic flag.
@@ -337,6 +345,8 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 - **Svitzer Manzanillo:** ABS dates the name and the Dominican Republic flag to 18 April 2017, nine years before its 2026 date of build, and the contract date (9 September 2025) is after steel cutting and keel laying. Do not use these dates. It was built as Kocacay X, and IACS entries dated December 2026 still use that name, so the rename looks recent. The ABS timeline does not show it.
 - **Svitzer Taurus:** ABS gives the call sign as '65953 PHAB', which looks like two fields run together. Confirm it before using it.
 - **Svitzer Setimio:** ABS dates steel cutting four days after keel laying.
+- **Svitzer Vestri:** ABS puts OZQS2 in the official number field and leaves call sign empty. OZQS2 looks like a Danish call sign, so do not use it as an official number.
+- **Twc Artemis (IMO 9765172):** ABS shows it left the Svitzer name (Svitzer Yuma) in January 2023 and is now registered in Canada to Tidewater Transportation Canada. It looks like it has left the fleet.
 - **Svitzer Jorge D.:** the ABS history first has the spelling Switzer, for one day in May 2021.
 - **Fields hidden by the page footer:** number of crew for Jupiter and Karsada, net tonnage for Jupiter, gross tonnage for Karsada and breadth for Liwa are left blank.
 - **Svitzer Balder:** class state is "Class Contemplated", not yet "Classed". The same applies to Svitzer Encantadas.
@@ -442,7 +452,7 @@ From your screenshots of IMO GISIS (pages updated 2027-01-01). IMO 9841720 (Svit
 
 ## Ships needing a manual data pull
 
-### ABS (12 ships)
+### ABS (4 ships)
 
 The search results give only name, class number, IMO number and type, so each ship still needs its full record. Screenshots are enough. Ships with no IMO number have no link: search by class number.
 
@@ -452,14 +462,6 @@ The search results give only name, class number, IMO number and type, so each sh
 | Statia Salute | none | 08188687 | operator | none |
 | Statia Victory | none | 09212123 | operator | none |
 | Svitzer Kane | none | 17272473 | name; owner | none |
-| Svitzer Tempest | 9793076 | 16281979 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9793076) |
-| Svitzer Thames | 9795804 | 21285249 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9795804) |
-| Svitzer Vale | 9831921 | 18268979 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9831921) |
-| Svitzer Vestri | 9898905 | 20284359 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898905) |
-| Svitzer Zoe | 9787857 | 17265837 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787857) |
-| Telstar | 9796066 | 16281975 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9796066) |
-| Triton | 9451537 | 08281978 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9451537) |
-| Twc Artemis | 9765172 | 15288851 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9765172) |
 
 ### Bureau Veritas (1 ship)
 
