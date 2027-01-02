@@ -1,7 +1,7 @@
 # COSCO container fleet review (updated 2 January 2027)
 
 ## 1. Current status
-- Section 11 lists the ships whose MMSI, flag, name, owner, call sign, gross tonnage or build date (inception) on Wikidata are missing or unsourced, with a GISIS link for each IMO. GISIS has not been checked for them yet.
+- GISIS particulars are now captured for 12 ships: Full City, Maxine, and ten more from screenshots dated 1 January 2027 (section 7.3). Section 11 lists the ships whose MMSI, flag, name, owner, call sign, gross tonnage or build date (inception) on Wikidata are missing or unsourced, with a GISIS link for each IMO. GISIS has not been checked for the other ships yet.
 - The fleet file, `data/wikidata/cosco.csv` (1 January pull from `main`), lists 210 ships. Full City (9073672) is not in it, but Wikidata still lists it under COSCO.
 - Lookups are complete for all 210 ships: IACS, CCS, DNV, Lloyd's (public results only), USCG PSIX, EU MRV, ITU MARS by IMO (128 found) and VesselFinder by IMO (210 found). ABS (19 ships) and GISIS (2 ships) were checked from screenshots you supplied. ITU name searches cover 55 of the 82 ships it did not find by IMO; ITU then refused requests (section 7.2). Equasis has no access. The data is in `reports/registers/`, described in section 7.
 - Batch 95857 removed the gross tonnage of 12 ships from Wikidata. Batch 95895 (the 12-line add-only file) restored it on 2 January, and verification passed (section 6). The 24-line file that ran as batch 95857 caused the loss. It has been replaced in the repo and must not be run again.
@@ -15,7 +15,9 @@
 2. **Finish the ITU name search for the remaining 27 ships.** ITU refused requests with HTTP 403 at ship 56 of 82, so those 27 were not searched (section 7.2). Retry later, or leave as is?
 3. **Existing values that differ from the register.** VesselFinder and Wikidata round differently, so many lengths, beams and deadweights differ only in rounding. About 200 such cases are not changed. Do you want any of them updated?
 4. **TEU held back, 10 ships.** Eight have a register figure that differs from Wikidata: COSCO Pacific, Cosco Kaohsiung and COSCO Taicang (10,020 on Wikidata, 10,000 in ABS), COSCO Spain (13,350 against 13,360), Cosco England and COSCO Denmark (13,386 against 13,360), COSCO Shipping Yangpu and Carnation (16,136 against 16,000). Two have no reference: Cosco Philippines and Cosco Malaysia (8,500 each). Should the register figure replace the Wikidata figure for the eight, and should the two be sourced or left?
-5. **Equasis screenshots**, for the ships below, when convenient.
+5. **GISIS gross tonnage that differs from Wikidata, 4 ships.** CSCL Globe and CSCL Indian Ocean: GISIS 188,638, Wikidata 187,541. CSCL Mercury: GISIS 151,993, Wikidata 150,853. CSCL Star: GISIS 151,987, Wikidata 150,853. Should the GISIS figures be added alongside, or left as they are?
+6. **Owners from GISIS.** Most of the ten GISIS owners are single-ship companies (for example CSCL Globe Shipping Co Ltd, Timpson Shipping Co and Spedding Shipping Co), which the skill says not to add. COSCO Shipholdings UK Ltd (COSCO Antwerp) and COSCO Shipping Lines Co Ltd (Fei Yun He) are group companies. Add the group owners only, or leave all owners missing?
+7. **Equasis screenshots**, for the ships below, when convenient.
 
 Equasis ship folder screenshots (name, flag and company history):
 
@@ -353,7 +355,7 @@ All 210 ships are in `reports/registers/`. Each file has one row per ship and, w
 | `cosco_lloyds_register.csv` | 28 | 28 | Summary only (class status, owner, build date, flag). Lloyd's does not publish more |
 | `cosco_itu_mars.csv` | 211 | 128 of 210 by IMO | ITU MARS search by IMO for all 210 ships, with the search row and every detail field for each hit. The last row is a name search for XIN China, which found nothing. Also keeps ITU's update date for each record |
 | `cosco_vesselfinder.csv` | 211 | 210 of 210 | VesselFinder details page by IMO for all 210 ships, with the AIS capture date ("Position Received") and the vessel's history. Owner and builder are hidden on the free page, so those fields are blank |
-| `cosco_gisis.csv` | 2 | 2 | IMO GISIS public ship particulars, from screenshots you supplied. Gives status, flag and owner history and the registered owner's IMO company number. Not a class register |
+| `cosco_gisis.csv` | 12 | 12 | IMO GISIS public ship particulars, from screenshots you supplied (Full City and Maxine, then ten more dated 1 January 2027). Gives status, flag and owner history and the registered owner's IMO company number. Not a class register |
 | `cosco_abs.csv` | 19 | 19 | ABS Record requires accepting its terms of use, so it was not searched directly. Details from screenshots for all 19 ships |
 
 The register records show each register's own owner and operator fields, not a verified operator.
@@ -371,6 +373,14 @@ On 2 January 2027, one script searched each of the 210 ships by IMO on ITU MARS 
 ABS Record requires accepting its terms, so the 19 ABS ships come from screenshots you supplied, all taken the same day. ABS gives the builder and yard number for most of them, and the owner for all except COSCO France and COSCO Oceania. ABS gives no MMSI or service date, so those stay missing. The detail for each ship is in `cosco_abs.csv`.
 
 GISIS was checked for Full City and Maxine from your screenshots. It gives status, flag and owner history and the registered owner's IMO company number. It is not a class register.
+
+Ten more ships were captured from screenshots dated 1 January 2027: COSCO Antwerp, CSCL Globe, CSCL Indian Ocean, CSCL Mercury, CSCL Star, Areopolis, Fan Ya Guang Zhou, Fan Ya Tian Jin, Fei Yun He and Lakonia. Each is in `cosco_gisis.csv`. Compared with Wikidata on 2 January:
+
+- **Agree:** MMSI and call sign for all ten, gross tonnage for six, and the current flag for all ten (COSCO Antwerp is United Kingdom, as VesselFinder shows).
+- **Gross tonnage differs:** CSCL Globe and CSCL Indian Ocean (GISIS 188,638, Wikidata 187,541), CSCL Mercury (151,993 against 150,853) and CSCL Star (151,987 against 150,853). Question 5 in section 2.
+- **Build date missing on Wikidata:** all ten. GISIS gives the month of build, for example 2001-09 for COSCO Antwerp. These can be added once the references are settled.
+- **Owner missing on Wikidata:** all ten. The GISIS owners are listed in section 2, question 6.
+- **Flag history:** COSCO Antwerp was under Hong Kong, China until 2009-02. Lakonia is listed under Liberia from 2025-04, and under Hong Kong, China from 2015-02 until then. Wikidata's flag for Lakonia is Liberia, which matches GISIS's current flag, but the period from 2015-02 to 2025-04 is not on Wikidata.
 
 ### 7.4 USCG and EU MRV
 | File | Rows | Coverage | Notes |
@@ -448,7 +458,7 @@ The renamed and reflagged Costamare ships may still carry old MMSI numbers on Wi
 
 ## 11. Ships to check in GISIS
 
-GISIS is the IMO ship-particulars database. A lookup there could supply or source seven properties: MMSI (P587), flag (P8047), official name (P1448), owner (P127), call sign (P2317), gross tonnage (P1093) and [build date](https://www.wikidata.org/wiki/Property:P571) (inception, P571). A property counts here if Wikidata has no statement for it (**missing**), or has one with no reference (**unsourced**). Ships are sorted by how many of the seven could be filled, most first. Each IMO links to its GISIS record. GISIS has not been queried for these ships (its site needs manual access), so nothing below comes from GISIS yet.
+GISIS is the IMO ship-particulars database. A lookup there could supply or source seven properties: MMSI (P587), flag (P8047), official name (P1448), owner (P127), call sign (P2317), gross tonnage (P1093) and [build date](https://www.wikidata.org/wiki/Property:P571) (inception, P571). A property counts here if Wikidata has no statement for it (**missing**), or has one with no reference (**unsourced**). Ships are sorted by how many of the seven could be filled, most first. Each IMO links to its GISIS record. GISIS has been captured for twelve ships (section 7.3), and the other ships have not been queried, since GISIS needs manual access. The links below go to each ship's GISIS page for manual lookup.
 
 Owner is missing on 209 ships and build date (P571) on 206. Flag is present and referenced on every ship. 84 MMSI, name, call sign and GT values have no reference.
 
