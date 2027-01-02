@@ -375,171 +375,193 @@ Its search returned server errors to scripted requests. There is no per-ship lin
 |---|---|---|
 | Svitzer Thames | 9795804 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
 
-### ITU MARS (152 ships and 7 names)
+### ITU MARS (152 ships and 7 names not searched, 1 record not opened)
 
-The site refused a request (HTTP 403) partway through both runs (2027-01-01 and 2027-01-02), and each run stopped there. There is no per-ship link until a ship has been searched: open the [ship station search](https://mmsapp.itu.int/mmsapp/ShipStation/list) and enter the IMO number under Vessel ID Number, or the name.
+The site refused a request (HTTP 403) partway through both runs (2027-01-01 and 2027-01-02), and each run stopped there.
 
-| Name | IMO |
+ITU gives a ship its own page link only after a search finds it, so **search page** links below all open the same form. Enter the IMO number under Vessel ID Number (or the name under Ship Name), search, open the ship and screenshot the whole particulars page.
+
+#### Direct link (1)
+
+Found by the search, but the page was not retrieved.
+
+| Name | IMO | Item lacks | Link |
+|---|---|---|---|
+| Statia Express | 9417971 | MMSI | [ship page](https://mmsapp.itu.int/mmsapp/shipstation/one/337006) |
+
+#### Most useful: the Wikidata item lacks MMSI, call sign or flag (71)
+
+| Name | IMO | Item lacks | Link |
+|---|---|---|---|
+| Lomax | 9657832 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Sanmar Terminal Xv | 9788124 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Statia Glory | 9417995 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Statia Reliant | 9417983 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Statia Sunrise | 9418004 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Abaco | 9949338 | flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Amstel | 9771133 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Angola | 9581564 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Bargate | 9701970 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Beta | 9592410 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Bolbok | 9950155 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Bondi | 9735086 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Boodie | 9673953 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Catuan I | 9788253 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Deben | 9695585 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Denise | 9819624 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Dilmun | 9736274 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Dugong | 9673965 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Echo | 9592513 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Edda | 9898929 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Eleanor | 9820623 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Elias D. | 9840946 | MMSI, call sign, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Embla | 9898917 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Eston | 9701968 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Euro | 9673941 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Flinders | 9783095 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Foxtrot | 9592525 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Gaia | 9602447 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Genaro | 9819636 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Geo | 9602459 | MMSI, call sign, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Heimdal | 9788174 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Heron | 9578581 | MMSI, call sign, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Jubilee | 9963920 | MMSI, call sign, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Karsada | 9944120 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Kent | 9695602 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer London | 9695511 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Macquarie | 9581631 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Maria Darian | 9727742 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Mercurius | 9695523 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Monte Cristi | 9788241 | flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Naiad | 9581629 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Nana | 9581643 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Nereid | 9581617 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Newton | 9819246 | MMSI, call sign, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Otway | 9679828 | MMSI, call sign, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Padrao | 9581590 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Palmerston | 9803857 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Perentie | 9673977 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Pinda | 9581605 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Pontoon | 9841720 | MMSI, call sign, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Ran | 9760847 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Redhead | 9848182 | MMSI, call sign, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Rivas | 9931434 | flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Rota | 9760859 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Sahwa | 9765237 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Soyo | 9581588 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Stockton | 9581655 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Stokes | 9803845 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Tempest | 9793076 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Thames | 9795804 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Titan | 9780055 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Trident | 9769398 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Tylos | 9736262 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Vale | 9831921 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Venture | 9650107 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Venus | 9681053 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Vestri | 9898905 | MMSI, call sign, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Vision | 9650092 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Zaire | 9581576 | call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Tancred | 9654127 | MMSI, call sign, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Telstar | 9796066 | MMSI, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+
+#### The item already has all three (81)
+
+| Name | IMO | Item lacks | Link |
+|---|---|---|---|
+| Lynx | 9804045 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Sprightly | 9654139 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Abrolhos | 9881275 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Adira | 9788112 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Aplaya | 9944106 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Arthur | 9956226 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Atanásio | 9956240 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Avon | 9788162 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Babitonga | 9997414 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Barka | 9873876 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Barracuda | 9627198 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Bass | 9783100 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Beata | 9760835 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Bilby | 9965150 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Chirripo | 9788136 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Chittagong | 9843493 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Dhaka | 9820556 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Dorado | 9965162 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Dragon | 9965174 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Dugite | 9768411 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Eduardo | 9840960 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Elizabeth | 9965136 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Elmina | 9957086 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Estelle | 9984144 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Eureka | 9783083 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Evros | 9957098 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Freeport | 9681027 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Ganges | 9756468 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Glenrock | 9795866 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Gwardar | 9768435 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Hanne | 9688609 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Irlanda D. | 9819648 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Isabela | 9945370 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Jamil Darian | 9787869 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Joaquim R. | 9840958 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Jorge D. | 9956238 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Jupiter | 9878254 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Kadala | 9768409 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Khulna | 9820568 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Kikonas | 9965887 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Kingfisher | 9965186 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Koombana | 9905461 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Liwa | 9861158 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Lynx | 9578555 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Maimon | 9760823 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Marlston | 9920473 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Meridian | 9834167 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Monarch | 9756470 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Monte K.T. | 9956252 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Mulga | 9768423 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer North | 9881263 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Orfeas | 9965899 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Pacuare | 9788148 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Port Said 1 | 9858125 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Port Said 2 | 9858137 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Port Said 3 | 9930703 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Rangpur | 9820570 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Reventazon | 9788150 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Roberto M. | 9840934 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Rocha Pedro | 9997402 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Rowley | 9965198 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Ruby | 9851000 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Saham | 9873539 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Santa Clara | 9944118 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Santo Nino | 9965904 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Setimio | 9787871 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Shinas | 9873527 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Sohar | 9844320 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Sonia | 9787883 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Suez 1 | 9892913 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Suez 2 | 9892925 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Suez 3 | 9930715 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Sutor | 9765249 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Swift | 9578579 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Taurus | 9960409 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Typhoon | 9780067 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Waratah | 9667801 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Wilu | 9881287 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Zoe | 9787857 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Triton | 9451537 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Twc Artemis | 9765172 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+
+#### Names with no IMO number (7)
+
+| Name | Link |
 |---|---|
-| Lomax | 9657832 |
-| Lynx | 9804045 |
-| Sanmar Terminal Xv | 9788124 |
-| Sprightly | 9654139 |
-| Statia Glory | 9417995 |
-| Statia Reliant | 9417983 |
-| Statia Sunrise | 9418004 |
-| Svitzer Abaco | 9949338 |
-| Svitzer Abrolhos | 9881275 |
-| Svitzer Adira | 9788112 |
-| Svitzer Amstel | 9771133 |
-| Svitzer Angola | 9581564 |
-| Svitzer Aplaya | 9944106 |
-| Svitzer Arthur | 9956226 |
-| Svitzer Atanásio | 9956240 |
-| Svitzer Avon | 9788162 |
-| Svitzer Babitonga | 9997414 |
-| Svitzer Bargate | 9701970 |
-| Svitzer Barka | 9873876 |
-| Svitzer Barracuda | 9627198 |
-| Svitzer Bass | 9783100 |
-| Svitzer Beata | 9760835 |
-| Svitzer Beta | 9592410 |
-| Svitzer Bilby | 9965150 |
-| Svitzer Bolbok | 9950155 |
-| Svitzer Bondi | 9735086 |
-| Svitzer Boodie | 9673953 |
-| Svitzer Catuan I | 9788253 |
-| Svitzer Chirripo | 9788136 |
-| Svitzer Chittagong | 9843493 |
-| Svitzer Deben | 9695585 |
-| Svitzer Denise | 9819624 |
-| Svitzer Dhaka | 9820556 |
-| Svitzer Dilmun | 9736274 |
-| Svitzer Dorado | 9965162 |
-| Svitzer Dragon | 9965174 |
-| Svitzer Dugite | 9768411 |
-| Svitzer Dugong | 9673965 |
-| Svitzer Echo | 9592513 |
-| Svitzer Edda | 9898929 |
-| Svitzer Eduardo | 9840960 |
-| Svitzer Eleanor | 9820623 |
-| Svitzer Elias D. | 9840946 |
-| Svitzer Elizabeth | 9965136 |
-| Svitzer Elmina | 9957086 |
-| Svitzer Embla | 9898917 |
-| Svitzer Estelle | 9984144 |
-| Svitzer Eston | 9701968 |
-| Svitzer Eureka | 9783083 |
-| Svitzer Euro | 9673941 |
-| Svitzer Evros | 9957098 |
-| Svitzer Flinders | 9783095 |
-| Svitzer Foxtrot | 9592525 |
-| Svitzer Freeport | 9681027 |
-| Svitzer Gaia | 9602447 |
-| Svitzer Ganges | 9756468 |
-| Svitzer Genaro | 9819636 |
-| Svitzer Geo | 9602459 |
-| Svitzer Glenrock | 9795866 |
-| Svitzer Gwardar | 9768435 |
-| Svitzer Hanne | 9688609 |
-| Svitzer Heimdal | 9788174 |
-| Svitzer Heron | 9578581 |
-| Svitzer Irlanda D. | 9819648 |
-| Svitzer Isabela | 9945370 |
-| Svitzer Jamil Darian | 9787869 |
-| Svitzer Joaquim R. | 9840958 |
-| Svitzer Jorge D. | 9956238 |
-| Svitzer Jubilee | 9963920 |
-| Svitzer Jupiter | 9878254 |
-| Svitzer Kadala | 9768409 |
-| Svitzer Karsada | 9944120 |
-| Svitzer Kent | 9695602 |
-| Svitzer Khulna | 9820568 |
-| Svitzer Kikonas | 9965887 |
-| Svitzer Kingfisher | 9965186 |
-| Svitzer Koombana | 9905461 |
-| Svitzer Liwa | 9861158 |
-| Svitzer London | 9695511 |
-| Svitzer Lynx | 9578555 |
-| Svitzer Macquarie | 9581631 |
-| Svitzer Maimon | 9760823 |
-| Svitzer Maria Darian | 9727742 |
-| Svitzer Marlston | 9920473 |
-| Svitzer Mercurius | 9695523 |
-| Svitzer Meridian | 9834167 |
-| Svitzer Monarch | 9756470 |
-| Svitzer Monte Cristi | 9788241 |
-| Svitzer Monte K.T. | 9956252 |
-| Svitzer Mulga | 9768423 |
-| Svitzer Naiad | 9581629 |
-| Svitzer Nana | 9581643 |
-| Svitzer Nereid | 9581617 |
-| Svitzer Newton | 9819246 |
-| Svitzer North | 9881263 |
-| Svitzer Orfeas | 9965899 |
-| Svitzer Otway | 9679828 |
-| Svitzer Pacuare | 9788148 |
-| Svitzer Padrao | 9581590 |
-| Svitzer Palmerston | 9803857 |
-| Svitzer Perentie | 9673977 |
-| Svitzer Pinda | 9581605 |
-| Svitzer Pontoon | 9841720 |
-| Svitzer Port Said 1 | 9858125 |
-| Svitzer Port Said 2 | 9858137 |
-| Svitzer Port Said 3 | 9930703 |
-| Svitzer Ran | 9760847 |
-| Svitzer Rangpur | 9820570 |
-| Svitzer Redhead | 9848182 |
-| Svitzer Reventazon | 9788150 |
-| Svitzer Rivas | 9931434 |
-| Svitzer Roberto M. | 9840934 |
-| Svitzer Rocha Pedro | 9997402 |
-| Svitzer Rota | 9760859 |
-| Svitzer Rowley | 9965198 |
-| Svitzer Ruby | 9851000 |
-| Svitzer Saham | 9873539 |
-| Svitzer Sahwa | 9765237 |
-| Svitzer Santa Clara | 9944118 |
-| Svitzer Santo Nino | 9965904 |
-| Svitzer Setimio | 9787871 |
-| Svitzer Shinas | 9873527 |
-| Svitzer Sohar | 9844320 |
-| Svitzer Sonia | 9787883 |
-| Svitzer Soyo | 9581588 |
-| Svitzer Stockton | 9581655 |
-| Svitzer Stokes | 9803845 |
-| Svitzer Suez 1 | 9892913 |
-| Svitzer Suez 2 | 9892925 |
-| Svitzer Suez 3 | 9930715 |
-| Svitzer Sutor | 9765249 |
-| Svitzer Swift | 9578579 |
-| Svitzer Taurus | 9960409 |
-| Svitzer Tempest | 9793076 |
-| Svitzer Thames | 9795804 |
-| Svitzer Titan | 9780055 |
-| Svitzer Trident | 9769398 |
-| Svitzer Tylos | 9736262 |
-| Svitzer Typhoon | 9780067 |
-| Svitzer Vale | 9831921 |
-| Svitzer Venture | 9650107 |
-| Svitzer Venus | 9681053 |
-| Svitzer Vestri | 9898905 |
-| Svitzer Vision | 9650092 |
-| Svitzer Waratah | 9667801 |
-| Svitzer Wilu | 9881287 |
-| Svitzer Zaire | 9581576 |
-| Svitzer Zoe | 9787857 |
-| Tancred | 9654127 |
-| Telstar | 9796066 |
-| Triton | 9451537 |
-| Twc Artemis | 9765172 |
-| Mersey | none |
-| Wonga | none |
-| Svitzer Seara | none |
-| Svitzer Osprey | none |
-| Svitzer Emma | none |
-| Stirling Osprey | none |
-| Svitzer Marlin | none |
+| Mersey | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Wonga | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Seara | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Osprey | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Emma | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Stirling Osprey | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
+| Svitzer Marlin | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
 
 ### VesselFinder (1 ship)
 
