@@ -1,5 +1,5 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-ZIM,Zim Integrated Shipping Services Ltd,TORRANCE,9218650,636020351,,2021,,2001,,,277.00,65792,67500,,https://www.wikidata.org/wiki/Q83489284
+ZIM,Zim Integrated Shipping Services Ltd,TORRANCE,9218650,636020351,Liberia,2021,,2001,,,277.00,65792,67500,,https://www.wikidata.org/wiki/Q83489284
 ZIM,Zim Integrated Shipping Services Ltd,ZIM Virginia,9231808,428002000,Israel,,,2002,,,294.13,53453,66685,,https://www.wikidata.org/wiki/Q52350963
 ZIM,Zim Integrated Shipping Services Ltd,ZIM Vietnam,9244922,636022113,Liberia,,,2003,,,303.84,74656,81208,,https://www.wikidata.org/wiki/Q83488333
 ZIM,Zim Integrated Shipping Services Ltd,ZIM America,9244934,636022112,Liberia,,,2003,,,303.82,74656,101872,,https://www.wikidata.org/wiki/Q84260493
@@ -12,7 +12,7 @@ ZIM,Zim Integrated Shipping Services Ltd,ZIM Baltimore,9395953,636018471,Liberia
 ZIM,Zim Integrated Shipping Services Ltd,Ningbo,9398400,636014219,Liberia,,,2009,,,334,91092,84500,,https://www.wikidata.org/wiki/Q84264845
 ZIM,Zim Integrated Shipping Services Ltd,San Diego,9398412,636014221,Liberia,,,2010,,,334,91092,108574,,https://www.wikidata.org/wiki/Q84264850
 ZIM,Zim Integrated Shipping Services Ltd,Antwerp,9398448,636014220,Liberia,,,2009,,,349,114044,116440,,https://www.wikidata.org/wiki/Q84264842
-ZIM,Zim Integrated Shipping Services Ltd,ROTTERDAM,9398450,,Liberia,2024,,2010,,,349.00,114044,90472,,https://www.wikidata.org/wiki/Q83592471
+ZIM,Zim Integrated Shipping Services Ltd,ROTTERDAM,9398450,636014222,Liberia,2024,,2010,,,349.00,114044,90472,,https://www.wikidata.org/wiki/Q83592471
 ZIM,Zim Integrated Shipping Services Ltd,Tianjin,9398462,636014224,Liberia,,,2010,,,349.00,113980,116440,,https://www.wikidata.org/wiki/Q83632377
 ZIM,Zim Integrated Shipping Services Ltd,Vela,9406180,636019716,Liberia,,,2009,,,265.03,41225,50420.12,,https://www.wikidata.org/wiki/Q84262091
 ZIM,Zim Integrated Shipping Services Ltd,Vulpecula,9430789,636019718,Liberia,,,2010,,,265.00,41225,56360,,https://www.wikidata.org/wiki/Q83641665

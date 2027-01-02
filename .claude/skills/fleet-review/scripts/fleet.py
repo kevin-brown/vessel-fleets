@@ -570,6 +570,36 @@ def cmd_lint(args):
     return 1 if errors else 0
 
 
+def unit_text(unit):
+    return "unitless" if unit == "1" else unit
+
+
+def unit_clashes(wanted, found):
+    """Quantities with the same amount as a wanted one, but another unit."""
+    clashes = []
+    for prop, want in wanted:
+        if want[0] != "quantity":
+            continue
+        for p, have in found:
+            if p == prop and have[0] == "quantity" and have[1] == want[1] and have[2] != want[2]:
+                clashes.append(f"{prop} {want[1]:g} is {unit_text(want[2])} in the batch, "
+                               f"{unit_text(have[2])} on Wikidata")
+    return clashes
+
+
+def clashes_for(command, item):
+    """Unit clashes between a set line and the statements its item has now."""
+    if item is None or command["op"] != "set" or command["plus"]:
+        return []
+    statements = item["claims"].get(command["prop"], [])
+    clashes = unit_clashes([(command["prop"], command["value"])],
+                           [(command["prop"], s["value"]) for s in statements])
+    for s in statements:
+        if s["value"] == command["value"]:
+            clashes += unit_clashes(command["quals"], s["quals"])
+    return clashes
+
+
 def cmd_preview(args):
     commands, items = load_batch(args.file)
     done = [c["line"] for i, c in enumerate(commands)
@@ -582,6 +612,9 @@ def cmd_preview(args):
     before = copy.deepcopy(items)
     errors = 0
     for command in commands:
+        for clash in clashes_for(command, items.get(command["item"])):
+            errors += 1
+            print(f"! line {command['line']}: unit clash, {clash}: {command['raw'][:120]}")
         if error := apply(items, command):
             errors += 1
             print(f"! line {command['line']}: {error}: {command['raw'][:120]}")
@@ -639,6 +672,8 @@ def cmd_verify(args):
           f"{len(missing)} not")
     for c in missing[:60]:
         print(f"  line {c['line']}: {c['raw'][:140]}")
+        for clash in clashes_for(c, items.get(c["item"])):
+            print(f"      unit clash, {clash}")
     for qid, item in items.items():
         for problem in problems(item):
             print(f"! {qid} {title_of(item, qid)}: {problem}")
