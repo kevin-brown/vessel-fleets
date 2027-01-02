@@ -1,0 +1,2 @@
+name,mmsi,eni_as_shown,photo_taken,location,category,retrieved,source,url,note
+Statia Salute,367397350,36739735,2023-02-18,"Philipsburg, Sint Maarten",Barges,2027-01-02,ShipSpotting screenshot from user,https://www.shipspotting.com/photos/3638099,"user-entered data: a lead. The ENI is the first eight digits of the MMSI, so not a real ENI"

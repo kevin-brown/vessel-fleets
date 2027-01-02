@@ -341,7 +341,9 @@ USCG PSIX has all three (read 2027-01-02). ABS lists Svitzer as their operator. 
 
 - **[Gard](https://gard.no/vessels/76605/) shows 1220619 as Statia Victory's IMO number. It is not one:** USCG labels it "Official Number (U.S.)". Do not put it in P458.
 - Deadweight conflicts for Statia Victory: Gard shows 6046, USCG 7013.
-- No MMSI or IMO number was found, so these are still left for later.
+- **Statia Salute's MMSI is 367397350**, from a [ShipSpotting photo page](https://www.shipspotting.com/photos/3638099) (photo of 18 February 2023). VesselFinder has no page for it, so confirm it on ITU MARS if you can (call sign WDE7765). It is now eligible for a new item.
+- The same page gives ENI 36739735. Do not use it: it is the MMSI without its last digit, and ENI is for European inland vessels.
+- No MMSI was found for Statia Navigator or Statia Victory, and no IMO number for any of the three.
 
 ## Ships needing a manual data pull
 
@@ -999,6 +1001,7 @@ In `reports/svitzer/`:
 | `ships.csv` | one row per ship, with the gap lists |
 | `lookups/gard.csv` | the Gard page for Statia Victory |
 | `lookups/uscg_official_numbers.csv` | US Coast Guard records for the three Statia barges |
+| `lookups/shipspotting.csv` | the ShipSpotting page for Statia Salute. A lead only |
 | `new_item_properties.csv` | every value for the ships with no Wikidata item, one row per ship, property and source |
 | `lookups/wikidata.csv` | every ship-property statement on the items, with reference counts |
 | `lookups/iacs.csv` | all class rows for each IMO |
