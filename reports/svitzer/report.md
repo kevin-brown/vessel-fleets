@@ -1,6 +1,6 @@
 # Svitzer fleet review, 2027-01-01
 
-**330 ships looked at.** All 330 with an IMO number have a Wikidata item, as do 8 vessels without one. 174 of the items were created on 2027-01-02, by batches [95881](https://qs-dev.toolforge.org/batch/95881/) and [95919](https://qs-dev.toolforge.org/batch/95919/). 39 IMO entries in this review have an item naming Svitzer (Q10686364) as operator.
+**330 ships looked at.** All 330 with an IMO number have a Wikidata item, as do 10 vessels without one. 174 of the items were created on 2027-01-02, by batches [95881](https://qs-dev.toolforge.org/batch/95881/) and [95919](https://qs-dev.toolforge.org/batch/95919/). 39 IMO entries in this review have an item naming Svitzer (Q10686364) as operator.
 
 ## Where this stands
 
@@ -380,7 +380,7 @@ The IRClass record (IMO 9592513) shows it as OSL Stellar, Indian flag, port of M
 
 ## Statia barges with no IMO number
 
-USCG PSIX has all three (read 2027-01-02). Navigator and Salute now have items; Victory does not. ABS lists Svitzer as their operator. All are US-flag tank barges.
+USCG PSIX has all three (read 2027-01-02). All now have items: Navigator Q143571183, Salute Q143571187, Victory Q143583289 and Factor Q143583285 (batch 96043). ABS lists Svitzer as operator of the first three. All are US-flag tank barges.
 
 | Name | US official number | Call sign | Built | Hull number | Length × breadth × depth (ft) |
 |---|---|---|---|---|---|
@@ -407,8 +407,8 @@ USCG PSIX has all three (read 2027-01-02). Navigator and Salute now have items; 
 | Statia Salute | 2007 | WDE7765 | 91.46m | 4,900 |
 | Statia Victory | 2009 | WDE9520 | 88.41m | 7,013 |
 
-- **Who operates these barges is now in doubt.** Vitol Bunkers calls them its fleet, while ABS gives Svitzer as operator for Navigator, Salute and Victory. Svitzer may only tow or manage them. Do not add Svitzer as operator until this is settled.
-- **Statia Factor is new to this review.** USCG has it (official number 1197793, hull 06-2810, built 2009). It was not in your ABS search results, and a Wikidata name search found nothing. No IMO or MMSI number is known.
+- **Who operates these barges is now in doubt.** Vitol Bunkers calls them its fleet, while ABS gives Svitzer as operator for Navigator, Salute and Victory. Svitzer may only tow or manage them. Victory's item has Svitzer as operator on the ABS record, as you asked; Navigator and Salute have no operator added here.
+- **Statia Factor is new to this review.** USCG has it (official number 1197793, hull 06-2810, built 2009). It was not in your ABS search results. No IMO or MMSI number is known. Its item, Q143583285, has no operator.
 - **New call signs:** WDE9520 for Victory and WDE9102 for Factor. USCG shows none for either.
 - **Conflicts:** Salute's build year is 2007 here and 2008 at USCG. Factor's deadweight is 5,033 here and 4,695 at USCG. Navigator's "1,10.51m" is probably a typo for 110.51 m.
 
@@ -1063,48 +1063,9 @@ Ships whose Wikidata item lacks something GISIS holds, sorted by how many of the
 | Wonga | 8116465 | [Q84255748](https://www.wikidata.org/wiki/Q84255748) | owned by (P127), manufacturer (P176), vessel class (P289), net tonnage (P2790), powered by (P516), nominal power output (P2109), speed (P2052) | none | instance of (P31), port of registry (P532), yard number (P617), service entry (P729), draft (P2262) | Wikidata, ITU MARS, VesselFinder, svitzer.com | IACS, DNV, RINA, IRS, USCG, EU MRV |
 | Svitzer Kane | none | [Q143571181](https://www.wikidata.org/wiki/Q143571181) | country of registry (P8047), port of registry (P532), operator (P137), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | none | Wikidata, ABS | svitzer.com |
 | Statia Navigator | none | [Q143571183](https://www.wikidata.org/wiki/Q143571183) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | none | Wikidata, ABS | svitzer.com |
-| Statia Victory | none | none found by name | not checked | none | not checked | ABS | Wikidata (name), svitzer.com |
+| Statia Victory | none | [Q143583289](https://www.wikidata.org/wiki/Q143583289) | MMSI (P587), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), powered by (P516), nominal power output (P2109), speed (P2052) | none | none | Wikidata, ABS | svitzer.com |
 | Statia Salute | none | [Q143571187](https://www.wikidata.org/wiki/Q143571187) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | none | Wikidata, ABS | svitzer.com |
-
-## Ships without a Wikidata item: what can be filled
-
-2 ships: 0 with an IMO number (P458) and 2 without. Every value from every source, with its URL, is in `new_item_properties.csv`. Ships that got items in batches 95881 and 95919 are no longer here. These two have neither an IMO nor an MMSI number, so they are left for later.
-
-- **Statia barges:** operator is marked ‡ for Victory because ABS says Svitzer and Vitol Bunkers lists it as its fleet. Gross and net tonnage are the two convention tonnages USCG gives, read as the larger and smaller; Gard agrees for Victory. US official numbers have no column: see the Statia section above.
-- The letter after a value is its source: **A** ABS Record, **B** Bureau Veritas, **R** RINA Register Book, **I** IRClass, **M** ITU MARS, **C** IACS class snapshot, **U** US Coast Guard PSIX, **W** svitzer.com, **V** VesselFinder, **S** BalticShipping, **G** Gard, **T** Vitol Bunkers, **P** ShipSpotting, **N** MarineTraffic.
-- *Italic* values (**V**, **S**, **P**, **N**) come only from trackers and photo sites. They are leads and cannot be used as a reference.
-- **‡** means another source gives a different value. Settle it before using the value.
-- **†** is an unconfirmed match on the name alone. For operator (P137), **W** means a port page lists that name; a Svitzer name by itself is not counted.
-- Owner (P127) is the registered owner as the source gives it. The review rules skip leasing and single-ship companies, so check each one before adding it.
-- Values the report marks as wrong are left out. Check the two call signs marked ‡ for Bolbok and Karsada: they look left over from the Saint Vincent flag.
-- **Not filled for any ship:** vessel class (P289) and service entry (P729). Speed (P2052) from ABS covers only Hanne, Isabela and Meridian; other ABS screenshots may show a speed I did not copy.
-
-| Property | Ships it can be filled for | Of those, tracker only |
-|---|---|---|
-| instance of (P31) | 2 | 0 |
-| MMSI (P587) | 0 | 0 |
-| call sign (P2317) | 2 | 0 |
-| country of registry (P8047) | 2 | 0 |
-| port of registry (P532) | 1 | 0 |
-| operator (P137) | 2 | 0 |
-| owned by (P127) | 1 | 0 |
-| official name (P1448) | 2 | 0 |
-| manufacturer (P176) | 1 | 0 |
-| yard number (P617) | 2 | 0 |
-| inception (P571) | 2 | 0 |
-| gross tonnage (P1093) | 2 | 0 |
-| net tonnage (P2790) | 2 | 0 |
-| length (m) (P2043) | 2 | 0 |
-| beam (m) (P2261) | 2 | 0 |
-| draft (m) (P2262) | 1 | 0 |
-| powered by (P516) | 0 | 0 |
-| power (kW) (P2109) | 0 | 0 |
-| speed (kn) (P2052) | 0 | 0 |
-
-| Name | IMO (P458) | instance of (P31) | MMSI (P587) | call sign (P2317) | country of registry (P8047) | port of registry (P532) | operator (P137) | owned by (P127) | official name (P1448) | manufacturer (P176) | yard number (P617) | inception (P571) | gross tonnage (P1093) | net tonnage (P2790) | length (m) (P2043) | beam (m) (P2261) | draft (m) (P2262) | powered by (P516) | power (kW) (P2109) | speed (kn) (P2052) |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Statia Factor | none | tank barge (U) |  | WDE9102 (T) | United States (U) |  | Vitol Bunkers (T) |  | Statia Factor (U) |  | 06-2810 (U) | 2009 (U) | 2391 (U) | 1377 (U) | 91.46 (T) | 16.5 (U) |  |  |  |  |
-| Statia Victory | none | tank barge (U) |  | WDE9520 (T) | United States (U) | Houma (A) | Svitzer (A) ‡ | Seacor Vision Ocean Barges LLC (A) | Statia Victory (U) | Conrad Orange Shipyard, Inc. (A) | H-403 (U) | 2009 (U) | 2655 (U) | 1548 (U) | 88.41 (T) | 18.9 (U) | 4.302 (A) |  |  |  |
+| Statia Factor | none | [Q143583285](https://www.wikidata.org/wiki/Q143583285) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | none | Wikidata, USCG, Vitol Bunkers, Wikidata | ABS (search), svitzer.com |
 
 ## Data files
 
@@ -1120,7 +1081,6 @@ In `reports/svitzer/`:
 | `lookups/vitol_bunkers.csv` | the Vitol Bunkers fleet page for St Eustatius |
 | `lookups/marinetraffic.csv` | the MarineTraffic page for Statia Navigator. A lead only |
 | `lookups/shipspotting.csv` | the ShipSpotting page for Statia Salute. A lead only |
-| `new_item_properties.csv` | every value for the ships with no Wikidata item, one row per ship, property and source |
 | `lookups/wikidata.csv` | every ship-property statement on the items, with reference counts |
 | `lookups/iacs.csv` | all class rows for each IMO |
 | `lookups/dnv.csv` | DNV Vessel Register, hits only: every IMO was searched |
