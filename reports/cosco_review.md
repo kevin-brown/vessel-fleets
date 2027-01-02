@@ -54,6 +54,7 @@ Equasis ship folder screenshots (name, flag and company history):
 | 9290529 | Fan Ya Shang Hai (Maxine) | GISIS confirms IMO 9290529 and the name FAN YA SHANGHAI, in service, owner PanAsia Shipping Co Ltd since 2017-11-24. Still not in the IACS file; Equasis needed for its COSCO history |
 | none | XIN China | No IMO number found in the IACS file, on VesselFinder or in ITU. Equasis name search may find it |
 
+10. **COSCO owner from ITU MARS COSCO Tower addresses: batch 96012, run and verified 90 of 90.** Ships with no owner on Wikidata whose ITU MARS owner address is COSCO Tower, 183 Queen's Road Central, Hong Kong, were given owner COSCO Shipping Lines (Q2677734), referenced to the ITU MARS ship station list. The list includes COSCO Shipping Seine and Peony, whose address is formatted differently. The ITU owner companies are all single-ship companies, so none were set to a subsidiary and no subsidiary items were created. Each owner statement was checked live: one statement, referenced.
 ## 3. Gaps
 - **Charters.** Seaspan's page still names COSCO as charterer, but ITU has Seaspan names for Harmony, Hope, Glory, Development and Pride. Their operator is not changed (section 9).
 - **Full City (IMO 9073672)** is still listed under COSCO on Wikidata. GISIS shows it as RISING EAGLE since 2011-11, broken up from 2025-09-25, with registered owner Fleet Management Inc (Marshall Islands) since 1995. GISIS lists no COSCO company. The end-of-operation statement has not been written.
