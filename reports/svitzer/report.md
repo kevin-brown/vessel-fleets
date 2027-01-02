@@ -587,15 +587,15 @@ No page for the IMO number.
 |---|---|---|
 | Svitzer Pontoon | 9841720 | [open](https://www.vesselfinder.com/vessels/details/9841720) |
 
-### GISIS (297 ships)
+### GISIS (296 ships)
 
 IMO GISIS Ship and Company Particulars needs a free public login, so each page has to be opened by hand. It gives the name, flag history, call sign, MMSI, status, type, build date, gross tonnage and registered owner, with effective dates.
 
-Ships whose Wikidata item lacks something GISIS holds, sorted by how many of these it may fill: MMSI, call sign, flag, official name, owner, gross tonnage and build date. Ships without an IMO number cannot be looked up by this link.
+Ships whose Wikidata item lacks something GISIS holds, sorted by how many of these it may fill: MMSI, call sign, flag, official name, owner, gross tonnage and build date. Ships already recorded in `lookups/gisis.csv` are left out. Ships without an IMO number cannot be looked up by this link.
 
 | Can fill | Ships |
 |---|---|
-| 7 | 10 |
+| 7 | 9 |
 | 6 | 12 |
 | 5 | 50 |
 | 4 | 56 |
@@ -607,7 +607,6 @@ Ships whose Wikidata item lacks something GISIS holds, sorted by how many of the
 |---|---|---|---|---|
 | 7 | Imo 8420945 | 8420945 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8420945) |
 | 7 | Pb Plenty | 9530498 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9530498) |
-| 7 | Svitzer Geo | 9602459 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9602459) (sample received) |
 | 7 | Svitzer Heron | 9578581 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9578581) |
 | 7 | Svitzer Jubilee | 9963920 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963920) |
 | 7 | Svitzer Melton | 9127344 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9127344) |
