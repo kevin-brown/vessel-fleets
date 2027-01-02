@@ -6,7 +6,7 @@
 
 Svitzer says it has **446 vessels** ([About us](https://svitzer.com/who-we-are/about-us/), read 2027-01-01), so this review does not cover the whole fleet.
 
-Batches 95881 (2,346 commands) and 95919 (107 commands) created the missing items and added four MMSI numbers. Both were verified against Wikidata. Items that existed before this review have not been edited.
+Batches 95881 (2,346 commands) and 95919 (107 commands) created the missing items and added four MMSI numbers, and batch 95966 (30 commands) added dated MMSI numbers and call signs for 11 ships. All were verified against Wikidata. Items that existed before this review have not been edited.
 
 - **Who operates these ships is not settled.** The roster is every IMO number in the IACS class snapshot under a Svitzer name, vessel items on Wikidata that mention Svitzer, likely matches for other names Svitzer lists, and your Bureau Veritas search for "Svitzer". A name is not proof that Svitzer operates a ship today.
 - **The roster is incomplete.** Ships without an IMO number or IACS class, and ships trading under other names with no Wikidata mention of Svitzer, are not in it. The company's site names tugs only on its Australia and Papua New Guinea pages.
