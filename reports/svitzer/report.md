@@ -12,6 +12,30 @@ Batches 95881 (2,346 commands) and 95919 (107 commands) created the missing item
 - **The roster is incomplete.** Ships without an IMO number or IACS class, and ships trading under other names with no Wikidata mention of Svitzer, are not in it. The company's site names tugs only on its Australia and Papua New Guinea pages.
 - **Flags and owners are not checked.** Equasis needs your login. No flag or owner here should be treated as confirmed.
 
+## Batch 95966 results
+
+30 of 30 commands done and on Wikidata (verified 2027-01-02): MMSI (P587) and call sign (P2317) for 11 ships, each with a point in time (P585). Where ITU MARS and VesselFinder agree, one statement cites both.
+
+| Name | IMO | Wikidata | MMSI | Call sign | Point in time | Source |
+|---|---|---|---|---|---|---|
+| Lomax | 9657832 | [Q83643127](https://www.wikidata.org/wiki/Q83643127) | 235096265 | 2GCQ5 | 2024-12-11 | ITU MARS + VesselFinder |
+| Statia Express | 9417971 | [Q85986334](https://www.wikidata.org/wiki/Q85986334) | 538003879 | V7TT3 | 2015-05-01 | ITU MARS |
+| Statia Express | 9417971 | [Q85986334](https://www.wikidata.org/wiki/Q85986334) | 378113000 | ZJL2064 | 2027-01-01 | VesselFinder |
+| Statia Glory | 9417995 | [Q85986343](https://www.wikidata.org/wiki/Q85986343) | 538003938 | V7UF4 | 2015-05-01 | ITU MARS |
+| Statia Glory | 9417995 | [Q85986343](https://www.wikidata.org/wiki/Q85986343) | 378113062 | ZJL2067 | 2027-01-01 | VesselFinder |
+| Statia Reliant | 9417983 | [Q86060167](https://www.wikidata.org/wiki/Q86060167) | 538003903 | V7UC9 | 2015-05-01 | ITU MARS |
+| Statia Reliant | 9417983 | [Q86060167](https://www.wikidata.org/wiki/Q86060167) | 378113061 | ZJL2066 | 2027-01-01 | VesselFinder |
+| Statia Sunrise | 9418004 | [Q85986350](https://www.wikidata.org/wiki/Q85986350) | 538003984 | V7UN9 | 2015-05-01 | ITU MARS |
+| Statia Sunrise | 9418004 | [Q85986350](https://www.wikidata.org/wiki/Q85986350) | 538010149 | V7A5678 | 2026-12-28 | VesselFinder |
+| Svitzer Amstel | 9771133 | [Q83637603](https://www.wikidata.org/wiki/Q83637603) | 249005000 | 9HA4058 | 2022-09-01 | ITU MARS + VesselFinder |
+| Svitzer Angola | 9581564 | [Q117103943](https://www.wikidata.org/wiki/Q117103943) | 377786000 | J8B4407 | 2025-04-01 | ITU MARS + VesselFinder |
+| Svitzer Bargate | 9701970 | [Q83640112](https://www.wikidata.org/wiki/Q83640112) | 235108268 | 2IBE9 | 2022-12-08 | ITU MARS + VesselFinder |
+| Svitzer Deben | 9695585 | [Q83642047](https://www.wikidata.org/wiki/Q83642047) | 235113128 | 2IVL5 | 2022-10-13 | ITU MARS + VesselFinder |
+| Svitzer Elias D | 9840946 | [Q114993152](https://www.wikidata.org/wiki/Q114993152) | 710005040 | PPYY | 2025-06-19 | ITU MARS + VesselFinder |
+| Svitzer Hermod | 9788124 | [Q83648486](https://www.wikidata.org/wiki/Q83648486) | 219022265 | OXTC2 | 2026-09-21 | ITU MARS + VesselFinder |
+
+Left over: Statia Sunrise (Q85986350) also has call sign ZJL2065 with no date or reference, there before this batch. ABS shows the ship on the Marshall Islands register again since 6 August 2022, so ZJL2065 is probably a former call sign.
+
 ## What Svitzer lists (Australia and Papua New Guinea)
 
 The port pages name 85 different vessels. **57** match a roster ship by name. 57 of those have a Wikidata item, and 30 name Svitzer as operator.
