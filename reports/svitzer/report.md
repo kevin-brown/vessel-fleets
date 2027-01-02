@@ -1,6 +1,6 @@
 # Svitzer fleet review, 2027-01-01
 
-**328 ships looked at.** All 328 now have a Wikidata item. Ten more names have no IMO number and no item. 165 of the items were created on 2027-01-02 by [batch 95881](https://qs-dev.toolforge.org/batch/95881/). 37 IMO entries in this review have an item naming Svitzer (Q10686364) as operator.
+**328 ships looked at.** All 328 now have a Wikidata item. Eleven more names have no IMO number and no item. 165 of the items were created on 2027-01-02 by [batch 95881](https://qs-dev.toolforge.org/batch/95881/). 37 IMO entries in this review have an item naming Svitzer (Q10686364) as operator.
 
 ## Where this stands
 
@@ -963,10 +963,11 @@ No page for the IMO number.
 
 ## Ships without a Wikidata item: what can be filled
 
-10 ships: 0 with an IMO number (P458) and 10 without. Wonga is left out, since it probably has an item. Every value from every source, with its URL, is in `new_item_properties.csv`. The 165 ships with an IMO number got items in batch 95881, and their rows are no longer here.
+11 ships: 0 with an IMO number (P458) and 11 without. Wonga is left out, since it probably has an item. Every value from every source, with its URL, is in `new_item_properties.csv`. The 165 ships with an IMO number got items in batch 95881, and their rows are no longer here.
 
-- The letter after a value is its source: **A** ABS Record, **B** Bureau Veritas, **R** RINA Register Book, **I** IRClass, **M** ITU MARS, **C** IACS class snapshot, **U** US Coast Guard PSIX, **W** svitzer.com, **V** VesselFinder, **S** BalticShipping.
-- *Italic* values (**V**, **S**) come only from trackers. They are leads and cannot be used as a reference.
+- **Statia barges:** Navigator and Salute have an MMSI, so they can be created. Their operator is marked ‡ because ABS says Svitzer and Vitol Bunkers lists them as its fleet. Gross and net tonnage are the two convention tonnages USCG gives, read as the larger and smaller; Gard agrees for Victory. Length is Vitol Bunkers' LOA (110.51 for Navigator, shown there as "1,10.51m"). US official numbers have no column: see the Statia section above.
+- The letter after a value is its source: **A** ABS Record, **B** Bureau Veritas, **R** RINA Register Book, **I** IRClass, **M** ITU MARS, **C** IACS class snapshot, **U** US Coast Guard PSIX, **W** svitzer.com, **V** VesselFinder, **S** BalticShipping, **G** Gard, **T** Vitol Bunkers, **P** ShipSpotting, **N** MarineTraffic.
+- *Italic* values (**V**, **S**, **P**, **N**) come only from trackers and photo sites. They are leads and cannot be used as a reference.
 - **‡** means another source gives a different value. Settle it before using the value.
 - **†** is an unconfirmed match on the name alone. For operator (P137), **W** means a port page lists that name; a Svitzer name by itself is not counted.
 - Owner (P127) is the registered owner as the source gives it. The review rules skip leasing and single-ship companies, so check each one before adding it.
@@ -975,21 +976,21 @@ No page for the IMO number.
 
 | Property | Ships it can be filled for | Of those, tracker only |
 |---|---|---|
-| instance of (P31) | 0 | 0 |
-| MMSI (P587) | 0 | 0 |
-| call sign (P2317) | 0 | 0 |
-| country of registry (P8047) | 0 | 0 |
+| instance of (P31) | 4 | 0 |
+| MMSI (P587) | 2 | 2 |
+| call sign (P2317) | 4 | 0 |
+| country of registry (P8047) | 4 | 0 |
 | port of registry (P532) | 0 | 0 |
-| operator (P137) | 9 | 0 |
+| operator (P137) | 10 | 0 |
 | owned by (P127) | 0 | 0 |
-| official name (P1448) | 10 | 0 |
+| official name (P1448) | 11 | 0 |
 | manufacturer (P176) | 0 | 0 |
-| yard number (P617) | 0 | 0 |
-| inception (P571) | 0 | 0 |
-| gross tonnage (P1093) | 0 | 0 |
-| net tonnage (P2790) | 0 | 0 |
-| length (m) (P2043) | 0 | 0 |
-| beam (m) (P2261) | 0 | 0 |
+| yard number (P617) | 4 | 0 |
+| inception (P571) | 4 | 0 |
+| gross tonnage (P1093) | 4 | 0 |
+| net tonnage (P2790) | 4 | 0 |
+| length (m) (P2043) | 4 | 0 |
+| beam (m) (P2261) | 4 | 0 |
 | draft (m) (P2262) | 0 | 0 |
 | powered by (P516) | 0 | 0 |
 | power (kW) (P2109) | 0 | 0 |
@@ -998,9 +999,10 @@ No page for the IMO number.
 | Name | IMO (P458) | instance of (P31) | MMSI (P587) | call sign (P2317) | country of registry (P8047) | port of registry (P532) | operator (P137) | owned by (P127) | official name (P1448) | manufacturer (P176) | yard number (P617) | inception (P571) | gross tonnage (P1093) | net tonnage (P2790) | length (m) (P2043) | beam (m) (P2261) | draft (m) (P2262) | powered by (P516) | power (kW) (P2109) | speed (kn) (P2052) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Mersey | none |  |  |  |  |  | Svitzer (W) |  | Mersey (W) |  |  |  |  |  |  |  |  |  |  |  |
-| Statia Navigator | none |  |  |  |  |  | Svitzer (A) |  | STATIA NAVIGATOR (A) |  |  |  |  |  |  |  |  |  |  |  |
-| Statia Salute | none |  |  |  |  |  | Svitzer (A) |  | STATIA SALUTE (A) |  |  |  |  |  |  |  |  |  |  |  |
-| Statia Victory | none |  |  |  |  |  | Svitzer (A) |  | STATIA VICTORY (A) |  |  |  |  |  |  |  |  |  |  |  |
+| Statia Factor | none | tank barge (U) |  | WDE9102 (T) | United States (U) |  | Vitol Bunkers (T) |  | Statia Factor (U) |  | 06-2810 (U) | 2009 (U) | 2391 (U) | 1377 (U) | 91.46 (T) | 16.5 (U) |  |  |  |  |
+| Statia Navigator | none | tank barge (U) | *367397330* (N) | WDE7764 (U) | United States (U) |  | Svitzer (A) ‡ |  | Statia Navigator (U) |  | 06-2812 (U) | 2007 (U) | 4249 (U) | 2521 (U) | 110.51 (T) | 18.9 (U) |  |  |  |  |
+| Statia Salute | none | tank barge (U) | *367397350* (P) | WDE7765 (U) | United States (U) |  | Svitzer (A) ‡ |  | Statia Salute (U) |  | 06-2809 (U) | 2008 (U) ‡ | 2391 (U) | 1377 (U) | 91.46 (T) | 16.5 (U) |  |  |  |  |
+| Statia Victory | none | tank barge (U) |  | WDE9520 (T) | United States (U) |  | Svitzer (A) ‡ |  | Statia Victory (U) |  | H-403 (U) | 2009 (U) | 2655 (U) | 1548 (U) | 88.41 (T) | 18.9 (U) |  |  |  |  |
 | Stirling Osprey | none |  |  |  |  |  | Svitzer (W) |  | Stirling Osprey (W) |  |  |  |  |  |  |  |  |  |  |  |
 | Svitzer Emma | none |  |  |  |  |  | Svitzer (W) |  | Svitzer Emma (W) |  |  |  |  |  |  |  |  |  |  |  |
 | Svitzer Kane | none |  |  |  |  |  |  |  | SVITZER KANE (A) |  |  |  |  |  |  |  |  |  |  |  |
