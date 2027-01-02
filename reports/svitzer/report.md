@@ -338,6 +338,7 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
   - Svitzer Santa Clara (IMO 9944118): ITU 375123000 / J8B6377 (April 2025), VesselFinder 548388700 / DUA3801.
   - For Bolbok and Santa Clara, VesselFinder has Philippine numbers (548), which may be newer than the ITU records.
   - Svitzer Chirripo (IMO 9788136): ITU has two records: 376256000 / J8B6604, Saint Vincent (April 2025), which VesselFinder matches, and a newer 378112879 / ZJL9915, British Virgin Islands (November 2026).
+- **Old ITU MARS records.** For IMO 8102141, 8521141, 9127356, 8919207, 9127344 and 8104292 the ITU MMSI differs from VesselFinder, and the ITU record is dated 2018 to 2025. Treat the ITU number as a former one.
 - **Svitzer Cassino:** the ABS name history also has the spellings "Casino" and "Cassino.", which look like typing errors.
 
 ## Svitzer Echo is now OSL Stellar
