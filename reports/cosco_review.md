@@ -4,12 +4,16 @@
 - The fleet file, `data/wikidata/cosco.csv` (1 January pull from `main`), lists 210 ships. Full City (9073672) is not in it, but Wikidata still lists it under COSCO.
 - Lookups are complete for all 210 ships: IACS, CCS, DNV, Lloyd's (public results only), USCG PSIX, EU MRV, ITU MARS by IMO (128 found) and VesselFinder by IMO (210 found). ABS (19 ships) and GISIS (2 ships) were checked from screenshots you supplied. ITU name searches cover 55 of the 82 ships it did not find by IMO; ITU then refused requests (section 7.2). Equasis has no access. The data is in `reports/registers/`, described in section 7.
 - Batch 95857 removed the gross tonnage of 12 ships from Wikidata. Batch 95895 (the 12-line add-only file) restored it on 2 January, and verification passed (section 6). `reports/next_quickstatements.txt` (24 lines) is the batch that caused the loss and should not be run again.
+- `reports/next_quickstatements.txt` now holds a 117-line batch, which replaces the old 24-line file. It adds MMSI (19 ships), call sign (3), length (13 beam-less or length-less ships, plus 16 beam and 29 length references) and deadweight (6, plus 24 references) from the current VesselFinder, ITU and ABS pulls. Lint passes with 0 errors, and preview gives 0 failing lines on 96 items. Not run. Values that differ from Wikidata are left alone (section 2, item 4).
 - Decisions are needed from you on the items in section 2.
 
 ## 2. Decisions and open questions
 1. **Five UK-flagged ships** (COSCO Felixstowe, Hamburg, Hong Kong, Rotterdam and Singapore, IACS names). They were in an unrun batch (commit `35cdcd5`), which the corrective file replaced without them. Add them with a new batch, or drop them?
 2. **Finish the ITU name search for the remaining 27 ships.** ITU refused requests with HTTP 403 at ship 56 of 82, so those 27 were not searched (section 7.2). Retry later, or leave as is?
-3. **Equasis screenshots**, for the ships below, when convenient.
+3. **Run the 117-line batch** in `reports/next_quickstatements.txt`, or hold?
+4. **Existing values that differ from the register.** VesselFinder and Wikidata round differently, so many lengths, beams and deadweights differ only in rounding. About 200 such cases are not changed. Do you want any of them updated?
+5. **TEU.** The skill puts container capacity on P3437, but about 185 existing ships use P1083 in this dataset. Which should new TEU values use? The batch leaves TEU out.
+6. **Equasis screenshots**, for the ships below, when convenient.
 
 Equasis ship folder screenshots (name, flag and company history):
 
