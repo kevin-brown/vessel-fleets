@@ -1,4 +1,5 @@
 name,us_official_number,call_sign,flag,service,built,hull_number,length_ft,breadth_ft,depth_ft,deadweight_as_shown,status,retrieved,url
+STATIA FACTOR,1197793,,United States,Tank Barge,2009,06-2810,288.0,54.0,19.0,4695,Active,2027-01-02,https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx
 STATIA NAVIGATOR,1197790,WDE7764,United States,Tank Barge,2007,06-2812,348.0,62.0,24.5,9421,Active,2027-01-02,https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx
 STATIA SALUTE,1197792,WDE7765,United States,Tank Barge,2008,06-2809,288.0,54.0,19.0,4900,Active,2027-01-02,https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx
 STATIA VICTORY,1220619,,United States,Tank Barge,2009,H-403,277.3,62.0,18.5,7013,Active,2027-01-02,https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx

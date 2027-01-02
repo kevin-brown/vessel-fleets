@@ -345,6 +345,22 @@ USCG PSIX has all three (read 2027-01-02). ABS lists Svitzer as their operator. 
 - The same page gives ENI 36739735. Do not use it: it is the MMSI without its last digit, and ENI is for European inland vessels.
 - No MMSI was found for Statia Navigator or Statia Victory, and no IMO number for any of the three.
 
+### Vitol Bunkers fleet page
+
+[Vitol Bunkers](https://www.vitolbunkers.com/our-fleets/) lists four barges under "Caribbean - St Eustatius" (your screenshot, 2027-01-02; the page date is not shown).
+
+| Name | Built | Call sign | LOA as shown | DWT (t) |
+|---|---|---|---|---|
+| Statia Factor | 2009 | WDE9102 | 91.46m | 5,033 |
+| Statia Navigator | 2007 | WDE7764 | 1,10.51m | 9,129.53 |
+| Statia Salute | 2007 | WDE7765 | 91.46m | 4,900 |
+| Statia Victory | 2009 | WDE9520 | 88.41m | 7,013 |
+
+- **Who operates these barges is now in doubt.** Vitol Bunkers calls them its fleet, while ABS gives Svitzer as operator for Navigator, Salute and Victory. Svitzer may only tow or manage them. Do not add Svitzer as operator until this is settled.
+- **Statia Factor is new to this review.** USCG has it (official number 1197793, hull 06-2810, built 2009). It was not in your ABS search results, and a Wikidata name search found nothing. No IMO or MMSI number is known.
+- **New call signs:** WDE9520 for Victory and WDE9102 for Factor. USCG shows none for either.
+- **Conflicts:** Salute's build year is 2007 here and 2008 at USCG. Factor's deadweight is 5,033 here and 4,695 at USCG. Navigator's "1,10.51m" is probably a typo for 110.51 m.
+
 ## Ships needing a manual data pull
 
 ### ABS (29 ships)
@@ -1001,6 +1017,7 @@ In `reports/svitzer/`:
 | `ships.csv` | one row per ship, with the gap lists |
 | `lookups/gard.csv` | the Gard page for Statia Victory |
 | `lookups/uscg_official_numbers.csv` | US Coast Guard records for the three Statia barges |
+| `lookups/vitol_bunkers.csv` | the Vitol Bunkers fleet page for St Eustatius |
 | `lookups/shipspotting.csv` | the ShipSpotting page for Statia Salute. A lead only |
 | `new_item_properties.csv` | every value for the ships with no Wikidata item, one row per ship, property and source |
 | `lookups/wikidata.csv` | every ship-property statement on the items, with reference counts |
