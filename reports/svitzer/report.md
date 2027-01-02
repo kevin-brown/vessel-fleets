@@ -264,7 +264,7 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 
 ## ABS full records
 
-56 ships, from your screenshots. All fields are in `lookups/abs.csv`.
+62 ships, from your screenshots. All fields are in `lookups/abs.csv`.
 
 | Name | IMO | Flag / port | Registered owner | Built | GT | LOA (m) |
 |---|---|---|---|---|---|---|
@@ -277,10 +277,10 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 | Phenix | 9408023 | United Kingdom of Great Britain and Northern Ireland / Southampton | SVITZER EUROPE HOLDING BV | 2007-12-18, Astilleros Gondan S.A. | 643 | 37 |
 | Portgarth | 9067685 | Republic of Georgia / Poti | SVITZER GEORGIA LLC | 1995-03-28, Damen Shipbuilding & Cooperation B.V. | 262 | 30.7 |
 | Simson | 9054365 | Republic of Georgia / Poti | SVITZER GEORGIA LLC | 1993-09-20, Construcciones Navales P. Freire, S.A | 314 | 30 |
-| Statia Express | 9417971 | British Virgin Islands / Road Harbour | SEABULK TOWING, INC. | 2007-12-18, Astilleros Zamacona S.A. | hidden in screenshot | 28 |
-| Statia Glory | 9417995 | British Virgin Islands / Road Harbour | SEABULK ISLAND TRANSPORT, INC. | 2008-05-19, Astilleros Zamacona S.A. | hidden in screenshot | 28 |
-| Statia Reliant | 9417983 | British Virgin Islands / Road Harbour | SEABULK ISLAND TRANSPORT, INC. | 2008-04-15, Astilleros Zamacona S.A. | hidden in screenshot | 28 |
-| Statia Sunrise | 9418004 | Republic of the Marshall Islands / Majuro | SEABULK ISLAND TRANSPORT, INC. | 2008-07-08, Astilleros Zamacona S.A. | hidden in screenshot | 28 |
+| Statia Express | 9417971 | British Virgin Islands / Road Harbour | SEABULK TOWING, INC. | 2007-12-18, Astilleros Zamacona S.A. | not shown | 28 |
+| Statia Glory | 9417995 | British Virgin Islands / Road Harbour | SEABULK ISLAND TRANSPORT, INC. | 2008-05-19, Astilleros Zamacona S.A. | not shown | 28 |
+| Statia Reliant | 9417983 | British Virgin Islands / Road Harbour | SEABULK ISLAND TRANSPORT, INC. | 2008-04-15, Astilleros Zamacona S.A. | not shown | 28 |
+| Statia Sunrise | 9418004 | Republic of the Marshall Islands / Majuro | SEABULK ISLAND TRANSPORT, INC. | 2008-07-08, Astilleros Zamacona S.A. | not shown | 28 |
 | Svitzer Amstel | 9771133 | Republic of Malta / Valletta | not in screenshots | 2015-08-24, Sanmar Denizcilik Makina Ve Ticaret A.S. | 247.5 | 24.4 |
 | Svitzer Arthur | 9956226 | Federative Republic of Brazil / Rio de Janeiro | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2023-04-26, Estaleiro Rio Maguari S/A | 298 | 23.2 |
 | Svitzer Atanásio | 9956240 | Federative Republic of Brazil / Rio de Janeiro | not in screenshots | 2023-08-22, Estaleiro Rio Maguari S/A | 298 | 23.2 |
@@ -309,7 +309,7 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 | Svitzer Joaquim R. | 9840958 | Federative Republic of Brazil / Santos | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2018-11-07, Detroit Brasil Ltda | 478 | 32 |
 | Svitzer Jorge D. | 9956238 | Federative Republic of Brazil / Rio de Janeiro | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2023-06-30, Estaleiro Rio Maguari S/A | 298 | 23.2 |
 | Svitzer Jupiter | 9878254 | Netherlands / Ijmuiden | SVITZER NETHERLANDS B.V. | 2020-03-31, Damen Shipbuilding & Cooperation B.V. | 266 | 22.81 |
-| Svitzer Karsada | 9944120 | Republic of the Philippines / Manila | THERMAFINA TOWAGE, INC. | 2022-11-23, Cheoy Lee Shipyards Limited | hidden in screenshot | 28.4 |
+| Svitzer Karsada | 9944120 | Republic of the Philippines / Manila | THERMAFINA TOWAGE, INC. | 2022-11-23, Cheoy Lee Shipyards Limited | not shown | 28.4 |
 | Svitzer Liwa | 9861158 | Oman / Suhar | SVITZER SOHAR LLC | 2019-12-13, Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard | 288 | 22.4 |
 | Svitzer Manzanillo | 1097751 | Dominican Republic / Santo Domingo | CAUCEDO MARINE SERVICE S.A | 2026-04-28, Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard | 497 | 32 |
 | Svitzer Meridian | 9834167 | United Kingdom / London | SVITZER MARINE LTD. | 2018-10-01, Sanmar Denizcilik Makina Ve Ticaret A.S. | 339 | 25.3 |
@@ -322,13 +322,21 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 | Svitzer Rivas | 9931434 | Dominican Republic / Boca Chica | CAUCEDO MARINE SERVICE S.A | 2022-04-25, Sanmar Denizcilik Makina Ve Ticaret A.S. | 312 | 24.4 |
 | Svitzer Roberto M. | 9840934 | Federative Republic of Brazil / Santos | not in screenshots | 2018-08-13, Detroit Brasil Ltda | 478 | 32 |
 | Svitzer Rocha Pedro | 9997402 | Federative Republic of Brazil / Recife | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2024-03-20, Estaleiro Rio Maguari S/A | 298 | 23.2 |
-| Svitzer Saham | 9873539 | Oman / Suhar | SVITZER SOHAR LLC | 2020-06-02, Sanmar Denizcilik Makina Ve Ticaret A.S. | hidden in screenshot | 29.4 |
+| Svitzer Saham | 9873539 | Oman / Suhar | SVITZER SOHAR LLC | 2020-06-02, Sanmar Denizcilik Makina Ve Ticaret A.S. | not shown | 29.4 |
 | Svitzer Santa Clara | 9944118 | Republic of the Philippines / Manila | SVITZER BAHRAIN W.L.L | 2022-10-14, Cheoy Lee Shipyards Limited | 433 | 28.4 |
+| Svitzer Santo Nino | 9965904 | Saint Vincent and The Grenadines / Kingstown, St. Vincent | SVITZER BAHRAIN W.L.L | 2023-12-27, Eregli Gemi Insa Sanayi Ve Ticaret A.S. | not shown | 28.4 |
+| Svitzer Setimio | 9787871 | Federative Republic of Brazil / Rio de Janeiro | not in screenshots | 2017-11-08, Inace Industria Naval Do Ceara S/A | 235 | 23.8 |
+| Svitzer Shinas | 9873527 | Oman / Suhar | not in screenshots | 2020-04-14, Sanmar Denizcilik Makina Ve Ticaret A.S. | not shown | 29.4 |
+| Svitzer Sohar | 9844320 | Oman / Muscat | SVITZER SOHAR LLC | 2020-03-27, Sanmar Denizcilik Makina Ve Ticaret A.S. | 499 | 29.4 |
+| Svitzer Sonia | 9787883 | Federative Republic of Brazil / Rio de Janeiro | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2018-01-09, Inace Industria Naval Do Ceara S/A | 235 | 23.8 |
+| Svitzer Taurus | 9960409 | Netherlands / Ijmuiden | SVITZER EUROPE HOLDING BV | 2024-08-05, Sanmar Denizcilik Makina Ve Ticaret A.S. | 362 | 25.9 |
 
 - **Do not use:** Arthur, Atanásio, Cassino, Copacabana and Encantadas show a design deadweight of 1893 t against about 105–121 t assigned, Jorge D. shows 1823 t against 120 t, Karsada 480 t against 260 t, Meridian 500 t against 112 t, Monte K.T. 1893 t against 123 t, Santa Clara 480 t against 260 t, Monte Cristi shows 1 t, and Catuan I shows 1 t. Atanásio shows a design draft of 5.8 m on a 4.4 m depth.
 - **Svitzer Bolbok:** ABS and VesselFinder give the flag as Philippines, but ABS still shows the call sign J8B6391, a Saint Vincent one. Check the call sign before using it. Svitzer Karsada is the same: flag Philippines since 30 December 2023, call sign J8B6392. So is Svitzer Santa Clara: Philippines since the same date, call sign J8B6377. Svitzer Rivas shows J8B6331 under the Dominican Republic flag.
 - **Svitzer Karsada:** the registered owner is Thermafina Towage, Inc., and the owner page names no operating company.
 - **Svitzer Manzanillo:** ABS dates the name and the Dominican Republic flag to 18 April 2017, nine years before its 2026 date of build, and the contract date (9 September 2025) is after steel cutting and keel laying. Do not use these dates. It was built as Kocacay X, and IACS entries dated December 2026 still use that name, so the rename looks recent. The ABS timeline does not show it.
+- **Svitzer Taurus:** ABS gives the call sign as '65953 PHAB', which looks like two fields run together. Confirm it before using it.
+- **Svitzer Setimio:** ABS dates steel cutting four days after keel laying.
 - **Svitzer Jorge D.:** the ABS history first has the spelling Switzer, for one day in May 2021.
 - **Fields hidden by the page footer:** number of crew for Jupiter and Karsada, net tonnage for Jupiter, gross tonnage for Karsada and breadth for Liwa are left blank.
 - **Svitzer Balder:** class state is "Class Contemplated", not yet "Classed". The same applies to Svitzer Encantadas.
@@ -434,7 +442,7 @@ From your screenshots of IMO GISIS (pages updated 2027-01-01). IMO 9841720 (Svit
 
 ## Ships needing a manual data pull
 
-### ABS (18 ships)
+### ABS (12 ships)
 
 The search results give only name, class number, IMO number and type, so each ship still needs its full record. Screenshots are enough. Ships with no IMO number have no link: search by class number.
 
@@ -444,12 +452,6 @@ The search results give only name, class number, IMO number and type, so each sh
 | Statia Salute | none | 08188687 | operator | none |
 | Statia Victory | none | 09212123 | operator | none |
 | Svitzer Kane | none | 17272473 | name; owner | none |
-| Svitzer Santo Nino | 9965904 | 23291153 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9965904) |
-| Svitzer Setimio | 9787871 | 17265839 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787871) |
-| Svitzer Shinas | 9873527 | 20271928 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873527) |
-| Svitzer Sohar | 9844320 | 20271927 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9844320) |
-| Svitzer Sonia | 9787883 | 18265840 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787883) |
-| Svitzer Taurus | 9960409 | 24286984 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9960409) |
 | Svitzer Tempest | 9793076 | 16281979 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9793076) |
 | Svitzer Thames | 9795804 | 21285249 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9795804) |
 | Svitzer Vale | 9831921 | 18268979 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9831921) |
