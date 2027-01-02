@@ -1,6 +1,7 @@
 # COSCO container fleet review (updated 2 January 2027)
 
 ## 1. Current status
+- A GISIS batch (`reports/gisis_quickstatements.txt`, 9 lines) is ready, not run: it replaces four unsourced gross tonnages and adds one owner (section 2, items 5 and 6).
 - GISIS particulars are now captured for 12 ships: Full City, Maxine, and ten more from screenshots dated 1 January 2027 (section 7.3). Section 11 lists the ships whose MMSI, flag, name, owner, call sign, gross tonnage or build date (inception) on Wikidata are missing or unsourced, with a GISIS link for each IMO. GISIS has not been checked for the other ships yet.
 - The fleet file, `data/wikidata/cosco.csv` (1 January pull from `main`), lists 210 ships. Full City (9073672) is not in it, but Wikidata still lists it under COSCO.
 - Lookups are complete for all 210 ships: IACS, CCS, DNV, Lloyd's (public results only), USCG PSIX, EU MRV, ITU MARS by IMO (128 found) and VesselFinder by IMO (210 found). ABS (19 ships) and GISIS (2 ships) were checked from screenshots you supplied. ITU name searches cover 55 of the 82 ships it did not find by IMO; ITU then refused requests (section 7.2). Equasis has no access. The data is in `reports/registers/`, described in section 7.
@@ -15,8 +16,8 @@
 2. **Finish the ITU name search for the remaining 27 ships.** ITU refused requests with HTTP 403 at ship 56 of 82, so those 27 were not searched (section 7.2). Retry later, or leave as is?
 3. **Existing values that differ from the register.** VesselFinder and Wikidata round differently, so many lengths, beams and deadweights differ only in rounding. About 200 such cases are not changed. Do you want any of them updated?
 4. **TEU held back, 10 ships.** Eight have a register figure that differs from Wikidata: COSCO Pacific, Cosco Kaohsiung and COSCO Taicang (10,020 on Wikidata, 10,000 in ABS), COSCO Spain (13,350 against 13,360), Cosco England and COSCO Denmark (13,386 against 13,360), COSCO Shipping Yangpu and Carnation (16,136 against 16,000). Two have no reference: Cosco Philippines and Cosco Malaysia (8,500 each). Should the register figure replace the Wikidata figure for the eight, and should the two be sourced or left?
-5. **GISIS gross tonnage that differs from Wikidata, 4 ships.** CSCL Globe and CSCL Indian Ocean: GISIS 188,638, Wikidata 187,541. CSCL Mercury: GISIS 151,993, Wikidata 150,853. CSCL Star: GISIS 151,987, Wikidata 150,853. Should the GISIS figures be added alongside, or left as they are?
-6. **Owners from GISIS.** Most of the ten GISIS owners are single-ship companies (for example CSCL Globe Shipping Co Ltd, Timpson Shipping Co and Spedding Shipping Co), which the skill says not to add. COSCO Shipholdings UK Ltd (COSCO Antwerp) and COSCO Shipping Lines Co Ltd (Fei Yun He) are group companies. Add the group owners only, or leave all owners missing?
+5. **GISIS tonnage, 4 ships: batch ready, not run.** `reports/gisis_quickstatements.txt` (9 lines, decided 2 January). Wikidata's tonnage on CSCL Globe, CSCL Indian Ocean, CSCL Mercury and CSCL Star has no references, so those four values are removed, and the GISIS figures are added with GISIS references: 188,638, 188,638, 151,993 and 151,987. The batch also adds Fei Yun He's owner, COSCO Shipping Lines (Q2677734), from 2000.
+6. **Owner for COSCO Antwerp.** The GISIS owner is COSCO Shipholdings UK Ltd, a group company. Wikidata has no item under that name (exact label search, 2 January), and creating one is a new step. Create the item, or leave the owner missing?
 7. **Equasis screenshots**, for the ships below, when convenient.
 
 Equasis ship folder screenshots (name, flag and company history):
@@ -377,9 +378,9 @@ GISIS was checked for Full City and Maxine from your screenshots. It gives statu
 Ten more ships were captured from screenshots dated 1 January 2027: COSCO Antwerp, CSCL Globe, CSCL Indian Ocean, CSCL Mercury, CSCL Star, Areopolis, Fan Ya Guang Zhou, Fan Ya Tian Jin, Fei Yun He and Lakonia. Each is in `cosco_gisis.csv`. Compared with Wikidata on 2 January:
 
 - **Agree:** MMSI and call sign for all ten, gross tonnage for six, and the current flag for all ten (COSCO Antwerp is United Kingdom, as VesselFinder shows).
-- **Gross tonnage differs:** CSCL Globe and CSCL Indian Ocean (GISIS 188,638, Wikidata 187,541), CSCL Mercury (151,993 against 150,853) and CSCL Star (151,987 against 150,853). Question 5 in section 2.
+- **Gross tonnage differs:** CSCL Globe and CSCL Indian Ocean (GISIS 188,638, Wikidata 187,541), CSCL Mercury (151,993 against 150,853) and CSCL Star (151,987 against 150,853). Wikidata's values are unsourced, so the batch in section 2, item 5 replaces them.
 - **Build date missing on Wikidata:** all ten. GISIS gives the month of build, for example 2001-09 for COSCO Antwerp. These can be added once the references are settled.
-- **Owner missing on Wikidata:** all ten. The GISIS owners are listed in section 2, question 6.
+- **Owner missing on Wikidata:** all ten. Only the group owners are added (section 2, item 6): COSCO Shipping Lines for Fei Yun He in the batch, and COSCO Shipholdings UK Ltd for COSCO Antwerp, which needs an item first.
 - **Flag history:** COSCO Antwerp was under Hong Kong, China until 2009-02. Lakonia is listed under Liberia from 2025-04, and under Hong Kong, China from 2015-02 until then. Wikidata's flag for Lakonia is Liberia, which matches GISIS's current flag, but the period from 2015-02 to 2025-04 is not on Wikidata.
 
 ### 7.4 USCG and EU MRV
