@@ -563,15 +563,21 @@ These are probably former Svitzer ships: GISIS returns them for a former name.
 |---|---|---|
 | 4093065 | CAUCEDO MARINE SERVICE SA | Svitzer subsidiary (annual report) |
 | 5576941 | EQUIMAR SVITZER SA DE CV | Svitzer name |
+| 4116925 | NAKILAT SVITZERWIJSMULLER WLL | company name search (Qatar) |
 | 6109583 | QUEST MARINE TOWAGE LTD | care of Svitzer Marine |
+| 5426154 | SHENZHEN DAPENG SVITZER TOWAGE | company name search (China) |
 | 0309113 | SVITZER A/S | Svitzer name |
 | 5059265 | SVITZER AMERICAS CO SA | Svitzer name |
 | 5618326 | SVITZER ANGOLA SHIPOWNERS BVI | Svitzer name |
+| 0480075 | SVITZER ARABIA SPC | company name search (Oman) |
 | 1309283 | SVITZER ASIA PTE LTD | Svitzer name |
 | 4104905 | SVITZER AUSTRALIA PTY LTD | Svitzer name |
 | 1170002 | SVITZER BAHAMAS LTD | Svitzer name |
 | 5516223 | SVITZER BAHRAIN WLL | Svitzer name |
 | 4192818 | SVITZER BRASIL SERVICOS | Svitzer name |
+| 0040709 | SVITZER CANADA LTD | company name search (Canada) |
+| 1368500 | SVITZER CARIBBEAN DOMINICANA | company name search (Dominican Republic) |
+| 5245923 | SVITZER CARIBBEAN LTD | company name search (United States of America) |
 | 5510140 | SVITZER CHILE SA | Svitzer name |
 | 1317955 | SVITZER EASTLANDS LTD | Svitzer name |
 | 6255573 | SVITZER EGYPT LLC | Svitzer name |
@@ -587,13 +593,19 @@ These are probably former Svitzer ships: GISIS returns them for a former name.
 | 0678555 | SVITZER MARITIME ASSETS A/S | Svitzer name |
 | 5119971 | SVITZER MIDDLE EAST LTD | Svitzer name |
 | 6144367 | SVITZER NETHERLANDS BV | Svitzer name |
+| 5016132 | SVITZER OFFSHORE PTY LTD | company name search (Australia) |
 | 5575957 | SVITZER PERU SA | Svitzer name |
+| 1819092 | SVITZER SALVAGE ASIA PTE LTD | company name search (Singapore) |
+| 1239787 | SVITZER SALVAGE BV | company name search (Netherlands) |
 | 5452283 | SVITZER SOHAR LLC | Svitzer name |
 | 5162666 | SVITZER SPC4 PTY LTD | Svitzer name |
 | 6391669 | SVITZER SUR LLC | Svitzer name |
+| 0403290 | SVITZER SVERIGE AB | company name search (Sweden) |
 | 6057160 | SVITZER TANGER MED SA | Svitzer name |
 | 5909278 | SVITZER TERMINALS AUSTRALIA | Svitzer name |
 | 5445352 | SVITZER TOWAGE A/S | Svitzer name |
+| 0044061 | SVITZER TOWAGE HOLDINGS PTY | company name search (Australia) |
+| 0000717 | SVITZER TOWAGE LTD | company name search (United Kingdom) |
 | 5300590 | SVITZER WIJSMULLER BAHRAIN | Svitzer name |
 
 ## Ships needing a manual data pull
