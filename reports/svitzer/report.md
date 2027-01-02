@@ -15,7 +15,7 @@ Batch 95881 (2,346 commands) created the missing items and was verified against 
 ## What Svitzer lists (Australia and Papua New Guinea)
 
 The port pages name 85 different vessels. **57** match a roster ship by name. 57 of those have a Wikidata item, and 30 name Svitzer as operator.
-Another 22 have exactly one ship of that name in the IACS snapshot. Treat those IMO numbers as unconfirmed. Svitzer Emma's number (9600205) is from VesselFinder, and IACS lists that ship as Riverwijs Emma.
+Another 22 have exactly one ship of that name in the IACS snapshot. Treat those IMO numbers as unconfirmed. Svitzer Emma's number (9600205) is from VesselFinder and confirmed by ITU MARS, and IACS lists that ship as Riverwijs Emma.
 No single IMO number was found for: Mersey, Wonga, Svitzer Seara, Svitzer Osprey, Stirling Osprey, Svitzer Marlin.
 
 These pages are a source for operator (P137). The IMO number still rests on a name match.
@@ -409,7 +409,7 @@ Its search returned server errors to scripted requests. There is no per-ship lin
 |---|---|---|
 | Svitzer Thames | 9795804 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
 
-### ITU MARS (153 ships and 6 names not searched, 1 record not opened)
+### ITU MARS (152 ships and 6 names not searched, 1 record not opened)
 
 The site refused a request (HTTP 403) partway through both runs (2027-01-01 and 2027-01-02), and each run stopped there.
 
@@ -499,12 +499,11 @@ Found by the search, but the page was not retrieved.
 | Tancred | 9654127 | MMSI, call sign, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
 | Telstar | 9796066 | MMSI, flag | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
 
-#### The item already has all three (82)
+#### The item already has all three (81)
 
 | Name | IMO | Item lacks | Link |
 |---|---|---|---|
 | Lynx | 9804045 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
-| Riverwijs Emma | 9600205 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
 | Sprightly | 9654139 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
 | Svitzer Abrolhos | 9881275 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
 | Svitzer Adira | 9788112 | nothing of these | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
@@ -664,7 +663,7 @@ No page for the IMO number.
 | Portugs Leixoes | 8000848 | [Q83642080](https://www.wikidata.org/wiki/Q83642080) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), vessel class (P289), inception (P571), gross tonnage (P1093), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), manufacturer (P176), yard number (P617), service entry (P729) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
 | Portugs Lisboa | 8117495 | [Q83638793](https://www.wikidata.org/wiki/Q83638793) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), manufacturer (P176), yard number (P617), service entry (P729) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
 | Portugs Viana | 8117483 | [Q83599635](https://www.wikidata.org/wiki/Q83599635) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), country of registry (P8047), manufacturer (P176), service entry (P729), gross tonnage (P1093) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
-| Riverwijs Emma † | 9600205 | none | all 22 | n/a | IACS, VesselFinder, svitzer.com † | Wikidata, DNV, RINA, IRS, USCG, EU MRV |
+| Riverwijs Emma † | 9600205 | none | all 22 | n/a | IACS, ITU MARS, VesselFinder, svitzer.com † | Wikidata, DNV, RINA, IRS, USCG, EU MRV |
 | Rooke | 8003644 | [Q83641210](https://www.wikidata.org/wiki/Q83641210) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | manufacturer (P176), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Sanmar Terminal Xv (Wikidata: Svitzer Hermod) | 9788124 | [Q83648486](https://www.wikidata.org/wiki/Q83648486) | MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), port of registry (P532), manufacturer (P176), service entry (P729) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Simson | 9054365 | [Q83586645](https://www.wikidata.org/wiki/Q83586645) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), service entry (P729), length (P2043) | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
@@ -979,9 +978,9 @@ No page for the IMO number.
 | Property | Ships it can be filled for | Of those, tracker only |
 |---|---|---|
 | instance of (P31) | 11 | 7 |
-| MMSI (P587) | 9 | 9 |
-| call sign (P2317) | 10 | 6 |
-| country of registry (P8047) | 11 | 7 |
+| MMSI (P587) | 9 | 8 |
+| call sign (P2317) | 10 | 5 |
+| country of registry (P8047) | 11 | 6 |
 | port of registry (P532) | 0 | 0 |
 | operator (P137) | 10 | 0 |
 | owned by (P127) | 0 | 0 |
@@ -1001,7 +1000,7 @@ No page for the IMO number.
 | Name | IMO (P458) | instance of (P31) | MMSI (P587) | call sign (P2317) | country of registry (P8047) | port of registry (P532) | operator (P137) | owned by (P127) | official name (P1448) | manufacturer (P176) | yard number (P617) | inception (P571) | gross tonnage (P1093) | net tonnage (P2790) | length (m) (P2043) | beam (m) (P2261) | draft (m) (P2262) | powered by (P516) | power (kW) (P2109) | speed (kn) (P2052) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Mersey | none | *pilot boat* (V) | *503568900* (V) | *VNZ3396* (V) | *Australia* (V) |  | Svitzer (W) |  | Mersey (W) |  |  |  |  |  | *13* (V) | *3* (V) |  |  |  |  |
-| Riverwijs Emma † | 9600205 | *tugboat* (V) | *503631000* (V) | *VHHX* (V) | *Australia* (V) |  | Svitzer † (W) |  | Riverwijs Emma (C) ‡ |  |  | *2012* (V) | *494* (V) |  | *32.55* (V) | *13.20* (V) |  |  |  |  |
+| Riverwijs Emma † | 9600205 | *tugboat* (V) | 503631000 (M) | VHHX (M) | Australia (M) |  | Svitzer † (W) |  | Riverwijs Emma (C) ‡ |  |  | *2012* (V) | *494* (V) |  | *32.55* (V) | *13.20* (V) |  |  |  |  |
 | Statia Factor | none | tank barge (U) |  | WDE9102 (T) | United States (U) |  | Vitol Bunkers (T) |  | Statia Factor (U) |  | 06-2810 (U) | 2009 (U) | 2391 (U) | 1377 (U) | 91.46 (T) | 16.5 (U) |  |  |  |  |
 | Statia Navigator | none | tank barge (U) | *367397330* (N) | WDE7764 (U) | United States (U) |  | Svitzer (A) ‡ |  | Statia Navigator (U) |  | 06-2812 (U) | 2007 (U) | 4249 (U) | 2521 (U) | 110.51 (T) | 18.9 (U) |  |  |  |  |
 | Statia Salute | none | tank barge (U) | *367397350* (P) | WDE7765 (U) | United States (U) |  | Svitzer (A) ‡ |  | Statia Salute (U) |  | 06-2809 (U) | 2008 (U) ‡ | 2391 (U) | 1377 (U) | 91.46 (T) | 16.5 (U) |  |  |  |  |
@@ -1034,7 +1033,7 @@ In `reports/svitzer/`:
 | `lookups/bv.csv` | Bureau Veritas, from your screenshots |
 | `lookups/balticshipping.csv` | BalticShipping, from your PDF. A lead only, not a reference |
 | `lookups/vesselfinder.csv` | VesselFinder pages: 327 IMO numbers and 12 pages matching the 7 names without one. Leads only, not references |
-| `lookups/itu_mars.csv` | ITU MARS ship station records: 176 of 329 IMO numbers searched, 101 with a record |
+| `lookups/itu_mars.csv` | ITU MARS ship station records: 177 of 329 IMO numbers searched, 102 with a record |
 | `lookups/irs.csv` | Indian Register of Shipping ship search, hits only: every IMO was checked against its list |
 | `lookups/uscg.csv` | US Coast Guard PSIX, hits only: every IMO was searched |
 | `lookups/eu_mrv.csv` | EU THETIS-MRV, hits only: every IMO was checked for 2024 and 2025 |

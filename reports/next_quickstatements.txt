@@ -57,11 +57,11 @@ LAST|Len|"Svitzer Emma"
 LAST|Den|"tug (IMO 9600205)"
 LAST|Aen|"Riverwijs Emma"
 LAST|P31|Q191826|S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
-LAST|P458|"9600205"|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS vessels in class, snapshot 17 December 2026 (IMO 9600205)"|S577|+2026-12-17T00:00:00Z/11|S813|+2027-01-02T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
-LAST|P587|"503631000"|S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
-LAST|P2317|"VHHX"|S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
-LAST|P8047|Q408|S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
-LAST|P1448|en:"Svitzer Emma"|S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
+LAST|P458|"9600205"|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS vessels in class, snapshot 17 December 2026 (IMO 9600205)"|S577|+2026-12-17T00:00:00Z/11|S813|+2027-01-02T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2231811"|S1476|en:"ITU MARS ship station: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
+LAST|P587|"503631000"|S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2231811"|S1476|en:"ITU MARS ship station: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
+LAST|P2317|"VHHX"|S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2231811"|S1476|en:"ITU MARS ship station: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
+LAST|P8047|Q408|S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2231811"|S1476|en:"ITU MARS ship station: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Emma"|S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2231811"|S1476|en:"ITU MARS ship station: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
 LAST|P137|Q10686364|S854|"https://svitzer.com/australia/western-australia/"|S1476|en:"Svitzer port page listing Svitzer Emma"|S813|+2027-01-01T00:00:00Z/11
 LAST|P571|+2012-00-00T00:00:00Z/9|S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
 LAST|P1093|494|S854|"https://www.vesselfinder.com/vessels/details/9600205"|S1476|en:"VesselFinder: Svitzer Emma (IMO 9600205)"|S813|+2027-01-02T00:00:00Z/11
@@ -101,3 +101,7 @@ LAST|P1448|en:"Statia Salute"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"
 LAST|P571|+2008-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel record: Statia Salute"|S813|+2027-01-02T00:00:00Z/11
 LAST|P2043|91.46U11573|P1013|Q2358152|S854|"https://www.vitolbunkers.com/our-fleets/"|S1476|en:"Vitol Bunkers fleet page: Statia Salute"|S813|+2027-01-02T00:00:00Z/11
 LAST|P2261|16.5U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel record: Statia Salute"|S813|+2027-01-02T00:00:00Z/11
+Q143566477|P587|"232003118"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051889"|S1476|en:"ITU MARS ship station: Svitzer Josephine (IMO 8919219)"|S813|+2027-01-01T00:00:00Z/11
+Q143566584|P587|"503056740"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2228877"|S1476|en:"ITU MARS ship station: Svitzer Warang (IMO 9366689)"|S813|+2027-01-01T00:00:00Z/11
+Q143566384|P587|"213758000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/459150"|S1476|en:"ITU MARS ship station: Patriot (IMO 9412189)"|S813|+2027-01-02T00:00:00Z/11
+Q143566415|P587|"235076759"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1025372"|S1476|en:"ITU MARS ship station: Svitzer Boxer (IMO 9577989)"|S813|+2027-01-01T00:00:00Z/11

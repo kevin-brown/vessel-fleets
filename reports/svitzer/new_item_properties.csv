@@ -8,11 +8,15 @@ Mersey,,P1448,official name,Mersey,svitzer.com,https://svitzer.com/australia/new
 Mersey,,P2043,length (m),13,VesselFinder,https://www.vesselfinder.com/vessels/details/503568900,2027-01-02,no: lead only,yes,
 Mersey,,P2261,beam (m),3,VesselFinder,https://www.vesselfinder.com/vessels/details/503568900,2027-01-02,no: lead only,yes,
 Riverwijs Emma,9600205,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/9600205,2027-01-01,no: lead only,yes,
-Riverwijs Emma,9600205,P587,MMSI,503631000,VesselFinder,https://www.vesselfinder.com/vessels/details/9600205,2027-01-01,no: lead only,yes,
-Riverwijs Emma,9600205,P2317,call sign,VHHX,VesselFinder,https://www.vesselfinder.com/vessels/details/9600205,2027-01-01,no: lead only,yes,
-Riverwijs Emma,9600205,P8047,country of registry,Australia,VesselFinder,https://www.vesselfinder.com/vessels/details/9600205,2027-01-01,no: lead only,yes,
+Riverwijs Emma,9600205,P587,MMSI,503631000,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2231811,2027-01-01,yes,yes,
+Riverwijs Emma,9600205,P587,MMSI,503631000,VesselFinder,https://www.vesselfinder.com/vessels/details/9600205,2027-01-01,no: lead only,,
+Riverwijs Emma,9600205,P2317,call sign,VHHX,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2231811,2027-01-01,yes,yes,
+Riverwijs Emma,9600205,P2317,call sign,VHHX,VesselFinder,https://www.vesselfinder.com/vessels/details/9600205,2027-01-01,no: lead only,,
+Riverwijs Emma,9600205,P8047,country of registry,Australia,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2231811,2027-01-01,yes,yes,
+Riverwijs Emma,9600205,P8047,country of registry,Australia,VesselFinder,https://www.vesselfinder.com/vessels/details/9600205,2027-01-01,no: lead only,,
 Riverwijs Emma,9600205,P137,operator,Svitzer †,svitzer.com,https://svitzer.com/australia/western-australia/,2027-01-01,yes,yes,
 Riverwijs Emma,9600205,P1448,official name,Riverwijs Emma,IACS class snapshot,https://iacs.org.uk/,2027-01-01,yes,yes,yes
+Riverwijs Emma,9600205,P1448,official name,SVITZER EMMA,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2231811,2027-01-01,yes,,yes
 Riverwijs Emma,9600205,P1448,official name,SVITZER EMMA,VesselFinder,https://www.vesselfinder.com/vessels/details/9600205,2027-01-01,no: lead only,,yes
 Riverwijs Emma,9600205,P571,inception,2012,VesselFinder,https://www.vesselfinder.com/vessels/details/9600205,2027-01-01,no: lead only,yes,
 Riverwijs Emma,9600205,P1093,gross tonnage,494,VesselFinder,https://www.vesselfinder.com/vessels/details/9600205,2027-01-01,no: lead only,yes,
