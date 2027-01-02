@@ -343,7 +343,8 @@ USCG PSIX has all three (read 2027-01-02). ABS lists Svitzer as their operator. 
 - Deadweight conflicts for Statia Victory: Gard shows 6046, USCG 7013.
 - **Statia Salute's MMSI is 367397350**, from a [ShipSpotting photo page](https://www.shipspotting.com/photos/3638099) (photo of 18 February 2023). VesselFinder has no page for it, so confirm it on ITU MARS if you can (call sign WDE7765). It is now eligible for a new item.
 - The same page gives ENI 36739735. Do not use it: it is the MMSI without its last digit, and ENI is for European inland vessels.
-- No MMSI was found for Statia Navigator or Statia Victory, and no IMO number for any of the three.
+- **Statia Navigator's MMSI is 367397330**, from [MarineTraffic](https://www.marinetraffic.com/en/ais/details/ships/shipid:443558/mmsi:367397330/imo:0/vessel:STATIA%20NAVIGATOR) (your screenshot), with call sign WDE7764, matching USCG. It gives length 110 m and width 19 m. Its last AIS position is about 17 years old. It is now eligible for a new item.
+- No MMSI was found for Statia Victory, and no IMO number for any of the three.
 
 ### Vitol Bunkers fleet page
 
@@ -1018,6 +1019,7 @@ In `reports/svitzer/`:
 | `lookups/gard.csv` | the Gard page for Statia Victory |
 | `lookups/uscg_official_numbers.csv` | US Coast Guard records for the three Statia barges |
 | `lookups/vitol_bunkers.csv` | the Vitol Bunkers fleet page for St Eustatius |
+| `lookups/marinetraffic.csv` | the MarineTraffic page for Statia Navigator. A lead only |
 | `lookups/shipspotting.csv` | the ShipSpotting page for Statia Salute. A lead only |
 | `new_item_properties.csv` | every value for the ships with no Wikidata item, one row per ship, property and source |
 | `lookups/wikidata.csv` | every ship-property statement on the items, with reference counts |

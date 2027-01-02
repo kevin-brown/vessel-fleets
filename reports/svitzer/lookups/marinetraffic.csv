@@ -1,0 +1,2 @@
+name,mmsi,call_sign,flag,imo_as_shown,length_m,width_m,ais_class,ais_type,position_age,retrieved,source,url,note
+Statia Navigator,367397330,WDE7764,United States of America,none,110,19,Class B,Special Craft,6115 days 8 h,2027-01-02,MarineTraffic screenshot from user,https://www.marinetraffic.com/en/ais/details/ships/shipid:443558/mmsi:367397330/imo:0/vessel:STATIA%20NAVIGATOR,a lead. Last AIS position is about 16 years 11 months old
