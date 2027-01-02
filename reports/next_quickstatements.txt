@@ -1,28 +1,152 @@
 CREATE
 LAST|Len|"Svitzer Hellas Maritime Company"
-LAST|Den|"Greek towage company, subsidiary of Svitzer"
+LAST|Den|"Greek company, subsidiary of Svitzer"
 LAST|Aen|"Svitzer Hellas Maritime Co"
 LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"69"|S813|+2027-01-02T00:00:00Z/11
-LAST|P1448|en:"Svitzer Hellas Maritime Company"|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"69"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Hellas Maritime Company"|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"69"|S813|+2027-01-02T00:00:00Z/11
 LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
 LAST|P17|Q41|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"69"|S813|+2027-01-02T00:00:00Z/11
 LAST|P159|Q190847|P6375|en:"1 Komninon Str., 68100 Alexandroupolis, Greece"|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"69"|S813|+2027-01-02T00:00:00Z/11
 CREATE
 LAST|Len|"Svitzer Marine Limited"
-LAST|Den|"British towage company, subsidiary of Svitzer"
+LAST|Den|"British company, subsidiary of Svitzer"
 LAST|Aen|"Svitzer Marine Ltd"
 LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"26"|S813|+2027-01-02T00:00:00Z/11
-LAST|P1448|en:"Svitzer Marine Limited"|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"26"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Marine Limited"|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"26"|S813|+2027-01-02T00:00:00Z/11
 LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
 LAST|P17|Q145|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"26"|S813|+2027-01-02T00:00:00Z/11
 LAST|P159|Q171866|P6375|en:"Tees Wharf, Dockside Road, Middlesbrough, Cleveland TS3 6AB, UK"|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"26"|S813|+2027-01-02T00:00:00Z/11
 CREATE
 LAST|Len|"Svitzer Euromed B.V."
-LAST|Den|"Dutch towage company, subsidiary of Svitzer"
+LAST|Den|"Dutch company, subsidiary of Svitzer"
 LAST|Aen|"Svitzer Euromed BV"
 LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"67"|S813|+2027-01-02T00:00:00Z/11
-LAST|P1448|en:"Svitzer Euromed B.V."|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"67"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Euromed B.V."|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"67"|S813|+2027-01-02T00:00:00Z/11
 LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
 LAST|P17|Q55|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"67"|S813|+2027-01-02T00:00:00Z/11
 LAST|P159|Q282461|P6375|en:"Monnickendamkade 19D-E, IJmuiden, Netherlands"|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"67"|S813|+2027-01-02T00:00:00Z/11
 LAST|P1454|Q17375963|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"67"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer A/S"
+LAST|Den|"Danish company, subsidiary of Svitzer"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"4"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer A/S"|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"4"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q35|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"4"|S813|+2027-01-02T00:00:00Z/11
+LAST|P159|Q1748|P6375|en:"Sundkrogsgade 17, 2100 Copenhagen, Denmark"|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"4"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Towage GmbH"
+LAST|Den|"German company, subsidiary of Svitzer"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"61"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Towage GmbH"|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"61"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q183|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"61"|S813|+2027-01-02T00:00:00Z/11
+LAST|P159|Q2706|P6375|en:"Barkhausenstr. 6, 27568 Bremerhaven, Germany"|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"61"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"P/F Svitzer Faroe Islands"
+LAST|Den|"Faroese company, subsidiary of Svitzer"
+LAST|Aen|"Svitzer Faroe Islands"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"P/F Svitzer Faroe Islands"|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q4628|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Australia Pty. Ltd."
+LAST|Den|"Australian company, subsidiary of Svitzer"
+LAST|Aen|"Svitzer Australia Pty Ltd"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Australia Pty. Ltd."|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q408|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Em. Z. Svitzer A/S"
+LAST|Den|"Danish company, subsidiary of Svitzer"
+LAST|Aen|"EM. Z. Svitzer A/S"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Em. Z. Svitzer A/S"|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q35|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Georgia LLC"
+LAST|Den|"Georgian company, subsidiary of Svitzer"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Georgia LLC"|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q230|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Hazira Pvt. Ltd."
+LAST|Den|"Indian company, subsidiary of Svitzer"
+LAST|Aen|"Svitzer Hazira Pvt Ltd"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Hazira Pvt. Ltd."|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q668|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Americas Company S.A."
+LAST|Den|"Panamanian company, subsidiary of Svitzer"
+LAST|Aen|"Svitzer Americas Company"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Americas Company S.A."|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q804|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Bahamas Ltd."
+LAST|Den|"Bahamian company, subsidiary of Svitzer"
+LAST|Aen|"Svitzer Bahamas Ltd"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Bahamas Ltd."|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q778|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Angola Shipowners BVI Ltd."
+LAST|Den|"British Virgin Islands company, subsidiary of Svitzer"
+LAST|Aen|"Svitzer Angola Shipowners BVI Ltd"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Angola Shipowners BVI Ltd."|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q25305|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Bahrain WLL"
+LAST|Den|"Bahraini company, subsidiary of Svitzer"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Bahrain WLL"|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q398|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Egypt LLC"
+LAST|Den|"Egyptian company, subsidiary of Svitzer"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Egypt LLC"|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q79|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Peru S.A."
+LAST|Den|"Peruvian company, subsidiary of Svitzer"
+LAST|Aen|"Svitzer Peru"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Peru S.A."|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q419|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Sohar LLC"
+LAST|Den|"Omani company, subsidiary of Svitzer"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Sohar LLC"|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q842|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Brasil Serviços Marítimos Ltda."
+LAST|Den|"Brazilian company, subsidiary of Svitzer"
+LAST|Aen|"Svitzer Brasil Servicos Maritimos Ltda"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Brasil Serviços Marítimos Ltda."|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q155|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Caucedo Marine Service, S.A."
+LAST|Den|"Panamanian company, half owned by Svitzer"
+LAST|Aen|"Caucedo Marine Service"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Caucedo Marine Service, S.A."|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P127|Q10686364|P1107|0.5|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q804|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
