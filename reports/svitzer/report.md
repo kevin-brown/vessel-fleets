@@ -410,17 +410,16 @@ Its search returned server errors to scripted requests. There is no per-ship lin
 |---|---|---|
 | Svitzer Thames | 9795804 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
 
-### ITU MARS (152 ships and 6 names not searched)
+### ITU MARS (151 ships and 6 names not searched)
 
 The site refused a request (HTTP 403) partway through both runs (2027-01-01 and 2027-01-02), and each run stopped there.
 
 ITU gives a ship its own page link only after a search finds it, so **search page** links below all open the same form. Enter the IMO number under Vessel ID Number (or the name under Ship Name), search, open the ship and screenshot the whole particulars page.
 
-#### Most useful: the Wikidata item lacks MMSI, call sign or flag (71)
+#### Most useful: the Wikidata item lacks MMSI, call sign or flag (70)
 
 | Name | IMO | Item lacks | Link |
 |---|---|---|---|
-| Lomax | 9657832 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
 | Sanmar Terminal Xv | 9788124 | MMSI, call sign | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
 | Statia Glory | 9417995 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
 | Statia Reliant | 9417983 | MMSI | [search page](https://mmsapp.itu.int/mmsapp/ShipStation/list) |
@@ -638,7 +637,7 @@ No page for the IMO number.
 | Isla Popa | 1073236 | [Q143566378](https://www.wikidata.org/wiki/Q143566378) | port of registry (P532), operator (P137), vessel class (P289), service entry (P729), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
 | Isla Uva | 1073224 | [Q143566380](https://www.wikidata.org/wiki/Q143566380) | port of registry (P532), operator (P137), vessel class (P289), service entry (P729), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
 | Lady Sarah | 8919192 | [Q83583466](https://www.wikidata.org/wiki/Q83583466) | MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), port of registry (P532), manufacturer (P176), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
-| Lomax | 9657832 | [Q83643127](https://www.wikidata.org/wiki/Q83643127) | MMSI (P587), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | port of registry (P532), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
+| Lomax | 9657832 | [Q83643127](https://www.wikidata.org/wiki/Q83643127) | MMSI (P587), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | port of registry (P532), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ABS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Lyboussakis Leon (Wikidata: Svitzer Morag) | 8312007 | [Q52329060](https://www.wikidata.org/wiki/Q52329060) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), official name (P1448), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
 | Lynx | 9804045 | [Q143566381](https://www.wikidata.org/wiki/Q143566381) | operator (P137), vessel class (P289), service entry (P729), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Mataranka † | 9366914 | [Q143566382](https://www.wikidata.org/wiki/Q143566382) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder, svitzer.com † | DNV, RINA, IRS, USCG, EU MRV |
@@ -1016,7 +1015,7 @@ In `reports/svitzer/`:
 | `lookups/bv.csv` | Bureau Veritas, from your screenshots |
 | `lookups/balticshipping.csv` | BalticShipping, from your PDF. A lead only, not a reference |
 | `lookups/vesselfinder.csv` | VesselFinder pages: 327 IMO numbers and 12 pages matching the 7 names without one. Leads only, not references |
-| `lookups/itu_mars.csv` | ITU MARS ship station records: 177 of 329 IMO numbers searched, 102 with a record |
+| `lookups/itu_mars.csv` | ITU MARS ship station records: 178 of 329 IMO numbers searched, 103 with a record |
 | `lookups/irs.csv` | Indian Register of Shipping ship search, hits only: every IMO was checked against its list |
 | `lookups/uscg.csv` | US Coast Guard PSIX, hits only: every IMO was searched |
 | `lookups/eu_mrv.csv` | EU THETIS-MRV, hits only: every IMO was checked for 2024 and 2025 |
