@@ -256,7 +256,7 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 
 ## ABS full records
 
-43 ships, from your screenshots. All fields are in `lookups/abs.csv`.
+45 ships, from your screenshots. All fields are in `lookups/abs.csv`.
 
 | Name | IMO | Flag / port | Registered owner | Built | GT | LOA (m) |
 |---|---|---|---|---|---|---|
@@ -303,17 +303,20 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 | Svitzer Jupiter | 9878254 | Netherlands / Ijmuiden | SVITZER NETHERLANDS B.V. | 2020-03-31, Damen Shipbuilding & Cooperation B.V. | 266 | 22.81 |
 | Svitzer Karsada | 9944120 | Republic of the Philippines / Manila | THERMAFINA TOWAGE, INC. | 2022-11-23, Cheoy Lee Shipyards Limited | hidden in screenshot | 28.4 |
 | Svitzer Liwa | 9861158 | Oman / Suhar | SVITZER SOHAR LLC | 2019-12-13, Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard | 288 | 22.4 |
+| Svitzer Manzanillo | 1097751 | Dominican Republic / Santo Domingo | CAUCEDO MARINE SERVICE S.A | 2026-04-28, Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard | 497 | 32 |
+| Svitzer Meridian | 9834167 | United Kingdom / London | SVITZER MARINE LTD. | 2018-10-01, Sanmar Denizcilik Makina Ve Ticaret A.S. | 339 | 25.3 |
 
-- **Do not use:** Arthur, Atanásio, Cassino, Copacabana and Encantadas show a design deadweight of 1893 t against about 105–121 t assigned, Jorge D. shows 1823 t against 120 t, Karsada 480 t against 260 t, and Catuan I shows 1 t. Atanásio shows a design draft of 5.8 m on a 4.4 m depth.
+- **Do not use:** Arthur, Atanásio, Cassino, Copacabana and Encantadas show a design deadweight of 1893 t against about 105–121 t assigned, Jorge D. shows 1823 t against 120 t, Karsada 480 t against 260 t, Meridian 500 t against 112 t, and Catuan I shows 1 t. Atanásio shows a design draft of 5.8 m on a 4.4 m depth.
 - **Svitzer Bolbok:** ABS and VesselFinder give the flag as Philippines, but ABS still shows the call sign J8B6391, a Saint Vincent one. Check the call sign before using it. Svitzer Karsada is the same: flag Philippines since 30 December 2023, call sign J8B6392.
 - **Svitzer Karsada:** the registered owner is Thermafina Towage, Inc., and the owner page names no operating company.
+- **Svitzer Manzanillo:** ABS dates the name and the Dominican Republic flag to 18 April 2017, nine years before its 2026 date of build, and the contract date (9 September 2025) is after steel cutting and keel laying. Do not use these dates.
 - **Svitzer Jorge D.:** the ABS history first has the spelling Switzer, for one day in May 2021.
 - **Fields hidden by the page footer:** number of crew for Jupiter and Karsada, net tonnage for Jupiter, gross tonnage for Karsada and breadth for Liwa are left blank.
 - **Svitzer Balder:** class state is "Class Contemplated", not yet "Classed". The same applies to Svitzer Encantadas.
 - **Portgarth:** design deadweight of 575 t against 189 t assigned. Do not use it.
 - **Statia Express, Glory and Reliant:** design draft equal to the depth (3.3 m). Do not use it. Glory's date of build is also the same as its contract date.
 - **Statia tugs (Express, Glory, Reliant, Sunrise):** Seabulk companies are the registered owners and Svitzer Somara Caribbean Ltd is the operating company, so they are Svitzer's by operator. Sunrise is laid up.
-- **Svitzer Catuan I and Svitzer Isabela:** the registered owner is Caucedo Marine Service S.A, and their owner pages name no operating company.
+- **Svitzer Catuan I, Isabela and Manzanillo:** the registered owner is Caucedo Marine Service S.A, and their owner pages name no operating company.
 - **Former Aliança tugs:** ABS dates the Svitzer names to 2019: Eduardo (was Alianca Bora), Elias D. (Levante), Genaro (Aracati), Irlanda D. (Pampeiro), Joaquim R. (Tramontano).
 - **Svitzer Eduardo and Joaquim R.:** length between perpendiculars equals the length overall (32 m); the other ships of the class show 29.7 m. Do not use it.
 - **Svitzer Hanne:** net tonnage of 228 against a gross of 285 looks wrong. Do not use it.
@@ -328,7 +331,7 @@ The IRClass record (IMO 9592513) shows it as OSL Stellar, Indian flag, port of M
 
 ## Ships needing a manual data pull
 
-### ABS (31 ships)
+### ABS (29 ships)
 
 The search results give only name, class number, IMO number and type, so each ship still needs its full record. Screenshots are enough. Ships with no IMO number have no link: search by class number.
 
@@ -338,8 +341,6 @@ The search results give only name, class number, IMO number and type, so each sh
 | Statia Salute | none | 08188687 | operator | none |
 | Statia Victory | none | 09212123 | operator | none |
 | Svitzer Kane | none | 17272473 | name; owner | none |
-| Svitzer Manzanillo | 1097751 | 26305591 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1097751) |
-| Svitzer Meridian | 9834167 | 18268980 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9834167) |
 | Svitzer Monte Cristi | 9788241 | 16265822 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788241) |
 | Svitzer Monte K.T. | 9956252 | 23285544 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956252) |
 | Svitzer Nereid | 9581617 | 12287655 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9581617) |
