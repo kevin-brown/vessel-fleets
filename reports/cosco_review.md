@@ -2,10 +2,10 @@
 
 ## 1. Current status
 - A combined GISIS batch (`reports/gisis_combined_quickstatements.txt`, 228 lines) is ready, not run. It replaces the three earlier GISIS batch files, and covers owners, tonnage, names, flags, call signs, MMSI, build dates, labels and aliases (section 2, item 5).
-- GISIS particulars are now captured for 34 ships: Full City, Maxine, and 32 more from screenshots dated 1 January 2027 (section 7.3). Section 11 lists the ships whose MMSI, flag, name, owner, call sign, gross tonnage or build date (inception) on Wikidata are missing or unsourced, with a GISIS link for each IMO. GISIS has not been checked for the other ships yet.
+- GISIS particulars are now captured for 34 ships: Full City, Maxine, and 32 more from screenshots dated 1 January 2027 (section 6.3). Section 10 lists the ships whose MMSI, flag, name, owner, call sign, gross tonnage or build date (inception) on Wikidata are missing or unsourced, with a GISIS link for each IMO. GISIS has not been checked for the other ships yet.
 - The fleet file, `data/wikidata/cosco.csv` (1 January pull from `main`), lists 210 ships. Full City (9073672) is not in it, but Wikidata still lists it under COSCO.
-- Lookups are complete for all 210 ships: IACS, CCS, DNV, Lloyd's (public results only), USCG PSIX, EU MRV, ITU MARS by IMO (128 found) and VesselFinder by IMO (210 found). ABS (19 ships) and GISIS (2 ships) were checked from screenshots you supplied. ITU name searches cover 55 of the 82 ships it did not find by IMO; ITU then refused requests (section 7.2). Equasis has no access. The data is in `reports/registers/`, described in section 7.
-- Batch 95857 removed the gross tonnage of 12 ships from Wikidata. Batch 95895 (the 12-line add-only file) restored it on 2 January, and verification passed (section 6). The 24-line file that ran as batch 95857 caused the loss. It has been replaced in the repo and must not be run again.
+- Lookups are complete for all 210 ships: IACS, CCS, DNV, Lloyd's (public results only), USCG PSIX, EU MRV, ITU MARS by IMO (128 found) and VesselFinder by IMO (210 found). ABS (19 ships) and GISIS (2 ships) were checked from screenshots you supplied. ITU name searches cover 55 of the 82 ships it did not find by IMO; ITU then refused requests (section 6.2). Equasis has no access. The data is in `reports/registers/`, described in section 6.
+- Batch 95857 removed the gross tonnage of 12 ships from Wikidata. Batch 95895 (the 12-line add-only file) restored it on 2 January, and verification passed. The 24-line file that ran as batch 95857 caused the loss. It has been replaced in the repo and must not be run again.
 - Batch 95906 (the 117-line file, since removed after it ran) ran 117 of 117 on 2 January. Verify shows all 117 on Wikidata. Each value was also checked against the entity data: one statement, the right amount and unit, and a reference. It added 19 MMSIs, 3 call signs, 13 beams, 6 deadweights, and references to existing lengths, beams, deadweights and MMSIs.
 - Batch 95931 (six MMSIs from VesselFinder, each with a VesselFinder reference) ran 6 of 6 on 2 January. Verify shows 6 on Wikidata, and each has one MMSI statement with the right value and a reference. The batch file has since been removed.
 - The TEU move (batch 95912, 350 lines, 175 ships, since removed after it ran) is applied in Wikidata. 175 ships now carry TEU on P3437 with the TEU unit and the original references. 10 ships still carry TEU on P1083 because they were held back (section 2, item 4).
@@ -13,7 +13,7 @@
 
 ## 2. Decisions and open questions
 1. **Five UK-flagged ships** (COSCO Felixstowe, Hamburg, Hong Kong, Rotterdam and Singapore, IACS names). They were in an unrun batch (commit `35cdcd5`), which the corrective file replaced without them. Add them with a new batch, or drop them?
-2. **Finish the ITU name search for the remaining 27 ships.** ITU refused requests with HTTP 403 at ship 56 of 82, so those 27 were not searched (section 7.2). Retry later, or leave as is?
+2. **Finish the ITU name search for the remaining 27 ships.** ITU refused requests with HTTP 403 at ship 56 of 82, so those 27 were not searched (section 6.2). Retry later, or leave as is?
 3. **Existing values that differ from the register.** VesselFinder and Wikidata round differently, so many lengths, beams and deadweights differ only in rounding. About 200 such cases are not changed. Do you want any of them updated?
 4. **TEU held back, 10 ships.** Eight have a register figure that differs from Wikidata: COSCO Pacific, Cosco Kaohsiung and COSCO Taicang (10,020 on Wikidata, 10,000 in ABS), COSCO Spain (13,350 against 13,360), Cosco England and COSCO Denmark (13,386 against 13,360), COSCO Shipping Yangpu and Carnation (16,136 against 16,000). Two have no reference: Cosco Philippines and Cosco Malaysia (8,500 each). Should the register figure replace the Wikidata figure for the eight, and should the two be sourced or left?
 5. **GISIS combined batch: ready, not run.** `reports/gisis_combined_quickstatements.txt` (228 lines, lint 0 errors, preview 0 failing) replaces the three earlier GISIS batch files, which are removed. It covers the 34 GISIS ships:
@@ -47,7 +47,7 @@ Equasis ship folder screenshots (name, flag and company history):
 | none | XIN China | No IMO number found in the IACS file, on VesselFinder or in ITU. Equasis name search may find it |
 
 ## 3. Gaps
-- **Charters.** Seaspan's page still names COSCO as charterer, but ITU has Seaspan names for Harmony, Hope, Glory, Development and Pride. Their operator is not changed (section 10).
+- **Charters.** Seaspan's page still names COSCO as charterer, but ITU has Seaspan names for Harmony, Hope, Glory, Development and Pride. Their operator is not changed (section 9).
 - **Full City (IMO 9073672)** is still listed under COSCO on Wikidata. GISIS shows it as RISING EAGLE since 2011-11, broken up from 2025-09-25, with registered owner Fleet Management Inc (Marshall Islands) since 1995. GISIS lists no COSCO company. The end-of-operation statement has not been written.
 - **Old names on COSCO Boston, America and Africa** carry two start or end dates on one statement. This predates the review and there is no source for the correct periods.
 - **Four ships** still have an older CSCL or China Ocean Shipping operator statement open.
@@ -56,7 +56,7 @@ Equasis ship folder screenshots (name, flag and company history):
 
 ## 4. Wikidata status of every covered ship
 
-Covers all 210 ships in `data/wikidata/cosco.csv`, as pulled from `main` on 1 January 2027. On 2 January, batch 95857 removed the gross tonnage of 12 ships, and batch 95895 restored it (section 6). Batch 95931 added six MMSIs from VesselFinder (COSCO Shanghai, COSCO Antwerp, Xin Nan Tong, Cosco Shipping Danube, COSCO Shipping Orchid and Carnation), so those six rows no longer list MMSI as missing. Batch 95906 added the MMSI, call sign, length, beam and deadweight values and references, and the TEU move put 175 ships' TEU on P3437. The Missing and Unsourced columns below are read from Wikidata on 2 January, and TEU counts either P1083 or P3437. **Missing** means Wikidata has no statement for the property. **Unsourced** means it has one or more values, none with a reference. Ended statements and deprecated ranks are counted as present.
+Covers all 210 ships in `data/wikidata/cosco.csv`, as pulled from `main` on 1 January 2027. On 2 January, batch 95857 removed the gross tonnage of 12 ships, and batch 95895 restored it. Batch 95931 added six MMSIs from VesselFinder (COSCO Shanghai, COSCO Antwerp, Xin Nan Tong, Cosco Shipping Danube, COSCO Shipping Orchid and Carnation), so those six rows no longer list MMSI as missing. Batch 95906 added the MMSI, call sign, length, beam and deadweight values and references, and the TEU move put 175 ships' TEU on P3437. The Missing and Unsourced columns below are read from Wikidata on 2 January, and TEU counts either P1083 or P3437. **Missing** means Wikidata has no statement for the property. **Unsourced** means it has one or more values, none with a reference. Ended statements and deprecated ranks are counted as present.
 
 Property numbers are in brackets after each name: operator P137, flag P8047, MMSI P587, call sign P2317, yard no. P617, builder P176, GT P1093, DWT P4519, TEU P1083 (or P3437 after the move), length P2043, beam P2049, speed P2052, port P532, official name P1448, service date P729, owner P127, class P31.
 
@@ -346,17 +346,8 @@ COSCO Shipping Yangpu's gross tonnage (157741) and deadweight (163684) match ABS
 
 Length, beam, deadweight and speed also differ on some ships, mostly by rounding or design figures. The existing values were kept.
 
-## 6. Gross tonnage lost in batch 95857
-Batch 95857 ran all 24 lines of its file (since removed), and every command shows Done. Its first 12 lines added a gross tonnage statement (P1093, unitless, with a reference) to 12 ships. Its last 12 lines removed statements by GUID. As of 2 January, none of the 12 ships has a gross tonnage statement on Wikidata. `fleet.py verify` reported "12 on Wikidata, 12 not". The 12 "on" lines are the removals, which are satisfied because the statements are gone. The 12 "not" lines are the additions, which never appeared.
-
-**What happened**, using Cosco Aden (Q84262595) as the worked example. Before the batch it had one gross tonnage statement, 40447, with GUID 88ACEBE9 and one reference. The add line for 40447 ran first. QuickStatements matched the existing statement, because the value is the same, and attached the DNV reference to it, so the statement had two references. The removal line then deleted that statement by GUID. I checked the other 11 ships only for their final state, not their revision history. Their add values match the values saved in a snapshot from before the batch.
-
-**Why the cleanup was wrong.** Its removal lines were written from GUIDs in an earlier snapshot, which I had labelled as unit-Q199 duplicates. The entity data for Cosco Aden shows that statement is unitless (unit `1`), which is the correct form. So the batch removed the correct statements, and the add lines matched what was already there. Earlier text in this report said the unit-Q199 copies remained. That was wrong.
-
-**Corrective batch 95895.** The 12 add-only lines (`/tmp/claude-0/s/930350575970/scratchpad/corrective_gt12.txt`, no removals) ran on 2 January: 12 of 12 done, no errors. `fleet.py verify` reports 12 on Wikidata, and the entity data confirms it: each item has one P1093 statement with the right amount, unitless (unit `1`), normal rank and a reference. The 24-line file should not be run again.
-
-## 7. Register and registry lookups
-### 7.1 CSV files
+## 6. Register and registry lookups
+### 6.1 CSV files
 All 210 ships are in `reports/registers/`. Each file has one row per ship and, where it was looked up, a `lookup_status` column.
 
 | File | Rows | Found | Notes |
@@ -372,8 +363,8 @@ All 210 ships are in `reports/registers/`. Each file has one row per ship and, w
 
 The register records show each register's own owner and operator fields, not a verified operator.
 
-### 7.2 ITU MARS and VesselFinder
-On 2 January 2027, one script searched each of the 210 ships by IMO on ITU MARS (search, then detail page) and VesselFinder (details page), with 10 seconds between ships. Neither site refused a request. ITU found 128 ships. The other 82 had no record under their IMO (section 7.2 covers their name searches).
+### 6.2 ITU MARS and VesselFinder
+On 2 January 2027, one script searched each of the 210 ships by IMO on ITU MARS (search, then detail page) and VesselFinder (details page), with 10 seconds between ships. Neither site refused a request. ITU found 128 ships. The other 82 had no record under their IMO (section 6.2 covers their name searches).
 
 - **ITU "Update Date"** is the date of the ITU record.
 - **VesselFinder "last updated"** is the AIS capture date ("Position Received"). Across the 210 ships it runs from 2026-12-01 to 2027-01-02.
@@ -381,7 +372,7 @@ On 2 January 2027, one script searched each of the 210 ships by IMO on ITU MARS 
 - **ITU name search, 2 January.** The 82 ships ITU did not find by IMO were searched by name, 10 seconds apart. ITU refused requests with HTTP 403 at ship 56 (Tian Kang He), so the remaining 27 ships were not searched. Of the 55 searched, 7 returned no result and 48 returned a record with the same name. None of the 48 carries an IMO number: ITU gives each a Chinese national ship ID (CN…) and an MMSI in the 413… range. They are candidates only and have not been matched to the COSCO ships. Those rows are in `cosco_itu_mars.csv` with `lookup_type` set to name.
 - **XIN China** has no IMO number. Name searches for "XIN CHINA" on both sites returned nothing.
 
-### 7.3 ABS and GISIS
+### 6.3 ABS and GISIS
 ABS Record requires accepting its terms, so the 19 ABS ships come from screenshots you supplied, all taken the same day. ABS gives the builder and yard number for most of them, and the owner for all except COSCO France and COSCO Oceania. ABS gives no MMSI or service date, so those stay missing. The detail for each ship is in `cosco_abs.csv`.
 
 GISIS was checked for Full City and Maxine from your screenshots. It gives status, flag and owner history and the registered owner's IMO company number. It is not a class register.
@@ -400,7 +391,7 @@ Twelve more ships were captured from screenshots dated 1 January 2027: Ulsan, Vo
 
 Three more were captured from screenshots dated 1 January 2027: Xin Fei Zhou, Xin Fu Zhou and Xin Zheng Zhou. MMSI, call sign, gross tonnage and flag agree with Wikidata for all three. Wikidata has no build date (P571) or owner for them. Their owner, Shanghai Xin Yuan Hai Ji, is c/o COSCO Shipping Development, so they are in the owner batch (section 2, item 8).
 
-### 7.4 USCG and EU MRV
+### 6.4 USCG and EU MRV
 | File | Rows | Coverage | Notes |
 |---|---|---|---|
 | `cosco_uscg_psix.csv` | 211 | 168 ships matched, 42 with no record | One row per USCG vessel record with flag, status, newest certificate date and certificate types. IMO 9310056 matches two records |
@@ -411,8 +402,8 @@ Three more were captured from screenshots dated 1 January 2027: Xin Fei Zhou, Xi
 
 **Caution on USCG:** PSIX keeps old records. Of the 168 matched ships, 54 have a certificate issued since 2024 and 85 have a newest certificate from before 2020. Many matches are under former names (for example Areopolis shows as E.R. LUBECK), so a USCG match shows a ship was once in US waters, not that it is current.
 
-## 8. Ship discovery
-### 8.1 EU MRV
+## 7. Ship discovery
+### 7.1 EU MRV
 A search of the 2024 and 2025 emissions reports for COSCO companies and ship names found three ships that were not in the fleet file at the time. All three are now in `data/wikidata/cosco.csv`.
 
 | IMO | Ship | Company in MRV |
@@ -425,7 +416,7 @@ A search of the 2024 and 2025 emissions reports for COSCO companies and ship nam
 
 MRV cannot close the gap to the company's 466 ships: it covers only ships calling in Europe and does not name charterers.
 
-### 8.2 CCS operator search and IACS name search
+### 7.2 CCS operator search and IACS name search
 - **CCS register:** all but one of the 142 container ships operated by Shanghai Ocean Shipping were already in the fleet file. The exception is Tian Xiang He, in the open questions. Other COSCO operator names added nothing for COSCO SHIPPING Lines: the new ships belong to COSCO SHIPPING Bulk (2) and Specialized Carriers (14, multipurpose).
 - **IACS names, the five UK-flagged ships:** COSCO Felixstowe, Hamburg, Hong Kong, Rotterdam and Singapore. Lloyd's shows them UK-flagged with owner COSCO Shipholdings UK, and the names are all that says COSCO SHIPPING Lines operates them. They were put in an unrun batch, which the corrective file later replaced without them. They are not in the fleet file or on Wikidata (section 2).
 - **IACS names, candidates not added:**
@@ -438,7 +429,7 @@ MRV cannot close the gap to the company's 466 ships: it covers only ships callin
 
 CSCL Brisbane, Lima, Montevideo and Sydney are now Seaspan names, with no charterer established. COSCO Fuzhou and COSCO Yingkou are DNV-classed and were not found in DNV's search.
 
-### 8.3 Other sources tried (27 December)
+### 7.3 Other sources tried (27 December)
 No new COSCO SHIPPING Lines ship came out of these.
 
 | Source | Result |
@@ -449,10 +440,10 @@ No new COSCO SHIPPING Lines ship came out of these.
 | [Tokyo MOU](https://apcis.tmou.org) | Needs a CAPTCHA, so you would have to search it |
 | [Paris MOU](https://parismou.org/inspection-database/inspection-search) | Has an anti-bot check, so you would have to search it |
 
-### 8.4 How ships were found
+### 7.4 How ships were found
 [COSCO Shipping Lines' vessel list](https://lines.coscoshipping.com/home/Services/ship/0) and [Seaspan's fleet page](https://www.seaspancorp.com/operating-fleet/), matched to IMO numbers by name and checked against build year and length. Particulars came from ITU, US Coast Guard, EU MRV, CCS and DNV records.
 
-## 9. Charter sources
+## 8. Charter sources
 About 280 of the company's 466 ships are not on its public list, mostly charters.
 
 | Source | What it gives | Result |
@@ -469,14 +460,14 @@ Costamare writes "COSCO" without naming the subsidiary. I have taken it to mean 
 
 The renamed and reflagged Costamare ships may still carry old MMSI numbers on Wikidata. ITU can give the new ones.
 
-## 10. Second-source checks
+## 9. Second-source checks
 - **Seaspan charters:** every Seaspan ship relies on Seaspan's undated fleet page. Try Seaspan's annual report (20-F) on [SEC EDGAR](https://www.sec.gov/edgar/search/), or Equasis.
 - **Fan Ya Guang Zhou and Fan Ya Tian Jin:** the Coast Guard has these IMO numbers under older names. Try Equasis. ITU gives Fan Ya Tian Jin's IMO record the name SCT VIETNAM (section 5.2).
 - **Earlier VesselFinder check:** before the full run, VesselFinder agreed with the 10 IMO numbers matched by name only, and with the 36 MMSI numbers taken from ITU records with no IMO number.
 
-## 11. Ships to check in GISIS
+## 10. Ships to check in GISIS
 
-GISIS is the IMO ship-particulars database. A lookup there could supply or source seven properties: MMSI (P587), flag (P8047), official name (P1448), owner (P127), call sign (P2317), gross tonnage (P1093) and [build date](https://www.wikidata.org/wiki/Property:P571) (inception, P571). A property counts here if Wikidata has no statement for it (**missing**), or has one with no reference (**unsourced**). Ships are sorted by how many of the seven could be filled, most first. Each IMO links to its GISIS record. GISIS has been captured for 34 ships (section 7.3), and the other ships have not been queried, since GISIS needs manual access. The links below go to each ship's GISIS page for manual lookup.
+GISIS is the IMO ship-particulars database. A lookup there could supply or source seven properties: MMSI (P587), flag (P8047), official name (P1448), owner (P127), call sign (P2317), gross tonnage (P1093) and [build date](https://www.wikidata.org/wiki/Property:P571) (inception, P571). A property counts here if Wikidata has no statement for it (**missing**), or has one with no reference (**unsourced**). Ships are sorted by how many of the seven could be filled, most first. Each IMO links to its GISIS record. GISIS has been captured for 34 ships (section 6.3), and the other ships have not been queried, since GISIS needs manual access. The links below go to each ship's GISIS page for manual lookup.
 
 Owner is missing on 177 ships and build date (P571) on 174. Flag is present and referenced on every ship. 47 MMSI, name, call sign and GT values have no reference.
 
