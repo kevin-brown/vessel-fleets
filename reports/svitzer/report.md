@@ -264,7 +264,7 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 
 ## ABS full records
 
-45 ships, from your screenshots. All fields are in `lookups/abs.csv`.
+56 ships, from your screenshots. All fields are in `lookups/abs.csv`.
 
 | Name | IMO | Flag / port | Registered owner | Built | GT | LOA (m) |
 |---|---|---|---|---|---|---|
@@ -313,9 +313,20 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 | Svitzer Liwa | 9861158 | Oman / Suhar | SVITZER SOHAR LLC | 2019-12-13, Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard | 288 | 22.4 |
 | Svitzer Manzanillo | 1097751 | Dominican Republic / Santo Domingo | CAUCEDO MARINE SERVICE S.A | 2026-04-28, Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard | 497 | 32 |
 | Svitzer Meridian | 9834167 | United Kingdom / London | SVITZER MARINE LTD. | 2018-10-01, Sanmar Denizcilik Makina Ve Ticaret A.S. | 339 | 25.3 |
+| Svitzer Monte Cristi | 9788241 | Dominican Republic / Boca Chica | CAUCEDO MARINE SERVICE S.A | 2016-09-26, Sanmar Denizcilik Makina Ve Ticaret A.S. | 312 | 24.4 |
+| Svitzer Monte K.T. | 9956252 | Federative Republic of Brazil / Recife | not in screenshots | 2023-08-25, Estaleiro Rio Maguari S/A | 298 | 23.2 |
+| Svitzer Nereid | 9581617 | Peru / Callao | SVITZER PERU S.A. | 2012-02-03, Qingdao Qianjin Shipyard | 630 | 33.3 |
+| Svitzer Pacuare | 9788148 | Saint Vincent and The Grenadines / Kingstown | not in screenshots | 2017-03-27, Sanmar Denizcilik Makina Ve Ticaret A.S. | 461 | 28.2 |
+| Svitzer Pontoon | 9841720 | Saint Vincent and The Grenadines / Kingstown | SVITZER AMERICAS COMPANY, S.A. | 2017-12-04, Quality Services Ltd. | 234 | 24 |
+| Svitzer Reventazon | 9788150 | Saint Vincent and The Grenadines / Kingstown | SVITZER AMERICAS LTD | 2017-04-24, Sanmar Denizcilik Makina Ve Ticaret A.S. | 461 | 28.2 |
+| Svitzer Rivas | 9931434 | Dominican Republic / Boca Chica | CAUCEDO MARINE SERVICE S.A | 2022-04-25, Sanmar Denizcilik Makina Ve Ticaret A.S. | 312 | 24.4 |
+| Svitzer Roberto M. | 9840934 | Federative Republic of Brazil / Santos | not in screenshots | 2018-08-13, Detroit Brasil Ltda | 478 | 32 |
+| Svitzer Rocha Pedro | 9997402 | Federative Republic of Brazil / Recife | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2024-03-20, Estaleiro Rio Maguari S/A | 298 | 23.2 |
+| Svitzer Saham | 9873539 | Oman / Suhar | SVITZER SOHAR LLC | 2020-06-02, Sanmar Denizcilik Makina Ve Ticaret A.S. | hidden in screenshot | 29.4 |
+| Svitzer Santa Clara | 9944118 | Republic of the Philippines / Manila | SVITZER BAHRAIN W.L.L | 2022-10-14, Cheoy Lee Shipyards Limited | 433 | 28.4 |
 
-- **Do not use:** Arthur, Atanásio, Cassino, Copacabana and Encantadas show a design deadweight of 1893 t against about 105–121 t assigned, Jorge D. shows 1823 t against 120 t, Karsada 480 t against 260 t, Meridian 500 t against 112 t, and Catuan I shows 1 t. Atanásio shows a design draft of 5.8 m on a 4.4 m depth.
-- **Svitzer Bolbok:** ABS and VesselFinder give the flag as Philippines, but ABS still shows the call sign J8B6391, a Saint Vincent one. Check the call sign before using it. Svitzer Karsada is the same: flag Philippines since 30 December 2023, call sign J8B6392.
+- **Do not use:** Arthur, Atanásio, Cassino, Copacabana and Encantadas show a design deadweight of 1893 t against about 105–121 t assigned, Jorge D. shows 1823 t against 120 t, Karsada 480 t against 260 t, Meridian 500 t against 112 t, Monte K.T. 1893 t against 123 t, Santa Clara 480 t against 260 t, Monte Cristi shows 1 t, and Catuan I shows 1 t. Atanásio shows a design draft of 5.8 m on a 4.4 m depth.
+- **Svitzer Bolbok:** ABS and VesselFinder give the flag as Philippines, but ABS still shows the call sign J8B6391, a Saint Vincent one. Check the call sign before using it. Svitzer Karsada is the same: flag Philippines since 30 December 2023, call sign J8B6392. So is Svitzer Santa Clara: Philippines since the same date, call sign J8B6377. Svitzer Rivas shows J8B6331 under the Dominican Republic flag.
 - **Svitzer Karsada:** the registered owner is Thermafina Towage, Inc., and the owner page names no operating company.
 - **Svitzer Manzanillo:** ABS dates the name and the Dominican Republic flag to 18 April 2017, nine years before its 2026 date of build, and the contract date (9 September 2025) is after steel cutting and keel laying. Do not use these dates. It was built as Kocacay X, and IACS entries dated December 2026 still use that name, so the rename looks recent. The ABS timeline does not show it.
 - **Svitzer Jorge D.:** the ABS history first has the spelling Switzer, for one day in May 2021.
@@ -324,8 +335,8 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 - **Portgarth:** design deadweight of 575 t against 189 t assigned. Do not use it.
 - **Statia Express, Glory and Reliant:** design draft equal to the depth (3.3 m). Do not use it. Glory's date of build is also the same as its contract date.
 - **Statia tugs (Express, Glory, Reliant, Sunrise):** Seabulk companies are the registered owners and Svitzer Somara Caribbean Ltd is the operating company, so they are Svitzer's by operator. Sunrise is laid up.
-- **Svitzer Catuan I, Isabela and Manzanillo:** the registered owner is Caucedo Marine Service S.A, and their owner pages name no operating company.
-- **Former Aliança tugs:** ABS dates the Svitzer names to 2019: Eduardo (was Alianca Bora), Elias D. (Levante), Genaro (Aracati), Irlanda D. (Pampeiro), Joaquim R. (Tramontano).
+- **Svitzer Catuan I, Isabela, Manzanillo, Monte Cristi and Rivas:** the registered owner is Caucedo Marine Service S.A, and their owner pages name no operating company.
+- **Former Aliança tugs:** ABS dates the Svitzer names to 2019: Eduardo (was Alianca Bora), Elias D. (Levante), Genaro (Aracati), Irlanda D. (Pampeiro), Joaquim R. (Tramontano), Roberto M. (Mistral).
 - **Svitzer Eduardo and Joaquim R.:** length between perpendiculars equals the length overall (32 m); the other ships of the class show 29.7 m. Do not use it.
 - **Svitzer Hanne:** net tonnage of 228 against a gross of 285 looks wrong. Do not use it.
 - **Svitzer Isabela:** the ABS flag history goes from the Commonwealth of Dominica (2022) to the Dominican Republic (2025). Confirm the first with a second source.
@@ -423,7 +434,7 @@ From your screenshots of IMO GISIS (pages updated 2027-01-01). IMO 9841720 (Svit
 
 ## Ships needing a manual data pull
 
-### ABS (29 ships)
+### ABS (18 ships)
 
 The search results give only name, class number, IMO number and type, so each ship still needs its full record. Screenshots are enough. Ships with no IMO number have no link: search by class number.
 
@@ -433,17 +444,6 @@ The search results give only name, class number, IMO number and type, so each sh
 | Statia Salute | none | 08188687 | operator | none |
 | Statia Victory | none | 09212123 | operator | none |
 | Svitzer Kane | none | 17272473 | name; owner | none |
-| Svitzer Monte Cristi | 9788241 | 16265822 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788241) |
-| Svitzer Monte K.T. | 9956252 | 23285544 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956252) |
-| Svitzer Nereid | 9581617 | 12287655 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9581617) |
-| Svitzer Pacuare | 9788148 | 17265809 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788148) |
-| Svitzer Pontoon | 9841720 | 17278297 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9841720) |
-| Svitzer Reventazon | 9788150 | 17265810 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788150) |
-| Svitzer Rivas | 9931434 | 22278069 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9931434) |
-| Svitzer Roberto M. | 9840934 | 18271828 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840934) |
-| Svitzer Rocha Pedro | 9997402 | 24288175 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9997402) |
-| Svitzer Saham | 9873539 | 20271929 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873539) |
-| Svitzer Santa Clara | 9944118 | 22287952 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9944118) |
 | Svitzer Santo Nino | 9965904 | 23291153 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9965904) |
 | Svitzer Setimio | 9787871 | 17265839 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787871) |
 | Svitzer Shinas | 9873527 | 20271928 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873527) |
