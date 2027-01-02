@@ -1,0 +1,229 @@
+Q101927372|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1337068"|S1476|en:"ITU MARS ship station: Svitzer Trident (IMO 9769398)"|S813|+2027-01-02T00:00:00Z/11
+Q101934226|P137|Q10686364|S854|"https://svitzer.com/australia/western-australia/"|S1476|en:"Svitzer website: Svitzer Redhead"|S813|+2027-01-01T00:00:00Z/11
+Q104626689|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051910"|S1476|en:"ITU MARS ship station: Svitzer Shotley (IMO 9366873)"|S813|+2027-01-01T00:00:00Z/11
+Q107073370|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9795804"|S1476|en:"ABS Record: Svitzer Thames (IMO 9795804)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1380188"|S1476|en:"ITU MARS ship station: Svitzer Thames (IMO 9795804)"|S813|+2027-01-02T00:00:00Z/11
+Q111961840|P137|Q10686364|S854|"https://svitzer.com/australia/new-south-wales/"|S1476|en:"Svitzer website: Svitzer Flinders"|S813|+2027-01-01T00:00:00Z/11
+Q112863309|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9898917"|S1476|en:"IMO GISIS ship particulars: Svitzer Embla (IMO 9898917)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898917"|S1476|en:"ABS Record: Svitzer Embla (IMO 9898917)"|S813|+2027-01-01T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2054907"|S1476|en:"ITU MARS ship station: Svitzer Embla (IMO 9898917)"|S813|+2027-01-02T00:00:00Z/11
+Q113382757|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9602459"|S1476|en:"IMO GISIS ship particulars: Svitzer Geo (IMO 9602459)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/434497"|S1476|en:"ITU MARS ship station: Svitzer Geo (IMO 9602459)"|S813|+2027-01-02T00:00:00Z/11
+Q114993152|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840946"|S1476|en:"ABS Record: Svitzer Elias D. (IMO 9840946)"|S813|+2027-01-01T00:00:00Z/11
+Q116951970|P137|Q10686364|S854|"https://svitzer.com/australia/victoria/"|S1476|en:"Svitzer website: Svitzer Otway"|S813|+2027-01-01T00:00:00Z/11
+Q117102834|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9542300"|S1476|en:"VesselFinder: Svitzer Canete (IMO 9542300)"|S813|+2027-01-01T00:00:00Z/11
+Q117102835|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9542312"|S1476|en:"VesselFinder: Svitzer Pisco (IMO 9542312)"|S813|+2027-01-01T00:00:00Z/11
+Q117102836|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9542324"|S1476|en:"VesselFinder: Svitzer Melchorita (IMO 9542324)"|S813|+2027-01-01T00:00:00Z/11
+Q117103943|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1926062"|S1476|en:"ITU MARS ship station: Svitzer Angola (IMO 9581564)"|S813|+2027-01-02T00:00:00Z/11
+Q117103944|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1925965"|S1476|en:"ITU MARS ship station: Svitzer Zaire (IMO 9581576)"|S813|+2027-01-02T00:00:00Z/11
+Q117103945|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1926056"|S1476|en:"ITU MARS ship station: Svitzer Soyo (IMO 9581588)"|S813|+2027-01-02T00:00:00Z/11
+Q117103946|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1926061"|S1476|en:"ITU MARS ship station: Svitzer Padrao (IMO 9581590)"|S813|+2027-01-02T00:00:00Z/11
+Q117103947|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1926064"|S1476|en:"ITU MARS ship station: Svitzer Pinda (IMO 9581605)"|S813|+2027-01-02T00:00:00Z/11
+Q117103948|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9581617"|S1476|en:"ABS Record: Svitzer Nereid (IMO 9581617)"|S813|+2027-01-02T00:00:00Z/11
+Q117103949|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2229678"|S1476|en:"ITU MARS ship station: Svitzer Naiad (IMO 9581629)"|S813|+2027-01-02T00:00:00Z/11
+Q117103950|P137|Q10686364|S854|"https://svitzer.com/australia/western-australia/"|S1476|en:"Svitzer website: Svitzer Nana"|S813|+2027-01-01T00:00:00Z/11
+Q117108077|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9592410"|S1476|en:"VesselFinder: Svitzer Beta (IMO 9592410)"|S813|+2027-01-01T00:00:00Z/11
+Q117108088|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9592525"|S1476|en:"VesselFinder: Svitzer Foxtrot (IMO 9592525)"|S813|+2027-01-01T00:00:00Z/11
+Q117109535|P137|Q10686364|S854|"https://svitzer.com/australia/papua-new-guinea/"|S1476|en:"Svitzer website: Svitzer Vision"|S813|+2027-01-01T00:00:00Z/11
+Q117109538|P137|Q10686364|S854|"https://svitzer.com/australia/papua-new-guinea/"|S1476|en:"Svitzer website: Svitzer Venture"|S813|+2027-01-01T00:00:00Z/11
+Q117110291|P137|Q10686364|S854|"https://svitzer.com/australia/western-australia/"|S1476|en:"Svitzer website: Svitzer Euro"|S813|+2027-01-01T00:00:00Z/11
+Q117110293|P137|Q10686364|S854|"https://svitzer.com/australia/western-australia/"|S1476|en:"Svitzer website: Svitzer Boodie"|S813|+2027-01-01T00:00:00Z/11
+Q117110295|P137|Q10686364|S854|"https://svitzer.com/australia/western-australia/"|S1476|en:"Svitzer website: Svitzer Dugong"|S813|+2027-01-01T00:00:00Z/11
+Q117110298|P137|Q10686364|S854|"https://svitzer.com/australia/western-australia/"|S1476|en:"Svitzer website: Svitzer Perentie"|S813|+2027-01-01T00:00:00Z/11
+Q122797957|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8222082"|S1476|en:"IMO GISIS ship particulars: Cooma (IMO 8222082)"|S813|+2027-01-02T00:00:00Z/11
+Q124335204|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051888"|S1476|en:"ITU MARS ship station: Svitzer Intrepid (IMO 9342334)"|S813|+2027-01-01T00:00:00Z/11
+Q124402675|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9898905"|S1476|en:"IMO GISIS ship particulars: Svitzer Vestri (IMO 9898905)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898905"|S1476|en:"ABS Record: Svitzer Vestri (IMO 9898905)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1361908"|S1476|en:"ITU MARS ship station: Svitzer Vestri (IMO 9898905)"|S813|+2027-01-02T00:00:00Z/11
+Q138756634|P137|Q10686364|S854|"https://svitzer.com/australia/western-australia/"|S1476|en:"Svitzer website: Svitzer Fiona"|S813|+2027-01-01T00:00:00Z/11
+Q140780781|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1037311"|S1476|en:"IMO GISIS ship particulars: Svitzer Ingrid (IMO 1037311)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1959154"|S1476|en:"ITU MARS ship station: Svitzer Ingrid (IMO 1037311)"|S813|+2027-01-01T00:00:00Z/11
+Q141253342|P137|Q10686364|S854|"https://svitzer.com/australia/south-australia/"|S1476|en:"Svitzer website: Svitzer Heron"|S813|+2027-01-01T00:00:00Z/11
+Q141256504|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963920"|S1476|en:"IMO GISIS ship particulars: Svitzer Jubilee (IMO 9963920)"|S813|+2027-01-02T00:00:00Z/11
+Q143566378|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1073236"|S1476|en:"ABS Record: Isla Popa (IMO 1073236)"|S813|+2027-01-01T00:00:00Z/11
+Q143566380|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1073224"|S1476|en:"ABS Record: Isla Uva (IMO 1073224)"|S813|+2027-01-01T00:00:00Z/11
+Q143566381|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9804045"|S1476|en:"ABS Record: Lynx (IMO 9804045)"|S813|+2027-01-01T00:00:00Z/11
+Q143566384|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9412189"|S1476|en:"ABS Record: Patriot (IMO 9412189)"|S813|+2027-01-01T00:00:00Z/11
+Q143566387|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9067685"|S1476|en:"ABS Record: Portgarth (IMO 9067685)"|S813|+2027-01-01T00:00:00Z/11
+Q143566394|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9949338"|S1476|en:"VesselFinder: Svitzer Abaco (IMO 9949338)"|S813|+2027-01-01T00:00:00Z/11
+Q143566396|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1571903"|S1476|en:"ITU MARS ship station: Svitzer Adira (IMO 9788112)"|S813|+2027-01-02T00:00:00Z/11
+Q143566399|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2232815"|S1476|en:"ITU MARS ship station: Svitzer Aplaya (IMO 9944106)"|S813|+2027-01-02T00:00:00Z/11
+Q143566401|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956226"|S1476|en:"ABS Record: Svitzer Arthur (IMO 9956226)"|S813|+2027-01-01T00:00:00Z/11
+Q143566402|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956240"|S1476|en:"ABS Record: Svitzer Atanásio (IMO 9956240)"|S813|+2027-01-01T00:00:00Z/11
+Q143566403|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788162"|S1476|en:"ABS Record: Svitzer Avon (IMO 9788162)"|S813|+2027-01-01T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051874"|S1476|en:"ITU MARS ship station: Svitzer Avon (IMO 9788162)"|S813|+2027-01-02T00:00:00Z/11
+Q143566404|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9997414"|S1476|en:"ABS Record: Svitzer Babitonga (IMO 9997414)"|S813|+2027-01-01T00:00:00Z/11
+Q143566405|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1101148"|S1476|en:"ABS Record: Svitzer Balder (IMO 1101148)"|S813|+2027-01-01T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2109681"|S1476|en:"ITU MARS ship station: Svitzer Balder (IMO 1101148)"|S813|+2027-01-01T00:00:00Z/11
+Q143566407|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873876"|S1476|en:"ABS Record: Svitzer Barka (IMO 9873876)"|S813|+2027-01-01T00:00:00Z/11
+Q143566408|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1926140"|S1476|en:"ITU MARS ship station: Svitzer Barracuda (IMO 9627198)"|S813|+2027-01-02T00:00:00Z/11
+Q143566409|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2232748"|S1476|en:"ITU MARS ship station: Svitzer Barrington (IMO 1022627)"|S813|+2027-01-01T00:00:00Z/11
+Q143566411|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9760835"|S1476|en:"VesselFinder: Svitzer Beata (IMO 9760835)"|S813|+2027-01-01T00:00:00Z/11
+Q143566414|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9950155"|S1476|en:"ABS Record: Svitzer Bolbok (IMO 9950155)"|S813|+2027-01-01T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1635514"|S1476|en:"ITU MARS ship station: Svitzer Bolbok (IMO 9950155)"|S813|+2027-01-02T00:00:00Z/11
+Q143566415|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9577989"|S1476|en:"VesselFinder: Svitzer Boxer (IMO 9577989)"|S813|+2027-01-01T00:00:00Z/11
+Q143566416|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1044455"|S1476|en:"ITU MARS ship station: Svitzer Bristol (IMO 9280005)"|S813|+2027-01-01T00:00:00Z/11
+Q143566417|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051880"|S1476|en:"ITU MARS ship station: Svitzer Caldey (IMO 9440887)"|S813|+2027-01-01T00:00:00Z/11
+Q143566419|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1070868"|S1476|en:"ABS Record: Svitzer Cassino (IMO 1070868)"|S813|+2027-01-01T00:00:00Z/11
+Q143566420|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051881"|S1476|en:"ITU MARS ship station: Svitzer Castle (IMO 9316397)"|S813|+2027-01-01T00:00:00Z/11
+Q143566422|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788253"|S1476|en:"ABS Record: Svitzer Catuan I (IMO 9788253)"|S813|+2027-01-01T00:00:00Z/11
+Q143566423|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9334650"|S1476|en:"VesselFinder: Svitzer Cestos (IMO 9334650)"|S813|+2027-01-01T00:00:00Z/11
+Q143566424|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9324409"|S1476|en:"VesselFinder: Svitzer Chemul (IMO 9324409)"|S813|+2027-01-01T00:00:00Z/11
+Q143566426|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788136"|S1476|en:"ABS Record: Svitzer Chirripo (IMO 9788136)"|S813|+2027-01-01T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1926156"|S1476|en:"ITU MARS ship station: Svitzer Chirripo (IMO 9788136)"|S813|+2027-01-02T00:00:00Z/11
+Q143566427|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9843493"|S1476|en:"VesselFinder: Svitzer Chittagong (IMO 9843493)"|S813|+2027-01-01T00:00:00Z/11
+Q143566431|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1070856"|S1476|en:"ABS Record: Svitzer Copacabana (IMO 1070856)"|S813|+2027-01-01T00:00:00Z/11
+Q143566432|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9300738"|S1476|en:"VesselFinder: Svitzer Damka (IMO 9300738)"|S813|+2027-01-01T00:00:00Z/11
+Q143566434|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9314337"|S1476|en:"VesselFinder: Svitzer Delta (IMO 9314337)"|S813|+2027-01-01T00:00:00Z/11
+Q143566435|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9820556"|S1476|en:"VesselFinder: Svitzer Dhaka (IMO 9820556)"|S813|+2027-01-01T00:00:00Z/11
+Q143566440|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840960"|S1476|en:"ABS Record: Svitzer Eduardo (IMO 9840960)"|S813|+2027-01-01T00:00:00Z/11
+Q143566442|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9314325"|S1476|en:"VesselFinder: Svitzer Elbeheira (IMO 9314325)"|S813|+2027-01-01T00:00:00Z/11
+Q143566443|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1667179"|S1476|en:"ITU MARS ship station: Svitzer Elizabeth (IMO 9965136)"|S813|+2027-01-02T00:00:00Z/11
+Q143566444|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9185231"|S1476|en:"VesselFinder: Svitzer Ellerby (IMO 9185231)"|S813|+2027-01-01T00:00:00Z/11
+Q143566446|P137|Q10686364|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/31508/202612"|S1476|en:"RINA Register Book: Svitzer Elmina (IMO 9957086)"|S813|+2027-01-01T00:00:00Z/11
+Q143566447|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1070870"|S1476|en:"ABS Record: Svitzer Encantadas (IMO 1070870)"|S813|+2027-01-01T00:00:00Z/11
+Q143566448|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9355006"|S1476|en:"VesselFinder: Svitzer Endeavour (IMO 9355006)"|S813|+2027-01-01T00:00:00Z/11
+Q143566449|P137|Q10686364|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas fleet record: Svitzer Estelle (IMO 9984144)"|S813|+2027-01-01T00:00:00Z/11
+Q143566452|P137|Q10686364|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/31509/202612"|S1476|en:"RINA Register Book: Svitzer Evros (IMO 9957098)"|S813|+2027-01-01T00:00:00Z/11
+Q143566454|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051885"|S1476|en:"ITU MARS ship station: Svitzer Ferriby (IMO 9277618)"|S813|+2027-01-01T00:00:00Z/11
+Q143566455|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2047396"|S1476|en:"ITU MARS ship station: Svitzer Freeport (IMO 9681027)"|S813|+2027-01-02T00:00:00Z/11
+Q143566456|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1571904"|S1476|en:"ITU MARS ship station: Svitzer Ganges (IMO 9756468)"|S813|+2027-01-02T00:00:00Z/11
+Q143566457|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1044457"|S1476|en:"ITU MARS ship station: Svitzer Gelliswick (IMO 9412373)"|S813|+2027-01-01T00:00:00Z/11
+Q143566459|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819636"|S1476|en:"ABS Record: Svitzer Genaro (IMO 9819636)"|S813|+2027-01-01T00:00:00Z/11
+Q143566460|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9359430"|S1476|en:"VesselFinder: Svitzer Grand Bahama (IMO 9359430)"|S813|+2027-01-01T00:00:00Z/11
+Q143566462|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9688609"|S1476|en:"ABS Record: Svitzer Hanne (IMO 9688609)"|S813|+2027-01-01T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917862"|S1476|en:"ITU MARS ship station: Svitzer Hanne (IMO 9688609)"|S813|+2027-01-02T00:00:00Z/11
+Q143566464|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1044458"|S1476|en:"ITU MARS ship station: Svitzer Harty (IMO 9366861)"|S813|+2027-01-01T00:00:00Z/11
+Q143566466|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2054186"|S1476|en:"ITU MARS ship station: Svitzer Honesty (IMO 9517850)"|S813|+2027-01-01T00:00:00Z/11
+Q143566467|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9517836"|S1476|en:"VesselFinder: Svitzer Honour (IMO 9517836)"|S813|+2027-01-01T00:00:00Z/11
+Q143566468|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9314301"|S1476|en:"VesselFinder: Svitzer Idku (IMO 9314301)"|S813|+2027-01-01T00:00:00Z/11
+Q143566470|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819648"|S1476|en:"ABS Record: Svitzer Irlanda D. (IMO 9819648)"|S813|+2027-01-01T00:00:00Z/11
+Q143566472|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9945370"|S1476|en:"ABS Record: Svitzer Isabela (IMO 9945370)"|S813|+2027-01-01T00:00:00Z/11
+Q143566474|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787869"|S1476|en:"ABS Record: Svitzer Jamil Darian (IMO 9787869)"|S813|+2027-01-01T00:00:00Z/11
+Q143566475|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840958"|S1476|en:"ABS Record: Svitzer Joaquim R. (IMO 9840958)"|S813|+2027-01-01T00:00:00Z/11
+Q143566476|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956238"|S1476|en:"ABS Record: Svitzer Jorge D. (IMO 9956238)"|S813|+2027-01-01T00:00:00Z/11
+Q143566478|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9878254"|S1476|en:"ABS Record: Svitzer Jupiter (IMO 9878254)"|S813|+2027-01-01T00:00:00Z/11
+Q143566482|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9944120"|S1476|en:"ABS Record: Svitzer Karsada (IMO 9944120)"|S813|+2027-01-01T00:00:00Z/11
+Q143566483|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/8919180"|S1476|en:"VesselFinder: Svitzer Kathleen (IMO 8919180)"|S813|+2027-01-01T00:00:00Z/11
+Q143566484|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9820568"|S1476|en:"VesselFinder: Svitzer Khulna (IMO 9820568)"|S813|+2027-01-01T00:00:00Z/11
+Q143566487|P137|Q10686364|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/31929/202612"|S1476|en:"RINA Register Book: Svitzer Kikonas (IMO 9965887)"|S813|+2027-01-01T00:00:00Z/11
+Q143566489|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2231561"|S1476|en:"ITU MARS ship station: Svitzer Koombana (IMO 9905461)"|S813|+2027-01-02T00:00:00Z/11
+Q143566491|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051895"|S1476|en:"ITU MARS ship station: Svitzer Laura (IMO 9234147)"|S813|+2027-01-01T00:00:00Z/11
+Q143566492|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1044459"|S1476|en:"ITU MARS ship station: Svitzer Lindsway (IMO 9440758)"|S813|+2027-01-01T00:00:00Z/11
+Q143566493|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9861158"|S1476|en:"ABS Record: Svitzer Liwa (IMO 9861158)"|S813|+2027-01-01T00:00:00Z/11
+Q143566494|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9324526"|S1476|en:"VesselFinder: Svitzer Lofa (IMO 9324526)"|S813|+2027-01-01T00:00:00Z/11
+Q143566495|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2101762"|S1476|en:"ITU MARS ship station: Svitzer Lucaya (IMO 9554303)"|S813|+2027-01-01T00:00:00Z/11
+Q143566499|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051899"|S1476|en:"ITU MARS ship station: Svitzer Madeleine (IMO 9127368)"|S813|+2027-01-01T00:00:00Z/11
+Q143566500|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9760823"|S1476|en:"VesselFinder: Svitzer Maimon (IMO 9760823)"|S813|+2027-01-01T00:00:00Z/11
+Q143566501|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1097751"|S1476|en:"ABS Record: Svitzer Manzanillo (IMO 1097751)"|S813|+2027-01-01T00:00:00Z/11
+Q143566502|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2232161"|S1476|en:"ITU MARS ship station: Svitzer Maria (IMO 9526370)"|S813|+2027-01-01T00:00:00Z/11
+Q143566504|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1958507"|S1476|en:"ITU MARS ship station: Svitzer Maria Darian (IMO 9727742)"|S813|+2027-01-02T00:00:00Z/11
+Q143566505|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2232291"|S1476|en:"ITU MARS ship station: Svitzer Marlston (IMO 9920473)"|S813|+2027-01-02T00:00:00Z/11
+Q143566508|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9834167"|S1476|en:"ABS Record: Svitzer Meridian (IMO 9834167)"|S813|+2027-01-01T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1107984"|S1476|en:"ITU MARS ship station: Svitzer Meridian (IMO 9834167)"|S813|+2027-01-02T00:00:00Z/11
+Q143566511|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1571905"|S1476|en:"ITU MARS ship station: Svitzer Monarch (IMO 9756470)"|S813|+2027-01-02T00:00:00Z/11
+Q143566512|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788241"|S1476|en:"ABS Record: Svitzer Monte Cristi (IMO 9788241)"|S813|+2027-01-02T00:00:00Z/11
+Q143566513|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956252"|S1476|en:"ABS Record: Svitzer Monte K.T. (IMO 9956252)"|S813|+2027-01-02T00:00:00Z/11
+Q143566514|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9300740"|S1476|en:"VesselFinder: Svitzer Mora (IMO 9300740)"|S813|+2027-01-01T00:00:00Z/11
+Q143566518|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1330959"|S1476|en:"ITU MARS ship station: Svitzer Nacala (IMO 9362499)"|S813|+2027-01-01T00:00:00Z/11
+Q143566519|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1330958"|S1476|en:"ITU MARS ship station: Svitzer Nampula (IMO 9362528)"|S813|+2027-01-01T00:00:00Z/11
+Q143566522|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2101763"|S1476|en:"ITU MARS ship station: Svitzer Nassau (IMO 9554298)"|S813|+2027-01-01T00:00:00Z/11
+Q143566526|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2232828"|S1476|en:"ITU MARS ship station: Svitzer Nobbys (IMO 1022639)"|S813|+2027-01-01T00:00:00Z/11
+Q143566528|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2229875"|S1476|en:"ITU MARS ship station: Svitzer Olivia (IMO 8806979)"|S813|+2027-01-01T00:00:00Z/11
+Q143566529|P137|Q10686364|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/31930/202612"|S1476|en:"RINA Register Book: Svitzer Orfeas (IMO 9965899)"|S813|+2027-01-01T00:00:00Z/11
+Q143566534|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/1093872"|S1476|en:"VesselFinder: Svitzer Ouezzane (IMO 1093872)"|S813|+2027-01-01T00:00:00Z/11
+Q143566535|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1906624"|S1476|en:"ITU MARS ship station: Svitzer Pacuare (IMO 9788148)"|S813|+2027-01-02T00:00:00Z/11
+Q143566536|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9396907"|S1476|en:"VesselFinder: Svitzer Pella (IMO 9396907)"|S813|+2027-01-01T00:00:00Z/11
+Q143566538|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9841720"|S1476|en:"ABS Record: Svitzer Pontoon (IMO 9841720)"|S813|+2027-01-02T00:00:00Z/11
+Q143566540|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9858125"|S1476|en:"VesselFinder: Svitzer Port Said 1 (IMO 9858125)"|S813|+2027-01-01T00:00:00Z/11
+Q143566541|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9858137"|S1476|en:"VesselFinder: Svitzer Port Said 2 (IMO 9858137)"|S813|+2027-01-01T00:00:00Z/11
+Q143566542|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9930703"|S1476|en:"VesselFinder: Svitzer Port Said 3 (IMO 9930703)"|S813|+2027-01-01T00:00:00Z/11
+Q143566543|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9554339"|S1476|en:"VesselFinder: Svitzer Portimao (IMO 9554339)"|S813|+2027-01-01T00:00:00Z/11
+Q143566544|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051907"|S1476|en:"ITU MARS ship station: Svitzer Ramsey (IMO 9440899)"|S813|+2027-01-01T00:00:00Z/11
+Q143566547|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9820570"|S1476|en:"VesselFinder: Svitzer Rangpur (IMO 9820570)"|S813|+2027-01-01T00:00:00Z/11
+Q143566548|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9314313"|S1476|en:"VesselFinder: Svitzer Rasheed (IMO 9314313)"|S813|+2027-01-01T00:00:00Z/11
+Q143566549|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788150"|S1476|en:"ABS Record: Svitzer Reventazon (IMO 9788150)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1906626"|S1476|en:"ITU MARS ship station: Svitzer Reventazon (IMO 9788150)"|S813|+2027-01-02T00:00:00Z/11
+Q143566550|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9931434"|S1476|en:"ABS Record: Svitzer Rivas (IMO 9931434)"|S813|+2027-01-02T00:00:00Z/11
+Q143566551|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840934"|S1476|en:"ABS Record: Svitzer Roberto M. (IMO 9840934)"|S813|+2027-01-02T00:00:00Z/11
+Q143566554|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9997402"|S1476|en:"ABS Record: Svitzer Rocha Pedro (IMO 9997402)"|S813|+2027-01-02T00:00:00Z/11
+Q143566557|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873539"|S1476|en:"ABS Record: Svitzer Saham (IMO 9873539)"|S813|+2027-01-02T00:00:00Z/11
+Q143566558|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9944118"|S1476|en:"ABS Record: Svitzer Santa Clara (IMO 9944118)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1556636"|S1476|en:"ITU MARS ship station: Svitzer Santa Clara (IMO 9944118)"|S813|+2027-01-02T00:00:00Z/11
+Q143566561|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9965904"|S1476|en:"ABS Record: Svitzer Santo Nino (IMO 9965904)"|S813|+2027-01-02T00:00:00Z/11
+Q143566562|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787871"|S1476|en:"ABS Record: Svitzer Setimio (IMO 9787871)"|S813|+2027-01-02T00:00:00Z/11
+Q143566563|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873527"|S1476|en:"ABS Record: Svitzer Shinas (IMO 9873527)"|S813|+2027-01-02T00:00:00Z/11
+Q143566564|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051911"|S1476|en:"ITU MARS ship station: Svitzer Sky (IMO 9460708)"|S813|+2027-01-01T00:00:00Z/11
+Q143566565|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9844320"|S1476|en:"ABS Record: Svitzer Sohar (IMO 9844320)"|S813|+2027-01-02T00:00:00Z/11
+Q143566568|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787883"|S1476|en:"ABS Record: Svitzer Sonia (IMO 9787883)"|S813|+2027-01-02T00:00:00Z/11
+Q143566570|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051912"|S1476|en:"ITU MARS ship station: Svitzer Stanford (IMO 9316402)"|S813|+2027-01-01T00:00:00Z/11
+Q143566571|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2340960"|S1476|en:"ITU MARS ship station: Svitzer Suez 1 (IMO 9892913)"|S813|+2027-01-02T00:00:00Z/11
+Q143566572|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2278037"|S1476|en:"ITU MARS ship station: Svitzer Suez 2 (IMO 9892925)"|S813|+2027-01-02T00:00:00Z/11
+Q143566573|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9930715"|S1476|en:"VesselFinder: Svitzer Suez 3 (IMO 9930715)"|S813|+2027-01-01T00:00:00Z/11
+Q143566575|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9765249"|S1476|en:"VesselFinder: Svitzer Sutor (IMO 9765249)"|S813|+2027-01-01T00:00:00Z/11
+Q143566578|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9960409"|S1476|en:"ABS Record: Svitzer Taurus (IMO 9960409)"|S813|+2027-01-02T00:00:00Z/11
+Q143566579|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1923445"|S1476|en:"ITU MARS ship station: Svitzer Tiger (IMO 1040502)"|S813|+2027-01-02T00:00:00Z/11
+Q143566581|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9780067"|S1476|en:"VesselFinder: Svitzer Typhoon (IMO 9780067)"|S813|+2027-01-01T00:00:00Z/11
+Q143566582|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1636623"|S1476|en:"ITU MARS ship station: Svitzer Valiant (IMO 9366902)"|S813|+2027-01-01T00:00:00Z/11
+Q143566588|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1573655"|S1476|en:"ITU MARS ship station: Svitzer Warunda (IMO 8668250)"|S813|+2027-01-01T00:00:00Z/11
+Q143566590|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787857"|S1476|en:"ABS Record: Svitzer Zoe (IMO 9787857)"|S813|+2027-01-02T00:00:00Z/11
+Q143571181|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch"|S1476|en:"ABS Record: Svitzer Kane"|S813|+2027-01-02T00:00:00Z/11
+Q52347401|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1044472"|S1476|en:"ITU MARS ship station: Svitzer Victory (IMO 9193020)"|S813|+2027-01-01T00:00:00Z/11
+Q52354703|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/587907"|S1476|en:"ITU MARS ship station: Svitzer Mars (IMO 9292852)"|S813|+2027-01-01T00:00:00Z/11
+Q52354711|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9292890"|S1476|en:"VesselFinder: Svitzer Marken (IMO 9292890)"|S813|+2027-01-01T00:00:00Z/11
+Q52376145|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/368842"|S1476|en:"ITU MARS ship station: Svitzer Oden (IMO 9342451)"|S813|+2027-01-01T00:00:00Z/11
+Q52377290|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9352793"|S1476|en:"VesselFinder: Svitzer Stanlow (IMO 9352793)"|S813|+2027-01-01T00:00:00Z/11
+Q52377791|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1044473"|S1476|en:"ITU MARS ship station: Svitzer Warden (IMO 9366859)"|S813|+2027-01-01T00:00:00Z/11
+Q52378977|P137|Q10686364|S854|"https://svitzer.com/australia/western-australia/"|S1476|en:"Svitzer website: Svitzer Eagle"|S813|+2027-01-01T00:00:00Z/11
+Q52378980|P137|Q10686364|S854|"https://svitzer.com/australia/western-australia/"|S1476|en:"Svitzer website: Svitzer Falcon"|S813|+2027-01-01T00:00:00Z/11
+Q52379256|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9451537"|S1476|en:"ABS Record: Triton (IMO 9451537)"|S813|+2027-01-02T00:00:00Z/11
+Q52379711|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/413997"|S1476|en:"ITU MARS ship station: Svitzer Hymer (IMO 9495375)"|S813|+2027-01-01T00:00:00Z/11
+Q83578964|P137|Q10686364|S854|"https://svitzer.com/australia/victoria/"|S1476|en:"Svitzer website: Svitzer Meringa"|S813|+2027-01-01T00:00:00Z/11
+Q83582878|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9319181"|S1476|en:"IMO GISIS ship particulars: Svitzer Vidar (IMO 9319181)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1142872"|S1476|en:"ITU MARS ship station: Svitzer Vidar (IMO 9319181)"|S813|+2027-01-01T00:00:00Z/11
+Q83583429|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/8415146"|S1476|en:"VesselFinder: Svitzer Anglia (IMO 8415146)"|S813|+2027-01-01T00:00:00Z/11
+Q83583466|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8919192"|S1476|en:"IMO GISIS ship particulars: Lady Sarah (IMO 8919192)"|S813|+2027-01-02T00:00:00Z/11
+Q83586645|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9054365"|S1476|en:"IMO GISIS ship particulars: Simson (IMO 9054365)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9054365"|S1476|en:"ABS Record: Simson (IMO 9054365)"|S813|+2027-01-01T00:00:00Z/11
+Q83594618|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9292888"|S1476|en:"IMO GISIS ship particulars: Svitzer Muiden (IMO 9292888)"|S813|+2027-01-02T00:00:00Z/11
+Q83594631|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1657270"|S1476|en:"ITU MARS ship station: Svitzer Medemblik (IMO 9292905)"|S813|+2027-01-01T00:00:00Z/11
+Q83594825|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9557927"|S1476|en:"IMO GISIS ship particulars: Fairplay-39 (IMO 9557927)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2339373"|S1476|en:"ITU MARS ship station: Fairplay-39 (IMO 9557927)"|S813|+2027-01-01T00:00:00Z/11|!S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas fleet record: Fairplay-39 (IMO 9557927)"|S813|+2027-01-01T00:00:00Z/11
+Q83627585|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2172784"|S1476|en:"ITU MARS ship station: Svitzer Bedford (IMO 9334090)"|S813|+2027-01-01T00:00:00Z/11
+Q83627762|P137|Q10686364|S854|"https://svitzer.com/australia/new-south-wales/"|S1476|en:"Svitzer website: Svitzer Maitland"|S813|+2027-01-01T00:00:00Z/11
+Q83627777|P137|Q10686364|S854|"https://svitzer.com/australia/south-australia/"|S1476|en:"Svitzer website: Svitzer Ginga"|S813|+2027-01-01T00:00:00Z/11
+Q83627780|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1044474"|S1476|en:"ITU MARS ship station: Svitzer Waterston (IMO 9440746)"|S813|+2027-01-01T00:00:00Z/11
+Q83627784|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9292876"|S1476|en:"VesselFinder: Svitzer Milford (IMO 9292876)"|S813|+2027-01-01T00:00:00Z/11
+Q83627786|P137|Q10686364|S854|"https://svitzer.com/australia/south-australia/"|S1476|en:"Svitzer website: Svitzer Larrakia"|S813|+2027-01-01T00:00:00Z/11
+Q83627788|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/368841"|S1476|en:"ITU MARS ship station: Svitzer Tyr (IMO 9548342)"|S813|+2027-01-01T00:00:00Z/11
+Q83628631|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/645184"|S1476|en:"ITU MARS ship station: Svitzer Mjølner (IMO 9292864)"|S813|+2027-01-01T00:00:00Z/11
+Q83628635|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/610944"|S1476|en:"ITU MARS ship station: Svitzer Trym (IMO 9548354)"|S813|+2027-01-01T00:00:00Z/11
+Q83631103|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1361911"|S1476|en:"ITU MARS ship station: Svitzer Valand (IMO 9157997)"|S813|+2027-01-01T00:00:00Z/11
+Q83631522|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9286683"|S1476|en:"VesselFinder: Svitzer Bootle (IMO 9286683)"|S813|+2027-01-01T00:00:00Z/11
+Q83631568|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1044465"|S1476|en:"ITU MARS ship station: Svitzer Sun (IMO 9460693)"|S813|+2027-01-01T00:00:00Z/11
+Q83632122|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051897"|S1476|en:"ITU MARS ship station: Svitzer London (IMO 9695511)"|S813|+2027-01-02T00:00:00Z/11
+Q83632496|P137|Q10686364|S854|"https://www.balticshipping.com/vessel/imo/8982163"|S1476|en:"BalticShipping vessel record: Svitzer Bison (IMO 8982163)"|S813|+2027-01-01T00:00:00Z/11
+Q83637603|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/574618"|S1476|en:"ITU MARS ship station: Svitzer Amstel (IMO 9771133)"|S813|+2027-01-02T00:00:00Z/11
+Q83637810|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/588076"|S1476|en:"ITU MARS ship station: Svitzer Thor (IMO 9548366)"|S813|+2027-01-01T00:00:00Z/11
+Q83638469|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/610813"|S1476|en:"ITU MARS ship station: Svitzer Maltby (IMO 9324784)"|S813|+2027-01-01T00:00:00Z/11
+Q83638760|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9796066"|S1476|en:"IMO GISIS ship particulars: Telstar (IMO 9796066)"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9796066"|S1476|en:"ABS Record: Telstar (IMO 9796066)"|S813|+2027-01-02T00:00:00Z/11
+Q83639350|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1236757"|S1476|en:"ITU MARS ship station: Mercurius (IMO 9695523)"|S813|+2027-01-02T00:00:00Z/11
+Q83640107|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051884"|S1476|en:"ITU MARS ship station: Svitzer Eston (IMO 9701968)"|S813|+2027-01-02T00:00:00Z/11
+Q83640112|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051875"|S1476|en:"ITU MARS ship station: Svitzer Bargate (IMO 9701970)"|S813|+2027-01-02T00:00:00Z/11
+Q83640255|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9793076"|S1476|en:"ABS Record: Svitzer Tempest (IMO 9793076)"|S813|+2027-01-02T00:00:00Z/11
+Q83640340|P137|Q10686364|S854|"https://svitzer.com/australia/victoria/"|S1476|en:"Svitzer website: Svitzer Albatross"|S813|+2027-01-01T00:00:00Z/11
+Q83641220|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9396919"|S1476|en:"VesselFinder: Svitzer Karak (IMO 9396919)"|S813|+2027-01-01T00:00:00Z/11
+Q83641223|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9370886"|S1476|en:"VesselFinder: Svitzer Muharraq (IMO 9370886)"|S813|+2027-01-01T00:00:00Z/11
+Q83641421|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9141144"|S1476|en:"IMO GISIS ship particulars: Svitzer Alma (IMO 9141144)"|S813|+2027-01-02T00:00:00Z/11
+Q83641467|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9736274"|S1476|en:"VesselFinder: Svitzer Dilmun (IMO 9736274)"|S813|+2027-01-01T00:00:00Z/11
+Q83641468|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9736262"|S1476|en:"VesselFinder: Svitzer Tylos (IMO 9736262)"|S813|+2027-01-01T00:00:00Z/11
+Q83641799|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9765237"|S1476|en:"VesselFinder: Svitzer Sorrah (IMO 9765237)"|S813|+2027-01-01T00:00:00Z/11
+Q83642047|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051882"|S1476|en:"ITU MARS ship station: Svitzer Deben (IMO 9695585)"|S813|+2027-01-02T00:00:00Z/11
+Q83642131|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9780055"|S1476|en:"VesselFinder: Svitzer Titan (IMO 9780055)"|S813|+2027-01-01T00:00:00Z/11
+Q83642324|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/676051"|S1476|en:"ITU MARS ship station: Svitzer Ran (IMO 9760847)"|S813|+2027-01-02T00:00:00Z/11
+Q83642326|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/676052"|S1476|en:"ITU MARS ship station: Svitzer Rota (IMO 9760859)"|S813|+2027-01-02T00:00:00Z/11
+Q83643127|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9657832"|S1476|en:"ABS Record: Lomax (IMO 9657832)"|S813|+2027-01-01T00:00:00Z/11
+Q83645746|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9286695"|S1476|en:"VesselFinder: Svitzer Bidston (IMO 9286695)"|S813|+2027-01-01T00:00:00Z/11
+Q83646718|P137|Q10686364|S854|"https://svitzer.com/australia/victoria/"|S1476|en:"Svitzer website: Svitzer Harrier"|S813|+2027-01-01T00:00:00Z/11
+Q83647531|P137|Q10686364|S854|"https://svitzer.com/australia/new-south-wales/"|S1476|en:"Svitzer website: Svitzer Newton"|S813|+2027-01-01T00:00:00Z/11
+Q83648486|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/712629"|S1476|en:"ITU MARS ship station: Svitzer Hermod (IMO 9788124)"|S813|+2027-01-02T00:00:00Z/11
+Q83651703|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1363251"|S1476|en:"ITU MARS ship station: Innovation (IMO 9820623)"|S813|+2027-01-02T00:00:00Z/11
+Q83652458|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819624"|S1476|en:"ABS Record: Aliança Minuano (IMO 9819624)"|S813|+2027-01-01T00:00:00Z/11
+Q84255754|P137|Q10686364|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9185633"|S1476|en:"IMO GISIS ship particulars: Beltana (IMO 9185633)"|S813|+2027-01-02T00:00:00Z/11
+Q84256993|P137|Q10686364|S854|"https://svitzer.com/australia/western-australia/"|S1476|en:"Svitzer website: Bondi"|S813|+2027-01-01T00:00:00Z/11
+Q84257877|P137|Q10686364|S854|"https://svitzer.com/australia/northern-territory/"|S1476|en:"Svitzer website: Svitzer Stokes"|S813|+2027-01-01T00:00:00Z/11
+Q84257882|P137|Q10686364|S854|"https://svitzer.com/australia/northern-territory/"|S1476|en:"Svitzer website: Svitzer Palmerston"|S813|+2027-01-01T00:00:00Z/11
+Q84258220|P137|Q10686364|S854|"https://svitzer.com/australia/northern-territory/"|S1476|en:"Svitzer website: Svitzer Macquarie"|S813|+2027-01-01T00:00:00Z/11
+Q84258222|P137|Q10686364|S854|"https://svitzer.com/australia/northern-territory/"|S1476|en:"Svitzer website: Svitzer Stockton"|S813|+2027-01-01T00:00:00Z/11
+Q85979008|P137|Q10686364|S854|"https://svitzer.com/australia/new-south-wales/"|S1476|en:"Svitzer website: Svitzer Marloo"|S813|+2027-01-01T00:00:00Z/11
+Q85983435|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9408023"|S1476|en:"ABS Record: Phenix (IMO 9408023)"|S813|+2027-01-01T00:00:00Z/11
+Q85983443|P137|Q10686364|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9408035"|S1476|en:"ABS Record: Apex (IMO 9408035)"|S813|+2027-01-01T00:00:00Z/11
+Q85983945|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1098344"|S1476|en:"ITU MARS ship station: Svitzer Amazonas (IMO 9409974)"|S813|+2027-01-01T00:00:00Z/11
+Q85984716|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1044463"|S1476|en:"ITU MARS ship station: Svitzer Musselwick (IMO 9412385)"|S813|+2027-01-01T00:00:00Z/11
+Q85984721|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1044475"|S1476|en:"ITU MARS ship station: Svitzer Watwick (IMO 9412397)"|S813|+2027-01-01T00:00:00Z/11
+Q85984729|P137|Q10686364|S854|"https://www.vesselfinder.com/vessels/details/9412402"|S1476|en:"VesselFinder: Svitzer Chincha (IMO 9412402)"|S813|+2027-01-01T00:00:00Z/11
+Q86060734|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1115147"|S1476|en:"ITU MARS ship station: Svitzer Hawk (IMO 9431068)"|S813|+2027-01-01T00:00:00Z/11
+Q86061538|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051887"|S1476|en:"ITU MARS ship station: Svitzer Haven (IMO 9440760)"|S813|+2027-01-01T00:00:00Z/11
+Q86061543|P137|Q10686364|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051893"|S1476|en:"ITU MARS ship station: Svitzer Kilroom (IMO 9440904)"|S813|+2027-01-01T00:00:00Z/11
