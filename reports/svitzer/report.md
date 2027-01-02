@@ -264,7 +264,7 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 
 ## ABS full records
 
-70 ships, from your screenshots. All fields are in `lookups/abs.csv`.
+74 ships, from your screenshots. All fields are in `lookups/abs.csv`.
 
 | Name | IMO | Flag / port | Registered owner | Built | GT | LOA (m) |
 |---|---|---|---|---|---|---|
@@ -279,8 +279,11 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 | Simson | 9054365 | Republic of Georgia / Poti | SVITZER GEORGIA LLC | 1993-09-20, Construcciones Navales P. Freire, S.A | 314 | 30 |
 | Statia Express | 9417971 | British Virgin Islands / Road Harbour | SEABULK TOWING, INC. | 2007-12-18, Astilleros Zamacona S.A. | not shown | 28 |
 | Statia Glory | 9417995 | British Virgin Islands / Road Harbour | SEABULK ISLAND TRANSPORT, INC. | 2008-05-19, Astilleros Zamacona S.A. | not shown | 28 |
+| Statia Navigator | none | United States of America / Houma, LA | SEACOR HOLDINGS, INC. | 2007-10-16, Jeffboat Llc | 4249 | 110.49 |
 | Statia Reliant | 9417983 | British Virgin Islands / Road Harbour | SEABULK ISLAND TRANSPORT, INC. | 2008-04-15, Astilleros Zamacona S.A. | not shown | 28 |
+| Statia Salute | none | United States of America / Houma, LA | SEACOR HOLDINGS, INC. | 2008-01-04, Jeffboat Llc | 2391 | 91.464 |
 | Statia Sunrise | 9418004 | Republic of the Marshall Islands / Majuro | SEABULK ISLAND TRANSPORT, INC. | 2008-07-08, Astilleros Zamacona S.A. | not shown | 28 |
+| Statia Victory | none | United States of America / Houma, LA | SEACOR VISION OCEAN BARGES LLC | 2009-07-30, Conrad Orange Shipyard, Inc. | 2655 | 88.392 |
 | Svitzer Amstel | 9771133 | Republic of Malta / Valletta | not in screenshots | 2015-08-24, Sanmar Denizcilik Makina Ve Ticaret A.S. | 247.5 | 24.4 |
 | Svitzer Arthur | 9956226 | Federative Republic of Brazil / Rio de Janeiro | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2023-04-26, Estaleiro Rio Maguari S/A | 298 | 23.2 |
 | Svitzer Atanásio | 9956240 | Federative Republic of Brazil / Rio de Janeiro | not in screenshots | 2023-08-22, Estaleiro Rio Maguari S/A | 298 | 23.2 |
@@ -309,6 +312,7 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 | Svitzer Joaquim R. | 9840958 | Federative Republic of Brazil / Santos | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2018-11-07, Detroit Brasil Ltda | 478 | 32 |
 | Svitzer Jorge D. | 9956238 | Federative Republic of Brazil / Rio de Janeiro | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2023-06-30, Estaleiro Rio Maguari S/A | 298 | 23.2 |
 | Svitzer Jupiter | 9878254 | Netherlands / Ijmuiden | SVITZER NETHERLANDS B.V. | 2020-03-31, Damen Shipbuilding & Cooperation B.V. | 266 | 22.81 |
+| Svitzer Kane | none | Saint Vincent and The Grenadines / Kingstown | SVITZER AMERICAS LTD | 2017-06-01, Besiktas Gemi Insa A.S. | 33.62 | 16.7 |
 | Svitzer Karsada | 9944120 | Republic of the Philippines / Manila | THERMAFINA TOWAGE, INC. | 2022-11-23, Cheoy Lee Shipyards Limited | not shown | 28.4 |
 | Svitzer Liwa | 9861158 | Oman / Suhar | SVITZER SOHAR LLC | 2019-12-13, Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard | 288 | 22.4 |
 | Svitzer Manzanillo | 1097751 | Dominican Republic / Santo Domingo | CAUCEDO MARINE SERVICE S.A | 2026-04-28, Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard | 497 | 32 |
@@ -339,6 +343,7 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 | Triton | 9451537 | Netherlands / Ijmuiden | SVITZER NETHERLANDS B.V. | 2008-04-11, Dearsan Gemi Insa San. A.S. | 476 | 32 |
 | Twc Artemis | 9765172 | Canada / Vancouver, BC | TIDEWATER TRANSPORTATION CANADA, INC. | 2015-09-01, Damen Shipyards Changde Co Ltd | 155 | 22.73 |
 
+- **Svitzer Kane (no IMO number):** ABS gives a crew and pilot boat of 33.62 GT, under Saint Vincent since 23 May 2025 (British Virgin Islands from 2018), call sign J8B6623. Gard calls it a barge of 46 GT under the British Virgin Islands, so treat the Gard page as out of date.
 - **Do not use:** Arthur, Atanásio, Cassino, Copacabana and Encantadas show a design deadweight of 1893 t against about 105–121 t assigned, Jorge D. shows 1823 t against 120 t, Karsada 480 t against 260 t, Meridian 500 t against 112 t, Monte K.T. 1893 t against 123 t, Santa Clara 480 t against 260 t, Monte Cristi shows 1 t, and Catuan I shows 1 t. Atanásio shows a design draft of 5.8 m on a 4.4 m depth.
 - **Svitzer Bolbok:** ABS and VesselFinder give the flag as Philippines, but ABS still shows the call sign J8B6391, a Saint Vincent one. Check the call sign before using it. Svitzer Karsada is the same: flag Philippines since 30 December 2023, call sign J8B6392. So is Svitzer Santa Clara: Philippines since the same date, call sign J8B6377. Svitzer Rivas shows J8B6331 under the Dominican Republic flag.
 - **Svitzer Karsada:** the registered owner is Thermafina Towage, Inc., and the owner page names no operating company.
@@ -384,7 +389,8 @@ USCG PSIX has all three (read 2027-01-02). Navigator and Salute now have items; 
 | Statia Victory | 1220619 | none shown | 2009 | H-403 | 277.3 × 62 × 18.5 |
 
 - **[Gard](https://gard.no/vessels/76605/) shows 1220619 as Statia Victory's IMO number. It is not one:** USCG labels it "Official Number (U.S.)". Do not put it in P458.
-- Deadweight conflicts for Statia Victory: Gard shows 6046, USCG 7013.
+- Deadweight conflicts for Statia Victory: ABS (6,046) and Gard (6046) agree; USCG and Vitol Bunkers give 7,013.
+- **ABS full records** (your screenshots) give Svitzer Somara Caribbean Ltd as the operating company of Navigator, Salute and Victory. The registered owner is Seacor Holdings for Navigator and Salute, and SEACOR Vision Ocean Barges LLC for Victory. Builders are Jeffboat (Navigator, Salute) and Conrad Orange Shipyard (Victory). ABS dates Salute to 2008, as USCG does, and gives Navigator a length of 110.49 m.
 - **Statia Salute's MMSI is 367397350**, from a [ShipSpotting photo page](https://www.shipspotting.com/photos/3638099) (photo of 18 February 2023). VesselFinder has no page for it, so confirm it on ITU MARS if you can (call sign WDE7765). Its item is Q143571187.
 - The same page gives ENI 36739735. Do not use it: it is the MMSI without its last digit, and ENI is for European inland vessels.
 - **Statia Navigator's MMSI is 367397330**, from [MarineTraffic](https://www.marinetraffic.com/en/ais/details/ships/shipid:443558/mmsi:367397330/imo:0/vessel:STATIA%20NAVIGATOR) (your screenshot), with call sign WDE7764, matching USCG. It gives length 110 m and width 19 m. Its last AIS position is about 17 years old. Its item is Q143571183.
@@ -451,17 +457,6 @@ From your screenshots of IMO GISIS (pages updated 2027-01-01). IMO 9841720 (Svit
 | [TELSTAR](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9796066) | 9796066 | In Service/Commission | 244870932 | PBFG | Netherlands (Kingdom of) from 2016-09 | Svitzer Netherlands BV (effective 2020-01-16) | 2016-09 | 303 |  |
 
 ## Ships needing a manual data pull
-
-### ABS (4 ships)
-
-The search results give only name, class number, IMO number and type, so each ship still needs its full record. Screenshots are enough. Ships with no IMO number have no link: search by class number.
-
-| Name | IMO | Class number | Found in ABS search for Svitzer as | Link |
-|---|---|---|---|---|
-| Statia Navigator | none | 07187725 | operator | none |
-| Statia Salute | none | 08188687 | operator | none |
-| Statia Victory | none | 09212123 | operator | none |
-| Svitzer Kane | none | 17272473 | name; owner | none |
 
 ### ITU MARS (nothing left to search)
 
@@ -1090,18 +1085,18 @@ Ships whose Wikidata item lacks something GISIS holds, sorted by how many of the
 | MMSI (P587) | 0 | 0 |
 | call sign (P2317) | 2 | 0 |
 | country of registry (P8047) | 2 | 0 |
-| port of registry (P532) | 0 | 0 |
+| port of registry (P532) | 1 | 0 |
 | operator (P137) | 2 | 0 |
-| owned by (P127) | 0 | 0 |
+| owned by (P127) | 1 | 0 |
 | official name (P1448) | 2 | 0 |
-| manufacturer (P176) | 0 | 0 |
+| manufacturer (P176) | 1 | 0 |
 | yard number (P617) | 2 | 0 |
 | inception (P571) | 2 | 0 |
 | gross tonnage (P1093) | 2 | 0 |
 | net tonnage (P2790) | 2 | 0 |
 | length (m) (P2043) | 2 | 0 |
 | beam (m) (P2261) | 2 | 0 |
-| draft (m) (P2262) | 0 | 0 |
+| draft (m) (P2262) | 1 | 0 |
 | powered by (P516) | 0 | 0 |
 | power (kW) (P2109) | 0 | 0 |
 | speed (kn) (P2052) | 0 | 0 |
@@ -1109,7 +1104,7 @@ Ships whose Wikidata item lacks something GISIS holds, sorted by how many of the
 | Name | IMO (P458) | instance of (P31) | MMSI (P587) | call sign (P2317) | country of registry (P8047) | port of registry (P532) | operator (P137) | owned by (P127) | official name (P1448) | manufacturer (P176) | yard number (P617) | inception (P571) | gross tonnage (P1093) | net tonnage (P2790) | length (m) (P2043) | beam (m) (P2261) | draft (m) (P2262) | powered by (P516) | power (kW) (P2109) | speed (kn) (P2052) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Statia Factor | none | tank barge (U) |  | WDE9102 (T) | United States (U) |  | Vitol Bunkers (T) |  | Statia Factor (U) |  | 06-2810 (U) | 2009 (U) | 2391 (U) | 1377 (U) | 91.46 (T) | 16.5 (U) |  |  |  |  |
-| Statia Victory | none | tank barge (U) |  | WDE9520 (T) | United States (U) |  | Svitzer (A) ‡ |  | Statia Victory (U) |  | H-403 (U) | 2009 (U) | 2655 (U) | 1548 (U) | 88.41 (T) | 18.9 (U) |  |  |  |  |
+| Statia Victory | none | tank barge (U) |  | WDE9520 (T) | United States (U) | Houma (A) | Svitzer (A) ‡ | Seacor Vision Ocean Barges LLC (A) | Statia Victory (U) | Conrad Orange Shipyard, Inc. (A) | H-403 (U) | 2009 (U) | 2655 (U) | 1548 (U) | 88.41 (T) | 18.9 (U) | 4.302 (A) |  |  |  |
 
 ## Data files
 
