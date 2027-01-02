@@ -409,19 +409,18 @@ Its search returned server errors to scripted requests. There is no per-ship lin
 |---|---|---|
 | Svitzer Thames | 9795804 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
 
-### ITU MARS (152 ships and 6 names not searched, 1 record not opened)
+### ITU MARS (152 ships and 6 names not searched, 0 record not opened)
 
 The site refused a request (HTTP 403) partway through both runs (2027-01-01 and 2027-01-02), and each run stopped there.
 
 ITU gives a ship its own page link only after a search finds it, so **search page** links below all open the same form. Enter the IMO number under Vessel ID Number (or the name under Ship Name), search, open the ship and screenshot the whole particulars page.
 
-#### Direct link (1)
+#### Direct link (0)
 
 Found by the search, but the page was not retrieved.
 
 | Name | IMO | Item lacks | Link |
 |---|---|---|---|
-| Statia Express | 9417971 | MMSI | [ship page](https://mmsapp.itu.int/mmsapp/shipstation/one/337006) |
 
 #### Most useful: the Wikidata item lacks MMSI, call sign or flag (71)
 
