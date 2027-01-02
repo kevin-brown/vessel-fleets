@@ -480,7 +480,7 @@ From your screenshots of IMO GISIS advanced search (2027-01-02). Results repeat 
 - Former ship names containing "Svitzer": all 27 pages, 403 rows, 230 different ships, 195 in the list.
 - Registered owner is a Svitzer company: pages 1 to 13 of 22, 195 of 325 rows, 138 different ships, 118 in the list.
 
-### Svitzer name or owner, not in the list (20)
+### Svitzer name or owner, not in the list (22)
 
 A build year of 2027 or later, or a yard name such as Cochin BY-172, suggests a ship not yet delivered.
 
@@ -497,6 +497,8 @@ A build year of 2027 or later, or a yard name such as Cochin BY-172, suggests a 
 | DABHOL | 2002 | 425 | Mexico | EQUIMAR SVITZER SA DE CV (5576941) | company |
 | EGIL | 1987 | 376 | Unknown | SVITZER AMERICAS CO SA (5059265) | company |
 | FREJA | 1998 | 467 | FAS (Faeros, Denmark) | SVITZER FAROE ISLANDS P/F (5592544) | company |
+| HAINA | 2008 | 247 | Dominican Republic | CAUCEDO MARINE SERVICE SA (4093065) | company |
+| MALENA | 2004 | 397 | Dominican Republic | CAUCEDO MARINE SERVICE SA (4093065) | company |
 | SKULD | 1996 | 485 | FAS (Faeros, Denmark) | SVITZER FAROE ISLANDS P/F (5592544) | company |
 | STATIA CARONI | 2006 | 436 | British Virgin Islands (United Kingdom) | SVITZER AMERICAS CO SA (5059265) | company |
 | STATIA CONDOR | 2009 | 439 | British Virgin Islands (United Kingdom) | SVITZER CHILE SA (5510140) | company, former name |
@@ -507,7 +509,7 @@ A build year of 2027 or later, or a yard name such as Cochin BY-172, suggests a 
 | SVITZER RAZVOJ | 2026 | 490 | Saint Vincent and the Grenadines | SVITZER TOWAGE A/S (5445352) | company, former name |
 | VALKYRIEN | 1971 | 150 | Denmark | SVITZER A/S (0309113) | company |
 
-### Other ships not in the list (31)
+### Other ships not in the list (29)
 
 These are probably former Svitzer ships: GISIS returns them for a former name.
 
@@ -521,14 +523,12 @@ These are probably former Svitzer ships: GISIS returns them for a former name.
 | ENDEAVOUR | 2006 | 436 | Greece | NEMECA MAE (6171959) | former name |
 | EPI SUCESSO 3 | 2002 | 183 | Angola | EPINOSUL (5314333) | former name |
 | FORT | 2007 | 855 | MAR (Portugal) | OCEAN KOPER DOO (5257603) | former name |
-| HAINA | 2008 | 247 | Dominican Republic | CAUCEDO MARINE SERVICE SA (4093065) | company |
 | HURACAN | 2009 | 493 | Mexico | HURACAN SA DE CV (6478138) | former name |
 | KEELBY | 1986 | 470 | Ukraine | SMR MIDDLE EAST DMCC (6038236) | former name |
 | L'ANSE DU MOULIN | 2007 | 350 | Canada | CARGILL LTD (5341426) | former name |
 | LEO | 1974 | 357 | Finland | ALFONS HAKANS MARINE OY AB (0142687) | former name |
 | LYNX | 2015 | 294 | Norway | SPAREBANK 1 FINANS NORD-NORGE (5002116) | former name |
 | MAGELLAN | 1974 | 1683 | United Kingdom | FUGRO SURVEY LTD (1269463) | former name |
-| MALENA | 2004 | 397 | Dominican Republic | CAUCEDO MARINE SERVICE SA (4093065) | company |
 | MARZAMEMI | 1978 | 944 | Panama | JAWAR AL KHALEEJ SHIPPING LLC (5258632) | former name |
 | MIDGARD JERRY | 1984 | 285 | Antigua and Barbuda | CARRIACOU YACHT SERVICES LTD (5600443) | former name |
 | MINRES BESSIE | 2011 | 1091 | Australia | MINRES MARINE PTY LTD (6245400) | former name |
