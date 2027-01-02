@@ -1,0 +1,265 @@
+name,imo,property,property_name,value,source,source_url,retrieved,usable_as_reference,shown_in_report,sources_disagree
+Fenja,9192076,P31,instance of,tugboat,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/588739,2027-01-01,yes,yes,
+Fenja,9192076,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/9192076,2027-01-01,no: lead only,,
+Fenja,9192076,P587,MMSI,219159000,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/588739,2027-01-01,yes,yes,
+Fenja,9192076,P587,MMSI,219159000,VesselFinder,https://www.vesselfinder.com/vessels/details/9192076,2027-01-01,no: lead only,,
+Fenja,9192076,P2317,call sign,OYVA2,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/588739,2027-01-01,yes,yes,
+Fenja,9192076,P2317,call sign,OYVA2,VesselFinder,https://www.vesselfinder.com/vessels/details/9192076,2027-01-01,no: lead only,,
+Fenja,9192076,P8047,country of registry,Denmark,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/588739,2027-01-01,yes,yes,
+Fenja,9192076,P8047,country of registry,Denmark,VesselFinder,https://www.vesselfinder.com/vessels/details/9192076,2027-01-01,no: lead only,,
+Fenja,9192076,P127,owned by,EM. Z. SVITZER A/S,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/588739,2027-01-01,yes,yes,
+Fenja,9192076,P1448,official name,FENJA,IACS class snapshot,https://iacs.org.uk/,2027-01-01,yes,yes,
+Fenja,9192076,P1448,official name,FENJA,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/588739,2027-01-01,yes,,
+Fenja,9192076,P1448,official name,FENJA,VesselFinder,https://www.vesselfinder.com/vessels/details/9192076,2027-01-01,no: lead only,,
+Fenja,9192076,P571,inception,1999,VesselFinder,https://www.vesselfinder.com/vessels/details/9192076,2027-01-01,no: lead only,yes,
+Fenja,9192076,P1093,gross tonnage,453,VesselFinder,https://www.vesselfinder.com/vessels/details/9192076,2027-01-01,no: lead only,yes,
+Fenja,9192076,P2043,length (m),33.80,VesselFinder,https://www.vesselfinder.com/vessels/details/9192076,2027-01-01,no: lead only,yes,
+Fenja,9192076,P2261,beam (m),11.20,VesselFinder,https://www.vesselfinder.com/vessels/details/9192076,2027-01-01,no: lead only,yes,
+Fenja,9192076,P458,IMO ship number,9192076,IACS class snapshot,,2027-01-01,yes,yes,
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/9831919,2027-01-01,no: lead only,yes,
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P587,MMSI,242785300,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236980,2027-01-01,yes,yes,
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P587,MMSI,242785300,VesselFinder,https://www.vesselfinder.com/vessels/details/9831919,2027-01-01,no: lead only,,
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P2317,call sign,CNA5370,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236980,2027-01-01,yes,yes,
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P2317,call sign,CNA5370,VesselFinder,https://www.vesselfinder.com/vessels/details/9831919,2027-01-01,no: lead only,,
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P8047,country of registry,Morocco (Kingdom of),ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236980,2027-01-01,yes,yes,yes
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P8047,country of registry,Morocco,VesselFinder,https://www.vesselfinder.com/vessels/details/9831919,2027-01-01,no: lead only,,yes
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P127,owned by,SVITZER TANGER MED,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236980,2027-01-01,yes,yes,
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P1448,official name,Yeni Terminal IV,IACS class snapshot,https://iacs.org.uk/,2027-01-01,yes,yes,yes
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P1448,official name,SVITZER AL HOCEIMA,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236980,2027-01-01,yes,,yes
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P1448,official name,SVITZER AL HOCEIMA,VesselFinder,https://www.vesselfinder.com/vessels/details/9831919,2027-01-01,no: lead only,,yes
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P571,inception,2018,VesselFinder,https://www.vesselfinder.com/vessels/details/9831919,2027-01-01,no: lead only,yes,
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P1093,gross tonnage,495,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236980,2027-01-01,yes,yes,
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P1093,gross tonnage,495,VesselFinder,https://www.vesselfinder.com/vessels/details/9831919,2027-01-01,no: lead only,,
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P2043,length (m),29.40,VesselFinder,https://www.vesselfinder.com/vessels/details/9831919,2027-01-01,no: lead only,yes,
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P2261,beam (m),13.30,VesselFinder,https://www.vesselfinder.com/vessels/details/9831919,2027-01-01,no: lead only,yes,
+Svitzer Al Hoceima (IACS: Yeni Terminal IV),9831919,P458,IMO ship number,9831919,IACS class snapshot,,2027-01-01,yes,yes,
+Svitzer Awal (IACS: Delicay XVII),1057763,P31,instance of,tugboat,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1967130,2027-01-01,yes,yes,
+Svitzer Awal (IACS: Delicay XVII),1057763,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/1057763,2027-01-01,no: lead only,,
+Svitzer Awal (IACS: Delicay XVII),1057763,P587,MMSI,408201149,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1967130,2027-01-01,yes,yes,
+Svitzer Awal (IACS: Delicay XVII),1057763,P587,MMSI,408201149,VesselFinder,https://www.vesselfinder.com/vessels/details/1057763,2027-01-01,no: lead only,,
+Svitzer Awal (IACS: Delicay XVII),1057763,P2317,call sign,A9D3721,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1967130,2027-01-01,yes,yes,
+Svitzer Awal (IACS: Delicay XVII),1057763,P2317,call sign,A9D3721,VesselFinder,https://www.vesselfinder.com/vessels/details/1057763,2027-01-01,no: lead only,,
+Svitzer Awal (IACS: Delicay XVII),1057763,P8047,country of registry,Bahrain (Kingdom of),ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1967130,2027-01-01,yes,yes,yes
+Svitzer Awal (IACS: Delicay XVII),1057763,P8047,country of registry,Bahrain,VesselFinder,https://www.vesselfinder.com/vessels/details/1057763,2027-01-01,no: lead only,,yes
+Svitzer Awal (IACS: Delicay XVII),1057763,P127,owned by,"SVITZER BAHRAIN W.L.L, BLD: 107, RD: 13, HIDD 115, KINGDOM OF BAHRAIN",ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1967130,2027-01-01,yes,yes,
+Svitzer Awal (IACS: Delicay XVII),1057763,P1448,official name,Delicay XVII,IACS class snapshot,https://iacs.org.uk/,2027-01-01,yes,yes,yes
+Svitzer Awal (IACS: Delicay XVII),1057763,P1448,official name,SVITZER AWAL,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1967130,2027-01-01,yes,,yes
+Svitzer Awal (IACS: Delicay XVII),1057763,P1448,official name,SVITZER AWAL,VesselFinder,https://www.vesselfinder.com/vessels/details/1057763,2027-01-01,no: lead only,,yes
+Svitzer Awal (IACS: Delicay XVII),1057763,P571,inception,2025,VesselFinder,https://www.vesselfinder.com/vessels/details/1057763,2027-01-01,no: lead only,yes,
+Svitzer Awal (IACS: Delicay XVII),1057763,P1093,gross tonnage,337,VesselFinder,https://www.vesselfinder.com/vessels/details/1057763,2027-01-01,no: lead only,yes,
+Svitzer Awal (IACS: Delicay XVII),1057763,P2043,length (m),25,VesselFinder,https://www.vesselfinder.com/vessels/details/1057763,2027-01-01,no: lead only,yes,
+Svitzer Awal (IACS: Delicay XVII),1057763,P2261,beam (m),12,VesselFinder,https://www.vesselfinder.com/vessels/details/1057763,2027-01-01,no: lead only,yes,
+Svitzer Awal (IACS: Delicay XVII),1057763,P458,IMO ship number,1057763,IACS class snapshot,,2027-01-01,yes,yes,
+Svitzer Brage,9098579,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/9098579,2027-01-01,no: lead only,yes,
+Svitzer Brage,9098579,P587,MMSI,325158400,VesselFinder,https://www.vesselfinder.com/vessels/details/9098579,2027-01-01,no: lead only,yes,
+Svitzer Brage,9098579,P2317,call sign,J7CI9,VesselFinder,https://www.vesselfinder.com/vessels/details/9098579,2027-01-01,no: lead only,yes,
+Svitzer Brage,9098579,P8047,country of registry,Spain,VesselFinder,https://www.vesselfinder.com/vessels/details/9098579,2027-01-01,no: lead only,yes,
+Svitzer Brage,9098579,P1448,official name,PAULA S,VesselFinder,https://www.vesselfinder.com/vessels/details/9098579,2027-01-01,no: lead only,yes,
+Svitzer Brage,9098579,P571,inception,2002,VesselFinder,https://www.vesselfinder.com/vessels/details/9098579,2027-01-01,no: lead only,yes,
+Svitzer Brage,9098579,P1093,gross tonnage,131,VesselFinder,https://www.vesselfinder.com/vessels/details/9098579,2027-01-01,no: lead only,yes,
+Svitzer Brage,9098579,P2043,length (m),20.00,VesselFinder,https://www.vesselfinder.com/vessels/details/9098579,2027-01-01,no: lead only,yes,
+Svitzer Brage,9098579,P2261,beam (m),8.20,VesselFinder,https://www.vesselfinder.com/vessels/details/9098579,2027-01-01,no: lead only,yes,
+Svitzer Brage,9098579,P458,IMO ship number,9098579,VesselFinder,,2027-01-01,no: lead only,yes,
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P31,instance of,tugboat,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1958508,2027-01-01,yes,yes,
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/9727730,2027-01-01,no: lead only,,
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P587,MMSI,710030680,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1958508,2027-01-01,yes,yes,
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P587,MMSI,710030680,VesselFinder,https://www.vesselfinder.com/vessels/details/9727730,2027-01-01,no: lead only,,
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P2317,call sign,PV2978,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1958508,2027-01-01,yes,yes,
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P2317,call sign,PV2978,VesselFinder,https://www.vesselfinder.com/vessels/details/9727730,2027-01-01,no: lead only,,
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P8047,country of registry,Brazil (Federative Republic of),ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1958508,2027-01-01,yes,yes,yes
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P8047,country of registry,Brazil,VesselFinder,https://www.vesselfinder.com/vessels/details/9727730,2027-01-01,no: lead only,,yes
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P1448,official name,Cheoy Lee 5085,IACS class snapshot,https://iacs.org.uk/,2027-01-01,yes,yes,yes
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P1448,official name,SVITZER CAROLINA,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1958508,2027-01-01,yes,,yes
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P1448,official name,SVITZER CAROLINA,VesselFinder,https://www.vesselfinder.com/vessels/details/9727730,2027-01-01,no: lead only,,yes
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P571,inception,2016,VesselFinder,https://www.vesselfinder.com/vessels/details/9727730,2027-01-01,no: lead only,yes,
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P1093,gross tonnage,29,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1958508,2027-01-01,yes,yes,yes
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P1093,gross tonnage,493,VesselFinder,https://www.vesselfinder.com/vessels/details/9727730,2027-01-01,no: lead only,,yes
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P2043,length (m),32.00,VesselFinder,https://www.vesselfinder.com/vessels/details/9727730,2027-01-01,no: lead only,yes,
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P2261,beam (m),13.00,VesselFinder,https://www.vesselfinder.com/vessels/details/9727730,2027-01-01,no: lead only,yes,
+Svitzer Carolina (IACS: Cheoy Lee 5085),9727730,P458,IMO ship number,9727730,IACS class snapshot,,2027-01-01,yes,yes,
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/9831907,2027-01-01,no: lead only,yes,
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P587,MMSI,242784300,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236981,2027-01-01,yes,yes,
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P587,MMSI,242784300,VesselFinder,https://www.vesselfinder.com/vessels/details/9831907,2027-01-01,no: lead only,,
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P2317,call sign,CNA5369,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236981,2027-01-01,yes,yes,
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P2317,call sign,CNA5369,VesselFinder,https://www.vesselfinder.com/vessels/details/9831907,2027-01-01,no: lead only,,
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P8047,country of registry,Morocco (Kingdom of),ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236981,2027-01-01,yes,yes,yes
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P8047,country of registry,Morocco,VesselFinder,https://www.vesselfinder.com/vessels/details/9831907,2027-01-01,no: lead only,,yes
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P127,owned by,SVITZER TANGER MED,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236981,2027-01-01,yes,yes,
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P1448,official name,Yeni Terminal III,IACS class snapshot,https://iacs.org.uk/,2027-01-01,yes,yes,yes
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P1448,official name,SVITZER CHEFCHAOUEN,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236981,2027-01-01,yes,,yes
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P1448,official name,SVITZER CHEFCHAOUEN,VesselFinder,https://www.vesselfinder.com/vessels/details/9831907,2027-01-01,no: lead only,,yes
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P571,inception,2018,VesselFinder,https://www.vesselfinder.com/vessels/details/9831907,2027-01-01,no: lead only,yes,
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P1093,gross tonnage,495,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236981,2027-01-01,yes,yes,
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P1093,gross tonnage,495,VesselFinder,https://www.vesselfinder.com/vessels/details/9831907,2027-01-01,no: lead only,,
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P2043,length (m),29.40,VesselFinder,https://www.vesselfinder.com/vessels/details/9831907,2027-01-01,no: lead only,yes,
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P2261,beam (m),13.30,VesselFinder,https://www.vesselfinder.com/vessels/details/9831907,2027-01-01,no: lead only,yes,
+Svitzer Chefchaouen (IACS: Yeni Terminal III),9831907,P458,IMO ship number,9831907,IACS class snapshot,,2027-01-01,yes,yes,
+Svitzer Figo,9621845,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/9621845,2027-01-01,no: lead only,yes,
+Svitzer Figo,9621845,P587,MMSI,375519000,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1926058,2027-01-01,yes,yes,
+Svitzer Figo,9621845,P587,MMSI,375519000,VesselFinder,https://www.vesselfinder.com/vessels/details/9621845,2027-01-01,no: lead only,,
+Svitzer Figo,9621845,P2317,call sign,J8B4401,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1926058,2027-01-01,yes,yes,
+Svitzer Figo,9621845,P2317,call sign,J8B4401,VesselFinder,https://www.vesselfinder.com/vessels/details/9621845,2027-01-01,no: lead only,,
+Svitzer Figo,9621845,P8047,country of registry,Saint Vincent and the Grenadines,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1926058,2027-01-01,yes,yes,
+Svitzer Figo,9621845,P8047,country of registry,Saint Vincent and the Grenadines,VesselFinder,https://www.vesselfinder.com/vessels/details/9621845,2027-01-01,no: lead only,,
+Svitzer Figo,9621845,P127,owned by,SVITZER ANGOLA SHIPOWNERS (BVI) LIMITED,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1926058,2027-01-01,yes,yes,
+Svitzer Figo,9621845,P1448,official name,SVITZER FIGO,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1926058,2027-01-01,yes,yes,
+Svitzer Figo,9621845,P1448,official name,SVITZER FIGO,VesselFinder,https://www.vesselfinder.com/vessels/details/9621845,2027-01-01,no: lead only,,
+Svitzer Figo,9621845,P571,inception,2011,VesselFinder,https://www.vesselfinder.com/vessels/details/9621845,2027-01-01,no: lead only,yes,
+Svitzer Figo,9621845,P1093,gross tonnage,36,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1926058,2027-01-01,yes,yes,
+Svitzer Figo,9621845,P1093,gross tonnage,36,VesselFinder,https://www.vesselfinder.com/vessels/details/9621845,2027-01-01,no: lead only,,
+Svitzer Figo,9621845,P2043,length (m),16.00,VesselFinder,https://www.vesselfinder.com/vessels/details/9621845,2027-01-01,no: lead only,yes,
+Svitzer Figo,9621845,P2261,beam (m),6.00,VesselFinder,https://www.vesselfinder.com/vessels/details/9621845,2027-01-01,no: lead only,yes,
+Svitzer Figo,9621845,P458,IMO ship number,9621845,VesselFinder,,2027-01-01,no: lead only,yes,
+Svitzer Juno,1122386,P31,instance of,tugboat,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2341624,2027-01-01,yes,yes,
+Svitzer Juno,1122386,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/1122386,2027-01-01,no: lead only,,
+Svitzer Juno,1122386,P587,MMSI,232069394,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2341624,2027-01-01,yes,yes,
+Svitzer Juno,1122386,P2317,call sign,MTZW5,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2341624,2027-01-01,yes,yes,
+Svitzer Juno,1122386,P8047,country of registry,United Kingdom,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2341624,2027-01-01,yes,yes,yes
+Svitzer Juno,1122386,P8047,country of registry,Saint Vincent and the Grenadines,VesselFinder,https://www.vesselfinder.com/vessels/details/1122386,2027-01-01,no: lead only,,yes
+Svitzer Juno,1122386,P1448,official name,SVITZER JUNO,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2341624,2027-01-01,yes,yes,
+Svitzer Juno,1122386,P1448,official name,SVITZER JUNO,VesselFinder,https://www.vesselfinder.com/vessels/details/1122386,2027-01-01,no: lead only,,
+Svitzer Juno,1122386,P571,inception,2026,VesselFinder,https://www.vesselfinder.com/vessels/details/1122386,2027-01-01,no: lead only,yes,
+Svitzer Juno,1122386,P1093,gross tonnage,177,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2341624,2027-01-01,yes,yes,yes
+Svitzer Juno,1122386,P1093,gross tonnage,266,VesselFinder,https://www.vesselfinder.com/vessels/details/1122386,2027-01-01,no: lead only,,yes
+Svitzer Juno,1122386,P458,IMO ship number,1122386,VesselFinder,,2027-01-01,no: lead only,yes,
+Svitzer Krilyon,9455636,P587,MMSI,273313760,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/827856,2027-01-01,yes,yes,
+Svitzer Krilyon,9455636,P2317,call sign,UFYK,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/827856,2027-01-01,yes,yes,
+Svitzer Krilyon,9455636,P8047,country of registry,Russian Federation,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/827856,2027-01-01,yes,yes,
+Svitzer Krilyon,9455636,P127,owned by,OOO SVITSER STT,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/827856,2027-01-01,yes,yes,
+Svitzer Krilyon,9455636,P1448,official name,SVITZER KRILYON,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/827856,2027-01-01,yes,yes,
+Svitzer Krilyon,9455636,P1093,gross tonnage,24,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/827856,2027-01-01,yes,yes,
+Svitzer Krilyon,9455636,P458,IMO ship number,9455636,VesselFinder,,2027-01-01,no: lead only,yes,
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P31,instance of,tugboat,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/553805,2027-01-01,yes,yes,
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/9619359,2027-01-01,no: lead only,,
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P587,MMSI,419000285,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/553805,2027-01-01,yes,yes,yes
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P587,MMSI,461000167,VesselFinder,https://www.vesselfinder.com/vessels/details/9619359,2027-01-01,no: lead only,,yes
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P2317,call sign,AVKZ,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/553805,2027-01-01,yes,yes,yes
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P2317,call sign,A4DF5,VesselFinder,https://www.vesselfinder.com/vessels/details/9619359,2027-01-01,no: lead only,,yes
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P8047,country of registry,India,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/553805,2027-01-01,yes,yes,yes
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P8047,country of registry,Oman,VesselFinder,https://www.vesselfinder.com/vessels/details/9619359,2027-01-01,no: lead only,,yes
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P127,owned by,"TAG OFFSHORE LIMITED, IG FLOOR, TOWER 1, KOHINOOR CITY, KURLA WEST, MUMBAI 400 070 - INDIA",ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/553805,2027-01-01,yes,yes,
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P1448,official name,Tag Laxmi,IACS class snapshot,https://iacs.org.uk/,2027-01-01,yes,yes,yes
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P1448,official name,TAG LAXMI,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/553805,2027-01-01,yes,,yes
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P1448,official name,SVITZER LULU,VesselFinder,https://www.vesselfinder.com/vessels/details/9619359,2027-01-01,no: lead only,,yes
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P571,inception,2011,VesselFinder,https://www.vesselfinder.com/vessels/details/9619359,2027-01-01,no: lead only,yes,
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P1093,gross tonnage,341,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/553805,2027-01-01,yes,yes,
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P1093,gross tonnage,341,VesselFinder,https://www.vesselfinder.com/vessels/details/9619359,2027-01-01,no: lead only,,
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P2043,length (m),30.00,VesselFinder,https://www.vesselfinder.com/vessels/details/9619359,2027-01-01,no: lead only,yes,
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P2261,beam (m),9.82,VesselFinder,https://www.vesselfinder.com/vessels/details/9619359,2027-01-01,no: lead only,yes,
+Svitzer Lulu (IACS: Tag Laxmi),9619359,P458,IMO ship number,9619359,IACS class snapshot,,2027-01-01,yes,yes,
+Svitzer Manama (IACS: Delicay Xvi),1057751,P31,instance of,tugboat,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1967129,2027-01-01,yes,yes,
+Svitzer Manama (IACS: Delicay Xvi),1057751,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/1057751,2027-01-01,no: lead only,,
+Svitzer Manama (IACS: Delicay Xvi),1057751,P587,MMSI,408201150,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1967129,2027-01-01,yes,yes,
+Svitzer Manama (IACS: Delicay Xvi),1057751,P587,MMSI,408201150,VesselFinder,https://www.vesselfinder.com/vessels/details/1057751,2027-01-01,no: lead only,,
+Svitzer Manama (IACS: Delicay Xvi),1057751,P2317,call sign,A9D3722,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1967129,2027-01-01,yes,yes,
+Svitzer Manama (IACS: Delicay Xvi),1057751,P2317,call sign,A9D3722,VesselFinder,https://www.vesselfinder.com/vessels/details/1057751,2027-01-01,no: lead only,,
+Svitzer Manama (IACS: Delicay Xvi),1057751,P8047,country of registry,Bahrain (Kingdom of),ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1967129,2027-01-01,yes,yes,yes
+Svitzer Manama (IACS: Delicay Xvi),1057751,P8047,country of registry,Bahrain,VesselFinder,https://www.vesselfinder.com/vessels/details/1057751,2027-01-01,no: lead only,,yes
+Svitzer Manama (IACS: Delicay Xvi),1057751,P127,owned by,"SVITZER BAHRAIN W.L.L, BLD: 107, RD: 13, HIDD 115, KINGDOM OF BAHRAIN",ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1967129,2027-01-01,yes,yes,
+Svitzer Manama (IACS: Delicay Xvi),1057751,P1448,official name,Delicay Xvi,IACS class snapshot,https://iacs.org.uk/,2027-01-01,yes,yes,yes
+Svitzer Manama (IACS: Delicay Xvi),1057751,P1448,official name,SVITZER MANAMA,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1967129,2027-01-01,yes,,yes
+Svitzer Manama (IACS: Delicay Xvi),1057751,P1448,official name,SVITZER MANAMA,VesselFinder,https://www.vesselfinder.com/vessels/details/1057751,2027-01-01,no: lead only,,yes
+Svitzer Manama (IACS: Delicay Xvi),1057751,P571,inception,2025,VesselFinder,https://www.vesselfinder.com/vessels/details/1057751,2027-01-01,no: lead only,yes,
+Svitzer Manama (IACS: Delicay Xvi),1057751,P1093,gross tonnage,337,VesselFinder,https://www.vesselfinder.com/vessels/details/1057751,2027-01-01,no: lead only,yes,
+Svitzer Manama (IACS: Delicay Xvi),1057751,P2043,length (m),23,VesselFinder,https://www.vesselfinder.com/vessels/details/1057751,2027-01-01,no: lead only,yes,
+Svitzer Manama (IACS: Delicay Xvi),1057751,P2261,beam (m),12,VesselFinder,https://www.vesselfinder.com/vessels/details/1057751,2027-01-01,no: lead only,yes,
+Svitzer Manama (IACS: Delicay Xvi),1057751,P458,IMO ship number,1057751,IACS class snapshot,,2027-01-01,yes,yes,
+Svitzer Moneron,9455624,P587,MMSI,273312760,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/827857,2027-01-01,yes,yes,
+Svitzer Moneron,9455624,P2317,call sign,UFDV,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/827857,2027-01-01,yes,yes,
+Svitzer Moneron,9455624,P8047,country of registry,Russian Federation,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/827857,2027-01-01,yes,yes,
+Svitzer Moneron,9455624,P127,owned by,OOO SVITSER STT,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/827857,2027-01-01,yes,yes,
+Svitzer Moneron,9455624,P1448,official name,SVITZER MONERON,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/827857,2027-01-01,yes,yes,
+Svitzer Moneron,9455624,P1093,gross tonnage,24,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/827857,2027-01-01,yes,yes,
+Svitzer Moneron,9455624,P458,IMO ship number,9455624,VesselFinder,,2027-01-01,no: lead only,yes,
+Svitzer Pululu,9621857,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/9621857,2027-01-01,no: lead only,yes,
+Svitzer Pululu,9621857,P587,MMSI,377156000,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1926059,2027-01-01,yes,yes,
+Svitzer Pululu,9621857,P587,MMSI,377156000,VesselFinder,https://www.vesselfinder.com/vessels/details/9621857,2027-01-01,no: lead only,,
+Svitzer Pululu,9621857,P2317,call sign,J8B4403,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1926059,2027-01-01,yes,yes,
+Svitzer Pululu,9621857,P2317,call sign,J8B4403,VesselFinder,https://www.vesselfinder.com/vessels/details/9621857,2027-01-01,no: lead only,,
+Svitzer Pululu,9621857,P8047,country of registry,Saint Vincent and the Grenadines,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1926059,2027-01-01,yes,yes,
+Svitzer Pululu,9621857,P8047,country of registry,Saint Vincent and the Grenadines,VesselFinder,https://www.vesselfinder.com/vessels/details/9621857,2027-01-01,no: lead only,,
+Svitzer Pululu,9621857,P127,owned by,SVITZER ANGOLA SHIPOWNERS (BVI) LIMITED,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1926059,2027-01-01,yes,yes,
+Svitzer Pululu,9621857,P1448,official name,SVITZER PULULU,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1926059,2027-01-01,yes,yes,
+Svitzer Pululu,9621857,P1448,official name,SVITZER PULULU,VesselFinder,https://www.vesselfinder.com/vessels/details/9621857,2027-01-01,no: lead only,,
+Svitzer Pululu,9621857,P571,inception,2011,VesselFinder,https://www.vesselfinder.com/vessels/details/9621857,2027-01-01,no: lead only,yes,
+Svitzer Pululu,9621857,P1093,gross tonnage,36,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1926059,2027-01-01,yes,yes,
+Svitzer Pululu,9621857,P1093,gross tonnage,36,VesselFinder,https://www.vesselfinder.com/vessels/details/9621857,2027-01-01,no: lead only,,
+Svitzer Pululu,9621857,P2043,length (m),16.56,VesselFinder,https://www.vesselfinder.com/vessels/details/9621857,2027-01-01,no: lead only,yes,
+Svitzer Pululu,9621857,P2261,beam (m),5.50,VesselFinder,https://www.vesselfinder.com/vessels/details/9621857,2027-01-01,no: lead only,yes,
+Svitzer Pululu,9621857,P458,IMO ship number,9621857,VesselFinder,,2027-01-01,no: lead only,yes,
+Svitzer Resolve,1112159,P31,instance of,tugboat,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2226513,2027-01-01,yes,yes,
+Svitzer Resolve,1112159,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/1112159,2027-01-01,no: lead only,,
+Svitzer Resolve,1112159,P587,MMSI,232068668,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2226513,2027-01-01,yes,yes,
+Svitzer Resolve,1112159,P587,MMSI,232068668,VesselFinder,https://www.vesselfinder.com/vessels/details/1112159,2027-01-01,no: lead only,,
+Svitzer Resolve,1112159,P2317,call sign,MTWI9,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2226513,2027-01-01,yes,yes,
+Svitzer Resolve,1112159,P2317,call sign,MTWI9,VesselFinder,https://www.vesselfinder.com/vessels/details/1112159,2027-01-01,no: lead only,,
+Svitzer Resolve,1112159,P8047,country of registry,United Kingdom,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2226513,2027-01-01,yes,yes,
+Svitzer Resolve,1112159,P8047,country of registry,United Kingdom,VesselFinder,https://www.vesselfinder.com/vessels/details/1112159,2027-01-01,no: lead only,,
+Svitzer Resolve,1112159,P1448,official name,SVITZER RESOLVE,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2226513,2027-01-01,yes,yes,
+Svitzer Resolve,1112159,P1448,official name,SVITZER RESOLVE,VesselFinder,https://www.vesselfinder.com/vessels/details/1112159,2027-01-01,no: lead only,,
+Svitzer Resolve,1112159,P571,inception,2026,VesselFinder,https://www.vesselfinder.com/vessels/details/1112159,2027-01-01,no: lead only,yes,
+Svitzer Resolve,1112159,P1093,gross tonnage,490,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2226513,2027-01-01,yes,yes,
+Svitzer Resolve,1112159,P1093,gross tonnage,490,VesselFinder,https://www.vesselfinder.com/vessels/details/1112159,2027-01-01,no: lead only,,
+Svitzer Resolve,1112159,P2043,length (m),29,VesselFinder,https://www.vesselfinder.com/vessels/details/1112159,2027-01-01,no: lead only,yes,
+Svitzer Resolve,1112159,P2261,beam (m),13,VesselFinder,https://www.vesselfinder.com/vessels/details/1112159,2027-01-01,no: lead only,yes,
+Svitzer Resolve,1112159,P458,IMO ship number,1112159,VesselFinder,,2027-01-01,no: lead only,yes,
+Svitzer Sohal,9758947,P587,MMSI,461000179,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2074990,2027-01-01,yes,yes,
+Svitzer Sohal,9758947,P587,MMSI,461000179,VesselFinder,https://www.vesselfinder.com/vessels/details/9758947,2027-01-01,no: lead only,,
+Svitzer Sohal,9758947,P2317,call sign,A4DG6,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2074990,2027-01-01,yes,yes,
+Svitzer Sohal,9758947,P2317,call sign,A4DG6,VesselFinder,https://www.vesselfinder.com/vessels/details/9758947,2027-01-01,no: lead only,,
+Svitzer Sohal,9758947,P8047,country of registry,Oman (Sultanate of),ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2074990,2027-01-01,yes,yes,
+Svitzer Sohal,9758947,P1448,official name,SVITZER SOHAL,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/2074990,2027-01-01,yes,yes,
+Svitzer Sohal,9758947,P2043,length (m),19,VesselFinder,https://www.vesselfinder.com/vessels/details/9758947,2027-01-01,no: lead only,yes,
+Svitzer Sohal,9758947,P2261,beam (m),5,VesselFinder,https://www.vesselfinder.com/vessels/details/9758947,2027-01-01,no: lead only,yes,
+Svitzer Sohal,9758947,P458,IMO ship number,9758947,VesselFinder,,2027-01-01,no: lead only,yes,
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/9831880,2027-01-01,no: lead only,yes,
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P587,MMSI,242783300,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236984,2027-01-01,yes,yes,
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P587,MMSI,242783300,VesselFinder,https://www.vesselfinder.com/vessels/details/9831880,2027-01-01,no: lead only,,
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P2317,call sign,CNA5368,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236984,2027-01-01,yes,yes,
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P2317,call sign,CNA5368,VesselFinder,https://www.vesselfinder.com/vessels/details/9831880,2027-01-01,no: lead only,,
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P8047,country of registry,Morocco (Kingdom of),ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236984,2027-01-01,yes,yes,yes
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P8047,country of registry,Morocco,VesselFinder,https://www.vesselfinder.com/vessels/details/9831880,2027-01-01,no: lead only,,yes
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P127,owned by,SVITZER TANGER MED,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236984,2027-01-01,yes,yes,
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P1448,official name,Yeni Terminal,IACS class snapshot,https://iacs.org.uk/,2027-01-01,yes,yes,yes
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P1448,official name,SVITZER TANGER,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236984,2027-01-01,yes,,yes
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P1448,official name,SVITZER TANGER,VesselFinder,https://www.vesselfinder.com/vessels/details/9831880,2027-01-01,no: lead only,,yes
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P571,inception,2018,VesselFinder,https://www.vesselfinder.com/vessels/details/9831880,2027-01-01,no: lead only,yes,
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P1093,gross tonnage,495,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236984,2027-01-01,yes,yes,yes
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P1093,gross tonnage,499,VesselFinder,https://www.vesselfinder.com/vessels/details/9831880,2027-01-01,no: lead only,,yes
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P2043,length (m),29.40,VesselFinder,https://www.vesselfinder.com/vessels/details/9831880,2027-01-01,no: lead only,yes,
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P2261,beam (m),13.30,VesselFinder,https://www.vesselfinder.com/vessels/details/9831880,2027-01-01,no: lead only,yes,
+Svitzer Tanger (IACS: Yeni Terminal),9831880,P458,IMO ship number,9831880,IACS class snapshot,,2027-01-01,yes,yes,
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/9831892,2027-01-01,no: lead only,yes,
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P587,MMSI,242782300,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236985,2027-01-01,yes,yes,
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P587,MMSI,242782300,VesselFinder,https://www.vesselfinder.com/vessels/details/9831892,2027-01-01,no: lead only,,
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P2317,call sign,CNA5367,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236985,2027-01-01,yes,yes,
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P2317,call sign,CNA5367,VesselFinder,https://www.vesselfinder.com/vessels/details/9831892,2027-01-01,no: lead only,,
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P8047,country of registry,Morocco (Kingdom of),ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236985,2027-01-01,yes,yes,yes
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P8047,country of registry,Morocco,VesselFinder,https://www.vesselfinder.com/vessels/details/9831892,2027-01-01,no: lead only,,yes
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P127,owned by,SVITZER TANGER MED,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236985,2027-01-01,yes,yes,
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P1448,official name,Yeni Terminal II,IACS class snapshot,https://iacs.org.uk/,2027-01-01,yes,yes,yes
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P1448,official name,SVITZER TETOUAN,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236985,2027-01-01,yes,,yes
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P1448,official name,SVITZER TETOUAN,VesselFinder,https://www.vesselfinder.com/vessels/details/9831892,2027-01-01,no: lead only,,yes
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P571,inception,2018,VesselFinder,https://www.vesselfinder.com/vessels/details/9831892,2027-01-01,no: lead only,yes,
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P1093,gross tonnage,495,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1236985,2027-01-01,yes,yes,
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P1093,gross tonnage,495,VesselFinder,https://www.vesselfinder.com/vessels/details/9831892,2027-01-01,no: lead only,,
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P2043,length (m),29.40,VesselFinder,https://www.vesselfinder.com/vessels/details/9831892,2027-01-01,no: lead only,yes,
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P2261,beam (m),13.30,VesselFinder,https://www.vesselfinder.com/vessels/details/9831892,2027-01-01,no: lead only,yes,
+Svitzer Tetouan (IACS: Yeni Terminal II),9831892,P458,IMO ship number,9831892,IACS class snapshot,,2027-01-01,yes,yes,
+Svitzer Tyne (IACS: Bogacay III),9714111,P31,instance of,tugboat,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1051919,2027-01-01,yes,yes,
+Svitzer Tyne (IACS: Bogacay III),9714111,P31,instance of,tugboat,VesselFinder,https://www.vesselfinder.com/vessels/details/9714111,2027-01-01,no: lead only,,
+Svitzer Tyne (IACS: Bogacay III),9714111,P587,MMSI,235108271,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1051919,2027-01-01,yes,yes,
+Svitzer Tyne (IACS: Bogacay III),9714111,P587,MMSI,235108271,VesselFinder,https://www.vesselfinder.com/vessels/details/9714111,2027-01-01,no: lead only,,
+Svitzer Tyne (IACS: Bogacay III),9714111,P2317,call sign,2IBF3,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1051919,2027-01-01,yes,yes,
+Svitzer Tyne (IACS: Bogacay III),9714111,P2317,call sign,2IBF3,VesselFinder,https://www.vesselfinder.com/vessels/details/9714111,2027-01-01,no: lead only,,
+Svitzer Tyne (IACS: Bogacay III),9714111,P8047,country of registry,United Kingdom,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1051919,2027-01-01,yes,yes,
+Svitzer Tyne (IACS: Bogacay III),9714111,P8047,country of registry,United Kingdom,VesselFinder,https://www.vesselfinder.com/vessels/details/9714111,2027-01-01,no: lead only,,
+Svitzer Tyne (IACS: Bogacay III),9714111,P1448,official name,Bogacay III,IACS class snapshot,https://iacs.org.uk/,2027-01-01,yes,yes,yes
+Svitzer Tyne (IACS: Bogacay III),9714111,P1448,official name,SVITZER TYNE,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1051919,2027-01-01,yes,,yes
+Svitzer Tyne (IACS: Bogacay III),9714111,P1448,official name,SVITZER TYNE,VesselFinder,https://www.vesselfinder.com/vessels/details/9714111,2027-01-01,no: lead only,,yes
+Svitzer Tyne (IACS: Bogacay III),9714111,P571,inception,2014,VesselFinder,https://www.vesselfinder.com/vessels/details/9714111,2027-01-01,no: lead only,yes,
+Svitzer Tyne (IACS: Bogacay III),9714111,P1093,gross tonnage,290,ITU MARS,https://mmsapp.itu.int/mmsapp/shipstation/one/1051919,2027-01-01,yes,yes,
+Svitzer Tyne (IACS: Bogacay III),9714111,P1093,gross tonnage,290,VesselFinder,https://www.vesselfinder.com/vessels/details/9714111,2027-01-01,no: lead only,,
+Svitzer Tyne (IACS: Bogacay III),9714111,P2043,length (m),24.40,VesselFinder,https://www.vesselfinder.com/vessels/details/9714111,2027-01-01,no: lead only,yes,
+Svitzer Tyne (IACS: Bogacay III),9714111,P2261,beam (m),11.25,VesselFinder,https://www.vesselfinder.com/vessels/details/9714111,2027-01-01,no: lead only,yes,
+Svitzer Tyne (IACS: Bogacay III),9714111,P458,IMO ship number,9714111,IACS class snapshot,,2027-01-01,yes,yes,
