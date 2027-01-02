@@ -1,0 +1,28 @@
+CREATE
+LAST|Len|"Svitzer Hellas Maritime Company"
+LAST|Den|"Greek towage company, subsidiary of Svitzer"
+LAST|Aen|"Svitzer Hellas Maritime Co"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"69"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Hellas Maritime Company"|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"69"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q41|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"69"|S813|+2027-01-02T00:00:00Z/11
+LAST|P159|Q190847|P6375|en:"1 Komninon Str., 68100 Alexandroupolis, Greece"|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"69"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Marine Limited"
+LAST|Den|"British towage company, subsidiary of Svitzer"
+LAST|Aen|"Svitzer Marine Ltd"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"26"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Marine Limited"|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"26"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q145|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"26"|S813|+2027-01-02T00:00:00Z/11
+LAST|P159|Q171866|P6375|en:"Tees Wharf, Dockside Road, Middlesbrough, Cleveland TS3 6AB, UK"|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"26"|S813|+2027-01-02T00:00:00Z/11
+CREATE
+LAST|Len|"Svitzer Euromed B.V."
+LAST|Den|"Dutch towage company, subsidiary of Svitzer"
+LAST|Aen|"Svitzer Euromed BV"
+LAST|P31|Q4830453|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"67"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1448|en:"Svitzer Euromed B.V."|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"67"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P749|Q10686364|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11
+LAST|P17|Q55|S854|"https://svitzer.com/wp-content/uploads/2025/07/Svitzer-Group-AS-Annual-Report-2024.pdf"|S1476|en:"Svitzer Group A/S Annual Report 2024"|S304|"172"|S813|+2027-01-02T00:00:00Z/11|!S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"67"|S813|+2027-01-02T00:00:00Z/11
+LAST|P159|Q282461|P6375|en:"Monnickendamkade 19D-E, IJmuiden, Netherlands"|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"67"|S813|+2027-01-02T00:00:00Z/11
+LAST|P1454|Q17375963|S854|"https://svitzer.com/wp-content/uploads/2026/03/01-Tariff-Sheet-2026-PowerPoint-v0.1-1.pdf"|S1476|en:"Svitzer tariffs 2026"|S304|"67"|S813|+2027-01-02T00:00:00Z/11
