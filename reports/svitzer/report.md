@@ -611,6 +611,322 @@ No page for the IMO number.
 |---|---|---|
 | Svitzer Pontoon | 9841720 | [open](https://www.vesselfinder.com/vessels/details/9841720) |
 
+### GISIS (297 ships)
+
+IMO GISIS Ship and Company Particulars needs a free public login, so each page has to be opened by hand. It gives the name, flag history, call sign, MMSI, status, type, build date, gross tonnage and registered owner, with effective dates.
+
+Ships whose Wikidata item lacks something GISIS holds, sorted by how many of these it may fill: MMSI, call sign, flag, official name, owner, gross tonnage and build date. Ships without an IMO number cannot be looked up by this link.
+
+| Can fill | Ships |
+|---|---|
+| 7 | 10 |
+| 6 | 12 |
+| 5 | 50 |
+| 4 | 56 |
+| 3 | 32 |
+| 2 | 30 |
+| 1 | 107 |
+
+| Can fill | Name | IMO | Properties | Link |
+|---|---|---|---|---|
+| 7 | Imo 8420945 | 8420945 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8420945) |
+| 7 | Pb Plenty | 9530498 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9530498) |
+| 7 | Svitzer Geo | 9602459 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9602459) (sample received) |
+| 7 | Svitzer Heron | 9578581 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9578581) |
+| 7 | Svitzer Jubilee | 9963920 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963920) |
+| 7 | Svitzer Melton | 9127344 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9127344) |
+| 7 | Svitzer Otway | 9679828 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9679828) |
+| 7 | Svitzer Redhead | 9848182 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9848182) |
+| 7 | Svitzer Vestri | 9898905 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9898905) |
+| 7 | Tancred | 9654127 | MMSI, call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9654127) |
+| 6 | Svitzer Alma | 9141144 | MMSI, call sign, flag, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9141144) |
+| 6 | Svitzer Edda | 9898929 | MMSI, call sign, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9898929) |
+| 6 | Svitzer Embla | 9898917 | MMSI, call sign, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9898917) |
+| 6 | Svitzer Gaia | 9602447 | MMSI, call sign, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9602447) |
+| 6 | Svitzer Heimdal | 9788174 | MMSI, call sign, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9788174) |
+| 6 | Svitzer Idun | 9367487 | MMSI, call sign, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9367487) |
+| 6 | Svitzer Ingrid | 1037311 | MMSI, call sign, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1037311) |
+| 6 | Svitzer Montreal | 9295658 | call sign, flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9295658) |
+| 6 | Svitzer Muiden | 9292888 | MMSI, call sign, flag, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9292888) |
+| 6 | Svitzer Newton | 9819246 | MMSI, call sign, flag, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9819246) |
+| 6 | Svitzer Pontoon | 9841720 | MMSI, call sign, flag, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9841720) |
+| 6 | Svitzer Vidar | 9319181 | MMSI, call sign, flag, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9319181) |
+| 5 | Bjorn | 9008665 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9008665) |
+| 5 | Cooma | 8222082 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8222082) |
+| 5 | Dsg Titan | 9547855 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9547855) |
+| 5 | FFS Achilles | 8224523 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8224523) |
+| 5 | Fortitude | 9001693 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9001693) |
+| 5 | Fugro Meridian | 8101331 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8101331) |
+| 5 | Imo 8919178 | 8919178 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8919178) |
+| 5 | Lady Sarah | 8919192 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8919192) |
+| 5 | Mercia | 8914685 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8914685) |
+| 5 | Ocean Raynald T. | 9533048 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9533048) |
+| 5 | Pb Murray | 9389796 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9389796) |
+| 5 | Portugs Leixoes | 8000848 | MMSI, call sign, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8000848) |
+| 5 | Rooke | 8003644 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8003644) |
+| 5 | Simson | 9054365 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9054365) |
+| 5 | Svitzer Albatross | 9554315 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9554315) |
+| 5 | Svitzer Anglia | 8415146 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8415146) |
+| 5 | Svitzer Bentley | 9127356 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9127356) |
+| 5 | Svitzer Bidston | 9286695 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9286695) |
+| 5 | Svitzer Bison | 8982163 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8982163) |
+| 5 | Svitzer Bootle | 9286683 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9286683) |
+| 5 | Svitzer Boxer | 9577989 | call sign, flag, official name, owner, gross tonnage | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9577989) |
+| 5 | Svitzer Brunel | 9273753 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9273753) |
+| 5 | Svitzer Denise | 9819624 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9819624) |
+| 5 | Svitzer Dilmun | 9736274 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9736274) |
+| 5 | Svitzer Eleanor | 9820623 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9820623) |
+| 5 | Svitzer Elias D. | 9840946 | flag, official name, owner, gross tonnage, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9840946) |
+| 5 | Svitzer Eston | 9701968 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9701968) |
+| 5 | Svitzer Ginga | 9373682 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9373682) |
+| 5 | Svitzer Intrepid | 9342334 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9342334) |
+| 5 | Svitzer Karak | 9396919 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396919) |
+| 5 | Svitzer Kent | 9695602 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9695602) |
+| 5 | Svitzer Larrakia | 9373670 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9373670) |
+| 5 | Svitzer Maltby | 9324784 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9324784) |
+| 5 | Svitzer Mercurius | 9695523 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9695523) |
+| 5 | Svitzer Meringa | 9357834 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9357834) |
+| 5 | Svitzer Mjolner | 9292864 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9292864) |
+| 5 | Svitzer Muharraq | 9370886 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9370886) |
+| 5 | Svitzer Ran | 9760847 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9760847) |
+| 5 | Svitzer Shotley | 9366873 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9366873) |
+| 5 | Svitzer Sun | 9460693 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9460693) |
+| 5 | Svitzer Sussex | 9019470 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9019470) |
+| 5 | Svitzer Sword | 8104292 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8104292) |
+| 5 | Svitzer Thames | 9795804 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9795804) |
+| 5 | Svitzer Titan | 9780055 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780055) |
+| 5 | Svitzer Trident | 9769398 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9769398) |
+| 5 | Svitzer Trym | 9548354 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9548354) |
+| 5 | Svitzer Tylos | 9736262 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9736262) |
+| 5 | Svitzer Vale | 9831921 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9831921) |
+| 5 | Svitzer Waterston | 9440746 | MMSI, call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9440746) |
+| 5 | Telstar | 9796066 | MMSI, flag, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9796066) |
+| 4 | Beltana | 9185633 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9185633) |
+| 4 | BOA Odin | 9557927 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9557927) |
+| 4 | Bullara | 9185621 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9185621) |
+| 4 | Bunbury | 9185607 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9185607) |
+| 4 | Burra | 9185657 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9185657) |
+| 4 | Clontarf | 9185645 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9185645) |
+| 4 | Portugs Lisboa | 8117495 | MMSI, call sign, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8117495) |
+| 4 | Portugs Viana | 8117483 | MMSI, call sign, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8117483) |
+| 4 | Svezia | 8521141 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8521141) |
+| 4 | Svitzer Bedford | 9334090 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9334090) |
+| 4 | Svitzer Beta | 9592410 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9592410) |
+| 4 | Svitzer Bondi | 9735086 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9735086) |
+| 4 | Svitzer Boodie | 9673953 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9673953) |
+| 4 | Svitzer Canete | 9542300 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9542300) |
+| 4 | Svitzer Cecilia | 8919207 | MMSI, flag, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8919207) |
+| 4 | Svitzer Chincha | 9412402 | MMSI, call sign, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9412402) |
+| 4 | Svitzer Dugong | 9673965 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9673965) |
+| 4 | Svitzer Echo | 9592513 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9592513) |
+| 4 | Svitzer Euro | 9673941 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9673941) |
+| 4 | Svitzer Fiona | 9526368 | flag, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9526368) |
+| 4 | Svitzer Flinders | 9783095 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9783095) |
+| 4 | Svitzer Foxtrot | 9592525 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9592525) |
+| 4 | Svitzer Harrier | 9554327 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9554327) |
+| 4 | Svitzer Josephine | 8919219 | call sign, flag, official name, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8919219) |
+| 4 | Svitzer Korsakov | 9389590 | MMSI, call sign, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9389590) |
+| 4 | Svitzer London | 9695511 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9695511) |
+| 4 | Svitzer Macquarie | 9581631 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9581631) |
+| 4 | Svitzer Madeira | 9292905 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9292905) |
+| 4 | Svitzer Maitland | 9324796 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9324796) |
+| 4 | Svitzer Melchorita | 9542324 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9542324) |
+| 4 | Svitzer Milford | 9292876 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9292876) |
+| 4 | Svitzer Naiad | 9581629 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9581629) |
+| 4 | Svitzer Nana | 9581643 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9581643) |
+| 4 | Svitzer Nereid | 9581617 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9581617) |
+| 4 | Svitzer Padrao | 9581590 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9581590) |
+| 4 | Svitzer Palmerston | 9803857 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9803857) |
+| 4 | Svitzer Perentie | 9673977 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9673977) |
+| 4 | Svitzer Pinda | 9581605 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9581605) |
+| 4 | Svitzer Pisco | 9542312 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9542312) |
+| 4 | Svitzer Redbridge | 9116888 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9116888) |
+| 4 | Svitzer Rota | 9760859 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9760859) |
+| 4 | Svitzer Sahwa | 9765237 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9765237) |
+| 4 | Svitzer Soyo | 9581588 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9581588) |
+| 4 | Svitzer Stockton | 9581655 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9581655) |
+| 4 | Svitzer Stokes | 9803845 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9803845) |
+| 4 | Svitzer Surrey | 9019468 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9019468) |
+| 4 | Svitzer Tempest | 9793076 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9793076) |
+| 4 | Svitzer Thor | 9548366 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9548366) |
+| 4 | Svitzer Tyr | 9548342 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9548342) |
+| 4 | Svitzer Valand | 9157997 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157997) |
+| 4 | Svitzer Venture | 9650107 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9650107) |
+| 4 | Svitzer Venus | 9681053 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9681053) |
+| 4 | Svitzer Vision | 9650092 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9650092) |
+| 4 | Svitzer Zaire | 9581576 | call sign, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9581576) |
+| 4 | Tusker | 8116453 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8116453) |
+| 4 | Walan | 8510893 | MMSI, official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8510893) |
+| 3 | Apex | 9408035 | MMSI, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9408035) |
+| 3 | Cannis | 8102141 | MMSI, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8102141) |
+| 3 | Dy Pentagon | 9385283 | MMSI, call sign, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9385283) |
+| 3 | Lomax | 9657832 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9657832) |
+| 3 | Phenix | 9408023 | MMSI, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9408023) |
+| 3 | Portugs Cascais | 8113657 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8113657) |
+| 3 | Sanmar Terminal Xv | 9788124 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9788124) |
+| 3 | Svitzer Al Safliya | 9380116 | flag, official name, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9380116) |
+| 3 | Svitzer Amazonas | 9409974 | MMSI, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9409974) |
+| 3 | Svitzer Amstel | 9771133 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9771133) |
+| 3 | Svitzer Angola | 9581564 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9581564) |
+| 3 | Svitzer Bargate | 9701970 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9701970) |
+| 3 | Svitzer Deben | 9695585 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9695585) |
+| 3 | Svitzer Eagle | 9431070 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9431070) |
+| 3 | Svitzer Falcon | 9431082 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9431082) |
+| 3 | Svitzer Glenrock | 9795866 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9795866) |
+| 3 | Svitzer Haven | 9440760 | MMSI, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9440760) |
+| 3 | Svitzer Hawk | 9431068 | MMSI, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9431068) |
+| 3 | Svitzer Hymer | 9495375 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9495375) |
+| 3 | Svitzer Kilroom | 9440904 | MMSI, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9440904) |
+| 3 | Svitzer Maria Darian | 9727742 | MMSI, call sign, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9727742) |
+| 3 | Svitzer Marken | 9292890 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9292890) |
+| 3 | Svitzer Marloo | 9391737 | MMSI, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9391737) |
+| 3 | Svitzer Mars | 9292852 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9292852) |
+| 3 | Svitzer Musselwick | 9412385 | MMSI, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9412385) |
+| 3 | Svitzer Oden | 9342451 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9342451) |
+| 3 | Svitzer Portimao | 9554339 | flag, official name, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9554339) |
+| 3 | Svitzer Rivas | 9931434 | flag, official name, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9931434) |
+| 3 | Svitzer Stanlow | 9352793 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9352793) |
+| 3 | Svitzer Watwick | 9412397 | MMSI, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9412397) |
+| 3 | Tingari | 9185619 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9185619) |
+| 3 | Vb Sirius | 9317901 | official name, owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9317901) |
+| 2 | Casa Chail | 9380130 | official name, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9380130) |
+| 2 | Elwing | 9553919 | flag, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9553919) |
+| 2 | Lyboussakis Leon | 8312007 | owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8312007) |
+| 2 | Sl Murrumbidgee | 9530503 | official name, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9530503) |
+| 2 | Statia Express | 9417971 | owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9417971) |
+| 2 | Statia Glory | 9417995 | owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9417995) |
+| 2 | Statia Reliant | 9417983 | owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9417983) |
+| 2 | Statia Sunrise | 9418004 | owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9418004) |
+| 2 | Svitzer Abaco | 9949338 | flag, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9949338) |
+| 2 | Svitzer Caldey | 9440887 | owner, gross tonnage | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9440887) |
+| 2 | Svitzer Catuan I | 9788253 | MMSI, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9788253) |
+| 2 | Svitzer Cestos | 9334650 | flag, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9334650) |
+| 2 | Svitzer Funchal | 8714255 | owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8714255) |
+| 2 | Svitzer Gelliswick | 9412373 | owner, gross tonnage | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9412373) |
+| 2 | Svitzer Grand Bahama | 9359430 | flag, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9359430) |
+| 2 | Svitzer Karsada | 9944120 | call sign, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9944120) |
+| 2 | Svitzer Kathleen | 8919180 | official name, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8919180) |
+| 2 | Svitzer Lindsway | 9440758 | owner, gross tonnage | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9440758) |
+| 2 | Svitzer Lofa | 9324526 | flag, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9324526) |
+| 2 | Svitzer Lyndhurst | 9129495 | owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9129495) |
+| 2 | Svitzer Moira | 9185229 | official name, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9185229) |
+| 2 | Svitzer Monte Cristi | 9788241 | flag, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9788241) |
+| 2 | Svitzer Ramsey | 9440899 | owner, gross tonnage | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9440899) |
+| 2 | Svitzer Sky | 9460708 | call sign, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9460708) |
+| 2 | Svitzer Taurus | 9960409 | official name, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9960409) |
+| 2 | Svitzer Victory | 9193020 | owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9193020) |
+| 2 | Svitzer Warden | 9366859 | owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9366859) |
+| 2 | Triton | 9451537 | owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9451537) |
+| 2 | Victoria | 7321659 | owner, build date | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7321659) |
+| 2 | Waree | 9553921 | flag, owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9553921) |
+| 1 | Baraka 6 | 9380128 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9380128) |
+| 1 | Barunga | 9277606 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9277606) |
+| 1 | Mataranka | 9366914 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9366914) |
+| 1 | Megalochari Vii | 9354985 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9354985) |
+| 1 | Pb Darling | 9389801 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9389801) |
+| 1 | Riverwijs Emma | 9600205 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9600205) |
+| 1 | Sl Daintree | 9530474 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9530474) |
+| 1 | Sl Endeavour | 9530486 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9530486) |
+| 1 | Sprightly | 9654139 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9654139) |
+| 1 | Svitzer Abrolhos | 9881275 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9881275) |
+| 1 | Svitzer Adira | 9788112 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9788112) |
+| 1 | Svitzer Aplaya | 9944106 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9944106) |
+| 1 | Svitzer Atanásio | 9956240 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9956240) |
+| 1 | Svitzer Barracuda | 9627198 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9627198) |
+| 1 | Svitzer Barrington | 1022627 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1022627) |
+| 1 | Svitzer Bass | 9783100 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9783100) |
+| 1 | Svitzer Beata | 9760835 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9760835) |
+| 1 | Svitzer Bilby | 9965150 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9965150) |
+| 1 | Svitzer Bolbok | 9950155 | call sign | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9950155) |
+| 1 | Svitzer Bristol | 9280005 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280005) |
+| 1 | Svitzer Castle | 9316397 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9316397) |
+| 1 | Svitzer Chemul | 9324409 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9324409) |
+| 1 | Svitzer Chittagong | 9843493 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9843493) |
+| 1 | Svitzer Colmslie | 9366885 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9366885) |
+| 1 | Svitzer Damka | 9300738 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9300738) |
+| 1 | Svitzer Delta | 9314337 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9314337) |
+| 1 | Svitzer Dhaka | 9820556 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9820556) |
+| 1 | Svitzer Dorado | 9965162 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9965162) |
+| 1 | Svitzer Dragon | 9965174 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9965174) |
+| 1 | Svitzer Dugite | 9768411 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9768411) |
+| 1 | Svitzer Eduardo | 9840960 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9840960) |
+| 1 | Svitzer Edwina | 8806981 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8806981) |
+| 1 | Svitzer Elbeheira | 9314325 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9314325) |
+| 1 | Svitzer Elizabeth | 9965136 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9965136) |
+| 1 | Svitzer Ellerby | 9185231 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9185231) |
+| 1 | Svitzer Endeavour | 9355006 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9355006) |
+| 1 | Svitzer Eureka | 9783083 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9783083) |
+| 1 | Svitzer Ferriby | 9277618 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9277618) |
+| 1 | Svitzer Freeport | 9681027 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9681027) |
+| 1 | Svitzer Ganges | 9756468 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9756468) |
+| 1 | Svitzer Genaro | 9819636 | MMSI | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9819636) |
+| 1 | Svitzer Gwardar | 9768435 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9768435) |
+| 1 | Svitzer Harty | 9366861 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9366861) |
+| 1 | Svitzer Honour | 9517836 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9517836) |
+| 1 | Svitzer Idku | 9314301 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9314301) |
+| 1 | Svitzer Isabela | 9945370 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9945370) |
+| 1 | Svitzer Jamil Darian | 9787869 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9787869) |
+| 1 | Svitzer Kadala | 9768409 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9768409) |
+| 1 | Svitzer Karoline | 9526356 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9526356) |
+| 1 | Svitzer Khulna | 9820568 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9820568) |
+| 1 | Svitzer Kiama | 9371737 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9371737) |
+| 1 | Svitzer Kingfisher | 9965186 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9965186) |
+| 1 | Svitzer Koombana | 9905461 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9905461) |
+| 1 | Svitzer Laura | 9234147 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9234147) |
+| 1 | Svitzer Lynx | 9578555 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9578555) |
+| 1 | Svitzer Madeleine | 9127368 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9127368) |
+| 1 | Svitzer Maimon | 9760823 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9760823) |
+| 1 | Svitzer Manzanillo | 1097751 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1097751) |
+| 1 | Svitzer Maria | 9526370 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9526370) |
+| 1 | Svitzer Marlston | 9920473 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9920473) |
+| 1 | Svitzer Maryon | 9526344 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9526344) |
+| 1 | Svitzer Marysville | 9540443 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9540443) |
+| 1 | Svitzer Monarch | 9756470 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9756470) |
+| 1 | Svitzer Monte K.T. | 9956252 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9956252) |
+| 1 | Svitzer Mora | 9300740 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9300740) |
+| 1 | Svitzer Mulga | 9768423 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9768423) |
+| 1 | Svitzer Myall | 9317896 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9317896) |
+| 1 | Svitzer Newstead | 9366897 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9366897) |
+| 1 | Svitzer Nobbys | 1022639 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1022639) |
+| 1 | Svitzer North | 9881263 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9881263) |
+| 1 | Svitzer Olivia | 8806979 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8806979) |
+| 1 | Svitzer Oryx | 9554341 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9554341) |
+| 1 | Svitzer Ouezzane | 1093872 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1093872) |
+| 1 | Svitzer Pacuare | 9788148 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9788148) |
+| 1 | Svitzer Pella | 9396907 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396907) |
+| 1 | Svitzer Port Said 1 | 9858125 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9858125) |
+| 1 | Svitzer Port Said 2 | 9858137 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9858137) |
+| 1 | Svitzer Port Said 3 | 9930703 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9930703) |
+| 1 | Svitzer Rangpur | 9820570 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9820570) |
+| 1 | Svitzer Rasheed | 9314313 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9314313) |
+| 1 | Svitzer Reventazon | 9788150 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9788150) |
+| 1 | Svitzer Roberto M. | 9840934 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9840934) |
+| 1 | Svitzer Rocha Pedro | 9997402 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9997402) |
+| 1 | Svitzer Rowley | 9965198 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9965198) |
+| 1 | Svitzer Ruby | 9851000 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9851000) |
+| 1 | Svitzer Saham | 9873539 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9873539) |
+| 1 | Svitzer Santa Clara | 9944118 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9944118) |
+| 1 | Svitzer Santo Nino | 9965904 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9965904) |
+| 1 | Svitzer Setimio | 9787871 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9787871) |
+| 1 | Svitzer Shinas | 9873527 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9873527) |
+| 1 | Svitzer Sohar | 9844320 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9844320) |
+| 1 | Svitzer Sonia | 9787883 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9787883) |
+| 1 | Svitzer Stanford | 9316402 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9316402) |
+| 1 | Svitzer Suez 1 | 9892913 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9892913) |
+| 1 | Svitzer Suez 2 | 9892925 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9892925) |
+| 1 | Svitzer Suez 3 | 9930715 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9930715) |
+| 1 | Svitzer Sutor | 9765249 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9765249) |
+| 1 | Svitzer Swift | 9578579 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9578579) |
+| 1 | Svitzer Typhoon | 9780067 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780067) |
+| 1 | Svitzer Valiant | 9366902 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9366902) |
+| 1 | Svitzer Warang | 9366689 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9366689) |
+| 1 | Svitzer Waratah | 9667801 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9667801) |
+| 1 | Svitzer Warrawee | 9366691 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9366691) |
+| 1 | Svitzer Wilu | 9881287 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9881287) |
+| 1 | Svitzer Zoe | 9787857 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9787857) |
+| 1 | Tiger | 1040502 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1040502) |
+| 1 | Twc Artemis | 9765172 | owner | [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9765172) |
+
 ## All ships
 
 329 ships with an IMO number, plus 6 names from svitzer.com with no single IMO number.
@@ -772,7 +1088,7 @@ No page for the IMO number.
 | Svitzer Ganges | 9756468 | [Q143566456](https://www.wikidata.org/wiki/Q143566456) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Gelliswick | 9412373 | [Q143566457](https://www.wikidata.org/wiki/Q143566457) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Genaro | 9819636 | [Q143566459](https://www.wikidata.org/wiki/Q143566459) | MMSI (P587), operator (P137), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
-| Svitzer Geo | 9602459 | [Q113382757](https://www.wikidata.org/wiki/Q113382757) | MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), service entry (P729) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
+| Svitzer Geo | 9602459 | [Q113382757](https://www.wikidata.org/wiki/Q113382757) | MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), service entry (P729) | GISIS, Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Ginga | 9373682 | [Q83627777](https://www.wikidata.org/wiki/Q83627777) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ITU MARS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
 | Svitzer Glenrock | 9795866 | [Q110961708](https://www.wikidata.org/wiki/Q110961708) | owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
 | Svitzer Grand Bahama | 9359430 | [Q143566460](https://www.wikidata.org/wiki/Q143566460) | country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, USCG, VesselFinder | DNV, RINA, IRS, EU MRV, ITU MARS, svitzer.com |
@@ -1015,6 +1331,7 @@ In `reports/svitzer/`:
 | File | Holds |
 |---|---|
 | `lookups/svitzer_website.csv` | names and ports from svitzer.com |
+| `lookups/gisis.csv` | IMO GISIS particulars, from your screenshots |
 | `ships.csv` | one row per ship, with the gap lists |
 | `lookups/gard.csv` | the Gard pages for Statia Victory and Svitzer Kane |
 | `lookups/uscg_official_numbers.csv` | US Coast Guard records for the three Statia barges |
